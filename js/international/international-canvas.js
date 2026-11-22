@@ -8,6 +8,8 @@
  */
 (function () {
     'use strict';
+    /* 构建版本戳：防『我改了你看到旧版』——控制台与图例弹层均可核对 */
+    var CANVAS_VERSION = '20261116h-split';
 
     var ATLAS = null;          // window.QMLMInternationalAtlas（地图钩子）
     var DATA = null;           // atlas.json
@@ -20,12 +22,15 @@
     function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
     function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
-    /* ============ 站牌锚点（经纬度，用户指定：一牌一城，固定指向） ============ */
+    /* ============ 站牌锚点（经纬度 [lon, lat]，用户指定：一牌一城，固定指向） ============ */
     var ANCHORS = {
         cal: [37.6, 55.75],   // 历史日历 → 莫斯科
         col: [2.35, 48.85],   // 深度专栏 → 巴黎
         mem: [20, 2],         // 为了忘却的纪念 → 非洲中部
-        cur: [121.47, 31.23]  // 时事档案 → 上海
+        cur: [121.47, 31.23], // 时事档案 → 上海
+        /* 年代剪影 → 芝加哥（干草市场）。注意顺序是 [lon, lat]：写成 [41.88, -87.63] 会被读成
+           东经 41.88°、南纬 87.63°，箭头直接扎到南极——这就是"箭头指南极"的根因。 */
+        sil: [-87.63, 41.88]
     };
 
     /* ============ 引导线（屏幕空间，随地图重绘重算；锚点出视口或过远则不画，防跑飞） ============ */
@@ -225,6 +230,12 @@
     function openDrawer(key) {
         Object.keys(drawers).forEach(function (k) { drawers[k].classList.toggle('open', k === key); });
         openDrawerKey = key;
+        if (key === 'sil') {
+            /* 记下开抽屉时的轴状态，避免下一次重绘把刚打开的视图误判为"轴变了" */
+            lastTimeSnap = ATLAS && ATLAS.getState ? ATLAS.getState().map.snapshot : null;
+            lastTimeEra = activeEraId || '';
+            if (silView === 'list') renderSilDrawer();   /* year:/era:/entry: 视图的正文已由 showXxxDrawer 写好，不重刷 */
+        }
         drawLeaders();
     }
     function closeDrawers() {
@@ -388,7 +399,8 @@
         var ruler = document.getElementById('cvAxis');
         var btn = document.getElementById('cvAxisFold');
         if (!ruler || !btn) return;
-        var showRow2 = row2Pinned || !!activeEraId;
+        /* 钉住 = 主开关：时代选择只是"自动把钉子按下"，固定钮随时可收回第二层 */
+        var showRow2 = row2Pinned;
         ruler.classList.toggle('tickless', !showRow2);
         btn.textContent = showRow2 ? '▴' : '▾';
         btn.setAttribute('aria-expanded', String(showRow2));
@@ -407,6 +419,233 @@
             applyAxisRows();
         });
     }
+
+    /* ============ 时间之窗（右抽屉三视图：剪影集 / 时期专题 / 年份专题） ============
+       右抽屉=时间维度专属：点年份轴出年份专题、点时代轴出时期专题、剪影站牌出剪影集；
+       左面板=国家专属（国土总览/标点运动），两厢管辖分明。
+       视图间返回链接互通，轴与剪影双向联动。 */
+    var HIST_COLORS = { revolution: '#e77776', war: '#9d4039', political: '#e8c36a', person: '#596d60', culture: '#366c9a' };
+    var ENTRY_COLORS = { ideas: '#e6ca7f', organization: '#91c7bd', revolution: '#e77776', debate: '#c5a6d8', transition: '#93b9e5', present: '#f0ad72', armed: '#e77776', public: '#91c7bd', uncertain: '#c5b7a2' };
+    var silView = 'list';
+    /* 右抽屉标题随视图切换：抽屉只有一个，但"剪影集 / 时期专题 / 年份专题 / 条目"必须自我说明 */
+    function setTimeHeader(kicker, title) {
+        var h = document.querySelector('#drawerSil header');
+        if (!h) return;
+        var k = h.querySelector('.kicker'), t = h.querySelector('h2');
+        if (k) k.textContent = kicker;
+        if (t) t.textContent = title;
+    }
+    /* 右抽屉"轴状态快照"：只有截面/时代真的变了才重渲染，避免拖动地图时反复重排正文 */
+    var lastTimeSnap = null, lastTimeEra = null;
+    function silBody() {
+        var dw = document.getElementById('drawerSil');
+        return dw ? dw.querySelector('.body') : null;
+    }
+    function yearItemsOf(y) {
+        var out = [];
+        if (typeof historyData !== 'undefined') for (var m = 1; m <= 12; m++) (historyData[m] || []).forEach(function (e) {
+            if (e.year === y) out.push({ kind: 'hist', month: m, day: +(/(\d+)月(\d+)日/.exec(e.date || '') || [0, 0, 1])[2] || 1, e: e });
+        });
+        if (DATA) DATA.events.forEach(function (e) {
+            if (parseInt(e.date, 10) === y) out.push({ kind: 'entry', e: e });
+        });
+        return out;
+    }
+    function bindSilNav() {
+        var body = silBody();
+        body.querySelectorAll('button[data-nav="list"]').forEach(function (b) {
+            b.addEventListener('click', function () { silView = 'list'; renderSilDrawer(); });
+        });
+        body.querySelectorAll('button[data-nav="era"]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var y = +b.dataset.year;
+                selectEra(eraOfYear(y).id, true);   /* 回到该剪影所属时期专题（selectEra 自带 showEraDrawer） */
+            });
+        });
+        body.querySelectorAll('button[data-nav="year"]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var y = +b.dataset.year;
+                var t = ticks.find(function (x) { return +x.dataset.year === y; });
+                showYearDrawer(y, t ? t.dataset.snap : ATLAS.getState().map.snapshot);
+            });
+        });
+        body.querySelectorAll('button[data-kind="hist"]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                calState.m = +b.dataset.m; calState.d = +b.dataset.d;
+                document.getElementById('drawerCal').querySelector('.body').innerHTML = calHTML();
+                openDrawer('cal');
+            });
+        });
+        /* 时间抽屉里的条目：就地嵌套详情，绝不把左面板（国家）拽出来 */
+        body.querySelectorAll('button[data-kind="entry"]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var m = /^year:(\d+)$/.exec(silView);
+                renderEntryInDrawer(b.dataset.id, m ? +m[1] : null);
+            });
+        });
+        body.querySelectorAll('button[data-silyear]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var si = DATA.silhouettes.find(function (x) { return x.year === +b.dataset.silyear; });
+                if (si) renderYearOnly(si.year, si.title, si.text);
+            });
+        });
+        body.querySelectorAll('button[data-snap]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var t = ticks.find(function (x) { return x.dataset.snap === b.dataset.snap; });
+                if (t) { setTick(t); showYearDrawer(+t.dataset.year, t.dataset.snap); }
+            });
+        });
+        body.querySelectorAll('button[data-jumpyear]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var y = +b.dataset.jumpyear;
+                var t = ticks.find(function (x) { return +x.dataset.year === y; });
+                if (t) { setTick(t); showYearDrawer(y, t.dataset.snap); }
+                else { selectEra(eraOfYear(y).id); showEraDrawer(eraOfYear(y).id); }
+            });
+        });
+    }
+    /* 条目详情内嵌在右抽屉：年份专题 → 条目 → 返回年份专题，全程不碰左面板 */
+    function renderEntryInDrawer(id, year) {
+        var body = silBody();
+        if (!body || !DATA || !ATLAS.getEntryById) return;
+        var e = ATLAS.getEntryById(id);
+        if (!e) return;
+        silView = 'entry:' + id + (year ? '@' + year : '');
+        setTimeHeader('ENTRY', '条目详情');
+        var cname = (DATA.countries[e.country] || [e.country])[0];
+        var html = '<button type="button" class="cv-mock-btn" data-nav="year" data-year="' + (year || '') + '">← 返回年份专题</button>';
+        html += '<p class="atlas-kicker">' + esc(e.date || e.asOf || '') + ' · ' + esc(cname) + '</p><h3>' + esc(e.title) + '</h3>';
+        html += '<p>' + esc(e.summary || '') + '</p>';
+        if (e.status) html += '<p>' + esc(e.status) + '</p>';
+        (e.paragraphs || []).slice(0, 3).forEach(function (pp) { html += '<p>' + esc(pp) + '</p>'; });
+        if (e.question) html += '<h4>想一想</h4><p>' + esc(e.question) + '</p>';
+        (e.sources || []).slice(0, 2).forEach(function (sid) {
+            var s = DATA.sources[sid];
+            if (s) html += '<p><a href="' + esc(s.url) + '" target="_blank" rel="noopener">核对资料：' + esc(s.title) + ' ↗</a></p>';
+        });
+        body.innerHTML = html;
+        bindSilNav();
+    }
+    function showYearDrawer(year, snapId) {
+        var body = silBody();
+        if (!body || !DATA) return;
+        silView = 'year:' + year;
+        setTimeHeader('YEAR', '年份专题');
+        var snap = DATA.camps.snapshots.find(function (s) { return s.id === snapId; });
+        var items = yearItemsOf(year);
+        var hist = items.filter(function (i) { return i.kind === 'hist'; }).sort(function (a, b) { return a.month - b.month || a.day - b.day; });
+        var ents = items.filter(function (i) { return i.kind === 'entry'; });
+        var html = '<button type="button" class="cv-mock-btn" data-nav="list">← 剪影集</button>';
+        html += '<p class="atlas-kicker">' + year + ' · 年份专题</p><h3>' + year + ' 年的世界左翼</h3>';
+        if (snap) html += '<h4>' + esc(snap.date + ' · ' + snap.title) + '</h4><p>' + esc(snap.notes) + '</p>';
+        html += '<h4>本年史实 · ' + hist.length + ' 条</h4>';
+        if (hist.length) {
+            html += '<ul class="country-entries">';
+            hist.forEach(function (it) {
+                html += '<li><i class="dotc" style="background:' + (HIST_COLORS[it.e.category] || '#6d736a') + '"></i><button type="button" data-kind="hist" data-m="' + it.month + '" data-d="' + it.day + '">' + it.month + '月' + it.day + '日 · ' + esc(it.e.title) + '</button></li>';
+            });
+            html += '</ul>';
+        } else html += '<p>本年暂无史实记录。</p>';
+        if (ents.length) {
+            html += '<h4>地图条目 · ' + ents.length + ' 条</h4><ul class="country-entries">';
+            ents.forEach(function (it) {
+                html += '<li><i class="dotc" style="background:' + (ENTRY_COLORS[it.e.category] || '#6d736a') + '"></i><button type="button" data-kind="entry" data-id="' + esc(it.e.id) + '">' + esc(it.e.title) + '</button></li>';
+            });
+            html += '</ul>';
+        }
+        body.innerHTML = html;
+        bindSilNav();
+        openDrawer('sil');
+    }
+    function showEraDrawer(eraId) {
+        var body = silBody();
+        if (!body || !DATA) return;
+        if (!eraId) { silView = 'list'; renderSilDrawer(); openDrawer('sil'); return; }
+        silView = 'era:' + eraId;
+        setTimeHeader('PERIOD', '时期专题');
+        var era = DATA.eras.find(function (e) { return e.id === eraId; });
+        var snaps = DATA.camps.snapshots.filter(function (s) { var y = parseInt(s.date, 10); return y >= era.start && y <= era.end; });
+        var sils = DATA.silhouettes.filter(function (si) { return si.year >= era.start && si.year <= era.end; });
+        var html = '<button type="button" class="cv-mock-btn" data-nav="list">← 剪影集</button>';
+        html += '<p class="atlas-kicker">' + era.start + '—' + era.end + ' · 时期专题</p><h3>' + esc(era.title.split('·').pop().trim()) + '</h3>';
+        html += '<p>' + esc(era.subtitle || '') + '</p>';
+        (era.paragraphs || []).forEach(function (pp) { html += '<p>' + esc(pp) + '</p>'; });
+        html += '<h4>本时期截面 · ' + snaps.length + ' 个</h4><ul class="country-entries">';
+        snaps.forEach(function (s) {
+            html += '<li><button type="button" data-snap="' + s.id + '" data-year="' + parseInt(s.date, 10) + '">' + s.date + ' · ' + esc(s.title) + '</button></li>';
+        });
+        html += '</ul>';
+        if (sils.length) {
+            html += '<h4>本时期剪影 · ' + sils.length + ' 则</h4><ul class="country-entries">';
+            sils.forEach(function (si) {
+                html += '<li><button type="button" data-silyear="' + si.year + '">' + si.year + ' · ' + esc(si.title) + '</button></li>';
+            });
+            html += '</ul>';
+        }
+        body.innerHTML = html;
+        bindSilNav();
+        openDrawer('sil');
+    }
+    function renderYearOnly(year, title, text) {
+        var body = silBody();
+        silView = 'sil:' + year;
+        setTimeHeader('SILHOUETTE', '年代剪影 · ' + year);
+        body.innerHTML = '<button type="button" class="cv-mock-btn" data-nav="era" data-year="' + year + '">← 本时期</button><p class="atlas-kicker">' + year + ' · 年代剪影</p><h3>' + esc(title) + '</h3><p>' + esc(text) + '</p><button type="button" class="cv-mock-btn" data-jumpyear="' + year + '">在时间轴定位 ' + year + '</button>';
+        bindSilNav();
+    }
+    /* 右抽屉按当前视图刷新：年份/条目视图跟年份走，时期视图跟时代走，剪影集只更新高亮。
+       旧实现在任何重绘时都 renderSilDrawer()，会把年份专题打回列表（用户"点刻度出列表"的根因）。 */
+    function refreshTimeDrawer(snapNow) {
+        if (openDrawerKey !== 'sil' || !DATA) return;
+        var eraNow = activeEraId || '';
+        if (snapNow === lastTimeSnap && eraNow === lastTimeEra) return;
+        lastTimeSnap = snapNow; lastTimeEra = eraNow;
+        var snap = DATA.camps.snapshots.find(function (s) { return s.id === snapNow; });
+        var y = snap ? parseInt(snap.date, 10) : null;
+        if (silView === 'list') { renderSilDrawer(); return; }
+        if (silView.indexOf('year:') === 0 || silView.indexOf('entry:') === 0) { if (y) showYearDrawer(y, snapNow); return; }
+        if (silView.indexOf('era:') === 0) { showEraDrawer(silView.slice(4)); return; }
+        if (silView.indexOf('sil:') === 0) {
+            var sy = +silView.slice(4);
+            var si = DATA.silhouettes.find(function (x) { return x.year === sy; });
+            if (si) renderYearOnly(si.year, si.title, si.text); else renderSilDrawer();
+            return;
+        }
+        renderSilDrawer();
+    }
+    /* ============ 剪影集视图（右抽屉默认视图；随轴跳转高亮） ============ */
+    function renderSilDrawer() {
+        var body = silBody();
+        if (!body) return;
+        silView = 'list';
+        setTimeHeader('SILHOUETTES', '年代剪影');
+        if (!DATA || !DATA.silhouettes || !DATA.silhouettes.length) { body.innerHTML = '<div class="drawer-fallback">剪影待数据层补充。</div>'; return; }
+        var snapNow = ATLAS.getState().map.snapshot;
+        var snapYear = parseInt((DATA.camps.snapshots.find(function (s) { return s.id === snapNow; }) || {}).date, 10);
+        var eraObj = activeEraId ? DATA.eras.find(function (e) { return e.id === activeEraId; }) : null;
+        /* 只列剪影卡：不加状态行、不加操作说明（铁律 5：状态计数/操作提示/说明句不上屏） */
+        var html = '';
+        DATA.silhouettes.slice().sort(function (a, b) { return a.year - b.year; }).forEach(function (si) {
+            var inScope = eraObj ? (si.year >= eraObj.start && si.year <= eraObj.end) : true;
+            html += '<div class="cv-entry" style="--ec:#8a6d5c;' + (inScope ? '' : 'opacity:.45') + '" data-year="' + si.year + '"><div class="meta"><span class="yr">' + si.year + '</span>' + (eraObj && inScope ? '<span>当前时代</span>' : '') + '</div><h4>' + esc(si.title) + '</h4><p>' + esc(si.text) + '</p><button type="button" class="cv-mock-btn" data-year="' + si.year + '">在时间轴定位 ' + si.year + '</button></div>';
+        });
+        body.innerHTML = html;
+        body.querySelectorAll('button[data-year]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var y = +b.dataset.year;
+                var tick = ticks.find(function (t) { return +t.dataset.year === y; });
+                if (tick) { setTick(tick); showYearDrawer(y, tick.dataset.snap); }
+                else {
+                    selectEra(eraOfYear(y).id);                 /* 切到所属时代（年份行重建） */
+                    var t2 = ticks.find(function (t) { return +t.dataset.year === y; });
+                    if (t2) { setTick(t2); showYearDrawer(y, t2.dataset.snap); }   /* 时代内精确选年 */
+                    else showEraDrawer(eraOfYear(y).id);
+                }
+            });
+        });
+        var target = body.querySelector('.cv-entry[data-year="' + snapYear + '"]');
+        if (target && target.scrollIntoView) target.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
     function buildTickRow(eraId) {
         var era = eraId ? DATA.eras.find(function (e) { return e.id === eraId; }) : null;
         tickRow.innerHTML = '';
@@ -423,36 +662,40 @@
             tick.className = 'tick';
             tick.dataset.snap = s.id;
             tick.dataset.year = y;
+            tick.title = s.date + ' · ' + s.title;
             tick.style.setProperty('--h', clamp(Math.round((density[y] || 2) * .45), 6, 26) + 'px');
             var bar = document.createElement('span'); bar.className = 'bar';
             var yr = document.createElement('span'); yr.className = 'yr';
             yr.textContent = dup ? y + '·' + s.date.slice(5, 7) : y;
-            var nm = document.createElement('span'); nm.className = 'nm';
-            nm.textContent = s.title.slice(0, 6);
-            nm.title = s.date + ' ' + s.title;
-            tick.append(bar, yr, nm);
-            tick.addEventListener('click', function (e) { e.stopPropagation(); setTick(tick); });
+            tick.append(bar, yr);
+            tick.addEventListener('click', function (e) { e.stopPropagation(); setTick(tick); showYearDrawer(y, s.id); });
             tickRow.append(tick);
             ticks.push(tick);
         });
-        /* 密度自适应（为后续补充更多年份预留）：>16 隐国名，>30 再缩年份 */
-        tickRow.classList.toggle('dense', ticks.length > 16 && ticks.length <= 30);
-        tickRow.classList.toggle('very-dense', ticks.length > 30);
+        /* 密度自适应（为后续补充更多年份预留）：年份字号随密度收缩 */
+        tickRow.classList.toggle('dense', ticks.length > 18 && ticks.length <= 36);
+        tickRow.classList.toggle('very-dense', ticks.length > 36);
     }
     function markTick(snapId) {
         ticks.forEach(function (t) { t.classList.toggle('active', t.dataset.snap === snapId); });
     }
-    function selectEra(eraId, keepSnap, applyFilter) {
-        /* 再点已选时代 = 退出：清时代筛选，第二行回到全部截面（给时代锁一扇门） */
+    function selectEra(eraId, keepSnap, applyFilter, showView) {
+        showView = showView !== false;
+        /* 再点已选时代 = 退出：清时代筛选并收回截面行（固定钮随时可重新钉住） */
         if (activeEraId === eraId && !keepSnap && applyFilter !== false) {
             activeEraId = null;
             eraRow.querySelectorAll('.era-seg').forEach(function (x) { x.classList.remove('era-on'); });
             buildTickRow(null);
             setEraFilter('all');
+            /* 解耦：取消时代不收回年份行——"不选时期 + 完整年份"是合法组合 */
             applyAxisRows();
+            /* 时期专题失去依据：右抽屉若正停在该时期视图，退回剪影集，而不是留一份过期专题 */
+            if (openDrawerKey === 'sil' && silView === 'era:' + eraId) renderSilDrawer();
             return;
         }
+        /* 点选时代 = 自动展开年份行（若未展开）；年份行可见性归固定钮独立管辖 */
         activeEraId = eraId;
+        if (!row2Pinned) { row2Pinned = true; try { localStorage.setItem(ROW2_KEY, '1'); } catch (_) { } }
         eraRow.querySelectorAll('.era-seg').forEach(function (x) { x.classList.toggle('era-on', x.dataset.era === eraId); });
         buildTickRow(eraId);
         var era = DATA.eras.find(function (e) { return e.id === eraId; });
@@ -475,6 +718,8 @@
         }
         if (applyFilter !== false) setEraFilter(eraId);
         applyAxisRows();
+        /* 时期专题：用户点时代 → 右抽屉时期视图自动展开；外部同步（URL/翻页）不抢开抽屉 */
+        if (showView) showEraDrawer(eraId);
     }
     function setTick(tick) {
         if (!tick || tick.classList.contains('active')) return;
@@ -512,13 +757,13 @@
     /* ============ 导览 ============ */
     var tourBar, tT, tX, tDots, tourActive = false, tourStep = 0;
     var TOUR = [
-        { t: '欢迎来到图房', x: '整张世界地图就是展厅的地面——脚下没有展墙，只有<b>1949 年岁末的世界</b>。社会主义阵营红、资本主义阵营蓝、分治之地斜纹；往任意方向拖动，地图就跟着你的手走。', ll: [45, 26], z: 1 },
-        { t: '中央画布 · 历史阵营地图', x: '地图承载 <b>24 个历史截面</b>与 212 个国家参考面。中国自 1949 年起固定红——这是展示约定，历史记录不随底色改写；德国与朝鲜半岛的斜纹，表示同一地理单元内的分治。', ll: [14, 50], z: 2.3, spot: [13.4, 52.5] },
+        { t: '欢迎来到图房', x: '整张世界地图就是展厅的地面——脚下是一个历史截面的世界。社会主义阵营红、资本主义阵营蓝、分治之地斜纹；往任意方向拖动，地图就跟着你的手走。', ll: [45, 26], z: 1 },
+        { t: '中央画布 · 历史阵营地图', x: '地图承载 <b>48 个历史截面</b>与 212 个国家参考面。中国自 1949 年起固定红——这是展示约定，历史记录不随底色改写；德国与朝鲜半岛的斜纹，表示同一地理单元内的分治。', ll: [14, 50], z: 2.3, spot: [13.4, 52.5] },
         { t: '时间之轴 · 图房的唯一时钟', x: '底缘这根轴分两层：<b>第一行是六个时代</b>，点一个时代，第二行就只列出它里面的截面——大看清轮廓，小选定年份。← → 键在截面间逐格翻。', axisHot: true },
-        { t: '左上 · 历史日历', x: '日历室收着 <b>641 条"历史上的今天"</b>——每一天都可能改写世界。抽屉展示当日与月历，随机回眸就在里面；完整玩法在子页。', ll: [30.3, 59.9], z: 2.4, station: 'cal' },
+        { t: '左上 · 历史日历', x: '日历室收着 <b>822 条"历史上的今天"</b>——每一天都可能改写世界。抽屉展示当日与月历，随机回眸就在里面；完整玩法在子页。', ll: [30.3, 59.9], z: 2.4, station: 'cal' },
         { t: '右下 · 时事档案', x: '时事室按<b>档案口径</b>收录今天的斗争，每条注明出处与观察立场——报纸会老，出处不会。', ll: [2.35, 48.85], z: 2.4, station: 'cur' },
         { t: '左下 · 为了忘却的纪念', x: '纪念室里是被记住的名字，每句名言都附<b>文献出处</b>。纪念不是装饰，是史料的另一种读法。', ll: [13.4, 52.5], z: 2.4, station: 'mem' },
-        { t: '图房的门开着', x: '<b>现在交给你。</b>双击任意站牌进入完整页面；站牌头部可以拖着走，把四间档案室摆成你顺手的布局。单击空白海面可收起一切浮层，Esc 随时退出。', ll: [45, 26], z: 1 }
+        { t: '图房的门开着', x: '<b>现在交给你。</b>单击任意站牌打开抽屉；站牌头部可以拖着走，把四间档案室摆成你顺手的布局。单击空白海面可收起一切浮层，Esc 随时退出。', ll: [45, 26], z: 1 }
     ];
     function renderDots() {
         tDots.innerHTML = TOUR.map(function (_, i) { return '<i' + (i === tourStep ? ' class="on"' : '') + '></i>'; }).join('');
@@ -573,7 +818,10 @@
         var st = ATLAS.getState();
         var hasState = !!(st.map && st.map.state);
         var hasEntry = !!(st.filters && st.filters.entry);
-        mapDetailWrap.classList.toggle('open', hasState || hasEntry);
+        /* 左面板=国家专属：只有"选中了国家"才开。条目详情是国家面板内部的子视图
+           （点国土 → 总览 → 条目），所以 hasState 一定同时成立；
+           右抽屉里的条目改为就地嵌套，不再借 filters.entry 把左面板拽出来。 */
+        mapDetailWrap.classList.toggle('open', hasState);
         /* 选中中国 = 国家选择为 CHN，或当前条目属于中国（与 atlas 侧附图保留口径一致） */
         var china = hasState && st.map.state === 'CHN';
         if (!china && hasEntry && DATA) {
@@ -619,6 +867,8 @@
     /* ============ 主流程 ============ */
     var plane, topbar, legendPop, mapDetailWrap;
     function init() {
+        console.log('[图房] 交互层构建 ' + CANVAS_VERSION);
+        document.documentElement.setAttribute('data-canvas-v', CANVAS_VERSION);
         plane = document.getElementById('cvPlane');
         overlay = document.getElementById('leaderOverlay');
         eraRow = document.getElementById('eraRow');
@@ -628,6 +878,8 @@
         tX = document.getElementById('cvTourText');
         tDots = document.getElementById('cvTourDots');
         legendPop = document.getElementById('cvLegendPop');
+        var lv = document.getElementById('cvLegendVer');
+        if (lv) lv.textContent = '交互层构建 ' + CANVAS_VERSION + ' —— 若与控制台打印不符，说明页面缓存陈旧，请 Ctrl+F5';
         mapDetailWrap = document.getElementById('cvMapDetailWrap');
         fitOverlay();
         window.addEventListener('resize', function () { fitOverlay(); syncMasthead(); drawLeaders(); });
@@ -641,12 +893,23 @@
         registerDrawer('cur', document.getElementById('drawerCur'));
         registerDrawer('mem', document.getElementById('drawerMem'));
         registerDrawer('atlas', document.getElementById('drawerAtlas'));
+        registerDrawer('sil', document.getElementById('drawerSil'));
 
         syncMasthead();          // 先量站头：恢复校验与默认 calc() 都依赖 --masthead-h
         restoreWhenViewportSettled(0, innerWidth, innerHeight);
         document.querySelectorAll('.cv-station').forEach(function (s) {
             var key = s.dataset.key;
-            s.querySelector('.go').addEventListener('click', function (e) { e.stopPropagation(); toggleDrawer(key); });
+            s.querySelector('.go').addEventListener('click', function (e) {
+                e.stopPropagation();
+                /* 剪影站牌=时间抽屉的"入口"：永远落到剪影集视图；
+                   若已在剪影集则收起（真正的开/关切换），在年份/时期视图则切回剪影集 */
+                if (key === 'sil') {
+                    if (openDrawerKey === 'sil' && silView === 'list') closeDrawers();
+                    else { silView = 'list'; openDrawer('sil'); }
+                    return;
+                }
+                toggleDrawer(key);
+            });
             makeDraggable(s, s.querySelector('.head'), function () {
                 s.classList.toggle('folded');
                 s.querySelector('.fold').textContent = s.classList.contains('folded') ? '+' : '—';
@@ -705,6 +968,11 @@
         /* 资料库 / 方法与来源 顶层视图切换 */
         document.getElementById('atlasModeLib').addEventListener('click', function () { setAtlasMode('lib'); });
         document.getElementById('atlasModeSources').addEventListener('click', function () { setAtlasMode('sources'); });
+        /* 国家总览的"在资料库中筛选该国" → 打开资料库抽屉（atlas 负责筛选，画布负责开门） */
+        window.addEventListener('qmlm:atlas-library', function () {
+            setAtlasMode('lib');
+            openDrawer('atlas');
+        });
         document.querySelectorAll('#drawerAtlas .atlas-tab').forEach(function (b) {
             b.addEventListener('click', function () {
                 document.querySelectorAll('#drawerAtlas .atlas-tab').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
@@ -720,25 +988,47 @@
             if (t) t.click();
         });
 
-        /* 时间之轴：横扫（第二行内连续切换）+ 截面行钉住 */
+        /* 时间之轴：横扫（第二行内连续切换）+ 截面行钉住 + 年份专题卡 */
         var ruler = document.getElementById('cvAxis');
         initAxisPin();
+        /* 指针捕获的代价：pointerdown 里 setPointerCapture 后，click 会被派给轴本身而不是刻度，
+           刻度的 click 监听永远收不到——"点年份刻度出年份专题"因此失效（用户实测点不动）。
+           所以点击判定必须在 pointerup 里补：位移 ≤6px 视为点击，落在哪个刻度就开哪一年的专题；
+           横扫拖动（位移 >6px）仍只连续换截面，不弹抽屉。 */
+        var scrubDown = null;
         ruler.addEventListener('pointerdown', function (e) {
-            if (e.target.closest('.era-name') || e.target.closest('.era-seg')) return;
+            /* 时代段与钉住钮自己处理点击：不参与指针捕获，否则 click 被派给轴、按钮收不到 */
+            if (e.target.closest('.era-name') || e.target.closest('.era-seg') || e.target.closest('.axis-fold')) return;
+            scrubDown = { x: e.clientX, y: e.clientY, tick: e.target.closest ? e.target.closest('#tickRow .tick') : null };
             scrubbing = true; scrubLast = null;
             if (ruler.setPointerCapture) { try { ruler.setPointerCapture(e.pointerId); } catch (_) { } }
             scrubAt(e);
         });
         ruler.addEventListener('pointermove', function (e) { if (scrubbing) scrubAt(e); });
-        ruler.addEventListener('pointerup', function () { scrubbing = false; });
-        ruler.addEventListener('pointercancel', function () { scrubbing = false; });
+        ruler.addEventListener('pointerup', function (e) {
+            scrubbing = false;
+            if (scrubDown && scrubDown.tick && Math.hypot(e.clientX - scrubDown.x, e.clientY - scrubDown.y) <= 6) {
+                var t = scrubDown.tick;
+                setTick(t);
+                showYearDrawer(+t.dataset.year, t.dataset.snap);
+            }
+            scrubDown = null;
+        });
+        ruler.addEventListener('pointercancel', function () { scrubbing = false; scrubDown = null; });
 
-        /* 单击空白海面 = 收起一切浮层并清空选中（拖动不算点击；铁律 6：关闭是完备交互） */
+        /* 单击空白海面 = 收起一切浮层并清空选中（拖动不算点击；铁律 6：关闭是完备交互）。
+           注意：atlas 在 pointerdown 里对 svg 做了 setPointerCapture，pointerup/click 会被
+           重定向到 svg——若只看 click 的 target，点国土也会被当成"点空白"，把刚打开的面板
+           又清掉（用户实测"点国家又全关了"）。所以必须以 pointerdown 的落点为准。 */
         var svg = document.getElementById('atlasSvg');
         var svgDown = null;
-        svg.addEventListener('pointerdown', function (e) { svgDown = { x: e.clientX, y: e.clientY }; });
+        svg.addEventListener('pointerdown', function (e) {
+            var blank = e.target.id === 'atlasSphere' || e.target.id === 'atlasSea' || e.target.id === 'atlasGraticule' || e.target === svg;
+            svgDown = { x: e.clientX, y: e.clientY, blank: blank };
+        });
         svg.addEventListener('click', function (e) {
-            if (!svgDown || Math.hypot(e.clientX - svgDown.x, e.clientY - svgDown.y) > 6) return;
+            if (!svgDown || !svgDown.blank) return;
+            if (Math.hypot(e.clientX - svgDown.x, e.clientY - svgDown.y) > 6) return;
             var blank = e.target.id === 'atlasSphere' || e.target.id === 'atlasSea' || e.target.id === 'atlasGraticule' || e.target === svg;
             if (!blank) return;
             if (tourActive) stopTour();
@@ -812,11 +1102,14 @@
                     syncDetailPanel();   /* 内部已含 drawLeaders */
                     /* URL/外部改截面时同步标尺（不回写，避免循环） */
                     var snapNow = ATLAS.getState().map.snapshot;
+                    /* 右抽屉=时间专属：轴一变，开着的抽屉按当前视图刷新（年份专题跟年份走，
+                       时期专题跟时代走，剪影集高亮跟随；绝不把年份视图打回列表） */
+                    if (openDrawerKey === 'sil') refreshTimeDrawer(snapNow);
                     var active = ticks.find(function (t) { return t.classList.contains('active'); });
                     if (active && active.dataset.snap !== snapNow) {
                         var target = ticks.find(function (t) { return t.dataset.snap === snapNow; });
                         if (target) { markTick(snapNow); }
-                        else { selectEra(eraOfYear(parseInt((DATA.camps.snapshots.find(function (s) { return s.id === snapNow; }) || {}).date || '0', 10)).id, true); markTick(snapNow); }
+                        else { selectEra(eraOfYear(parseInt((DATA.camps.snapshots.find(function (s) { return s.id === snapNow; }) || {}).date || '0', 10)).id, true, true, false); markTick(snapNow); }
                     }
                 });
                 /* 抽屉内容 */

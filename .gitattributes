@@ -1,0 +1,6 @@
+# 仓库内统一按 LF 存取，避免 Windows 上 core.autocrlf=true 时
+# 每个文本文件都刷一条 "LF will be replaced by CRLF" 警告
+* text=auto eol=lf
+
+# 抓取证据必须是原始字节（.meta.json 里记录了 sha256），任何行尾转换都会让校验对不上
+_research/raw/** -text

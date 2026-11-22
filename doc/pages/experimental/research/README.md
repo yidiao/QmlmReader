@@ -11,7 +11,7 @@
 2. 做普通页面维护时，不读本目录。
 3. 做子工具功能修改时，先读 `doc/pages/experimental/README.md` 与 `doc/preparing/experimental-tools.md`（完成度工程牌），再选择性读本目录。
 4. 涉及 Prompt 或生成策略时，只摘要工程结论，不在对话和总览里大段复述。
-5. 过期研究稿可以直接覆盖为摘要或删除；可泛化的 UI/美术技巧提炼进 [../../../../learnings.md](../../../../learnings.md) 后原文即可归档。
+5. 过期研究稿可以直接覆盖为摘要或删除；可泛化的 UI/美术技巧提炼进 [../../../preparing/learnings.md](../../../preparing/learnings.md) 后原文即可归档。
 
 ---
 

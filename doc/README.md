@@ -13,13 +13,14 @@
 | 产品层① 全局索引 | **本文件** | 所有者 + 接手 AI | 接手/迷路时 |
 | 产品层② 编辑计划 | [PLAN.md](PLAN.md) | 主要为所有者；AI 只维护状态格 | 分派任务时 |
 | 产品层③ 筹备与规划 | [preparing/](preparing/) | 所有者 + AI | 涉及未竣工模块（3D 展厅、人物星图、experimental 五工具进度） |
-| 学习层 规范 | [design-tokens.md](design-tokens.md)、[color-system.md](color-system.md) | 所有者 + AI | 写任何 CSS/页面前 |
-| 学习层 经验笔记 | [learnings.md](learnings.md) | 人机双读 | 踩坑后登记；做同类事之前先查 |
+| 学习层 规范 | [preparing/design-tokens.md](preparing/design-tokens.md)、[preparing/color-system.md](preparing/color-system.md) | 所有者 + AI | 写任何 CSS/页面前 |
+| 学习层 经验笔记 | [preparing/learnings.md](preparing/learnings.md) | 人机双读 | 踩坑后登记；做同类事之前先查 |
+| 学习层 资料 | [materials/](materials/README.md)（来源总账、可达性分档、三线来源地图、登记与许可） | 所有者 + AI | 要补资料、抓图、判断某站能否直连、登记来源时 |
 | 工程层 横切 | [architecture/](architecture/README.md)（公共壳/状态中心）、[data/](data/README.md)（数据层） | AI 为主 | 改公共文件或数据时必读 |
 | 工程层 模块 | [pages/](pages/README.md) → 12 个模块 README | AI 为主 | 改任何模块前必读其权责边界 |
 | 档案区（三层之外） | `pages/experimental/research/`（研究档案）、`pages/masters/stalin-stellar-*.md`、根目录 `data-management-inventory.md` | 按需 | 默认不读 |
 
-**知识流向规则**：工程层制作中积累的教训、UI 技巧、最优路径 → 登记 [learnings.md](learnings.md)；跨模块任务与裁定 → 登记 [PLAN.md](PLAN.md)；模块私有小项 → 留模块 README。
+**知识流向规则**：工程层制作中积累的教训、UI 技巧、最优路径 → 登记 [preparing/learnings.md](preparing/learnings.md)；跨模块任务与裁定 → 登记 [PLAN.md](PLAN.md)；模块私有小项 → 留模块 README；**外部来源、可达性与许可知识 → 登记 [materials/](materials/README.md)，其上的缺口排期 → 登记 [preparing/](preparing/)**。
 
 ---
 
@@ -58,7 +59,7 @@
 |---|---|
 | 根跳转 | `index.html` → `html/index.html` |
 | 全站公共样式 | `css/style.css`（@import 四令牌文件） |
-| 全局约束 | [design-tokens.md](design-tokens.md)（禁令清单见其 §11） |
+| 全局约束 | [preparing/design-tokens.md](preparing/design-tokens.md)（禁令清单见其 §11） |
 | 公共导航/章节导航 | `js/main.js` |
 | 分类主题令牌 | `css/category-theme.css` + `js/category-theme.js`（页面单独引入） |
 | 状态中心 | `js/state-center.js` + `js/page-state-adapter.js` |
@@ -73,7 +74,7 @@
 
 1. 不把正文同时维护在 HTML、JSON、TXT、PDF 多处；正文只进 `data/articles-json/`。
 2. 生成物（`js/site-data.js`、`data/rectify-json/`）禁手改；改源后跑 `python -I _tools/build_data.py --write`。
-3. 新 CSS 禁裸 hex、禁新散值 z-index/断点/字体栈、禁新增页面内联样式——细则见 [design-tokens.md](design-tokens.md)。
+3. 新 CSS 禁裸 hex、禁新散值 z-index/断点/字体栈、禁新增页面内联样式——细则见 [preparing/design-tokens.md](preparing/design-tokens.md)。
 4. 页面只放 `#nav-placeholder`，导航/暗色按钮由 main.js 注入。
 5. experimental 五工具视觉豁免，但母站骨架（导航/暗色/相对路径）必须遵守。
 6. 改任何文件前先查权责矩阵；跨界改动先在 [PLAN.md](PLAN.md) 登记。

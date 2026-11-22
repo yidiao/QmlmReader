@@ -1,0 +1,60 @@
+# 文艺线：媒体/图文来源候选清单（2026-11-20）
+# name<TAB>url
+# --- Wikimedia Commons：分类基数 ---
+commons-cat-soviet-posters	https://commons.wikimedia.org/wiki/Category:Soviet_propaganda_posters
+commons-api-catinfo-soviet	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Soviet_propaganda_posters&prop=categoryinfo&format=json
+commons-api-catinfo-propaganda-su	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Propaganda_posters_of_the_Soviet_Union&prop=categoryinfo&format=json
+commons-api-catinfo-propaganda-cn	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Propaganda_posters_of_the_People%27s_Republic_of_China&prop=categoryinfo&format=json
+commons-api-catinfo-chinese-posters	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Chinese_propaganda_posters&prop=categoryinfo&format=json
+commons-api-catinfo-mao	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Mao_Zedong&prop=categoryinfo&format=json
+commons-api-catinfo-stalin	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Joseph_Stalin&prop=categoryinfo&format=json
+commons-api-catinfo-lenin	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Vladimir_Lenin&prop=categoryinfo&format=json
+commons-api-catinfo-marx	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Karl_Marx&prop=categoryinfo&format=json
+commons-api-catinfo-portraits	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Portraits_of_communist_leaders&prop=categoryinfo&format=json
+commons-api-catinfo-soviet-films	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Soviet_films&prop=categoryinfo&format=json
+commons-api-catinfo-paper	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:Paper_textures&prop=categoryinfo&format=json
+commons-api-catinfo-cc0	https://commons.wikimedia.org/w/api.php?action=query&titles=Category:CC-Zero&prop=categoryinfo&format=json
+# --- Commons：批量取图 + 许可元数据 ---
+commons-api-gen-cat-su	https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category:Propaganda_posters_of_the_Soviet_Union&gcmtype=file&gcmlimit=3&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&format=json
+commons-api-gen-cat-mao	https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category:Mao_Zedong&gcmtype=file&gcmlimit=3&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&format=json
+commons-api-gen-cat-cn-posters	https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category:Chinese_propaganda_posters&gcmtype=file&gcmlimit=3&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&format=json
+commons-api-search-poster	https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Soviet%20propaganda%20poster&srnamespace=6&srlimit=5&format=json
+commons-api-gen-search-mao	https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Mao%20Zedong%20portrait&gsrnamespace=6&gsrlimit=3&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&format=json
+commons-rest-search	https://commons.wikimedia.org/w/rest.php/v1/search/page?q=propaganda%20poster&namespace=6&limit=3
+commons-mediasearch	https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=soviet%20propaganda%20poster
+commons-catmembers-sucat	https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:Propaganda_posters_of_the_Soviet_Union&cmtype=subcat&cmlimit=10&format=json
+# --- Internet Archive：批量 + 许可 ---
+ia-advsearch-posters	https://archive.org/advancedsearch.php?q=chinese+propaganda+posters&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=5&output=json
+ia-advsearch-soviet	https://archive.org/advancedsearch.php?q=soviet+posters&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=5&output=json
+ia-advsearch-films	https://archive.org/advancedsearch.php?q=soviet+films&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=5&output=json
+ia-advsearch-mao	https://archive.org/advancedsearch.php?q=mao+zedong&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=5&output=json
+ia-advsearch-audio	https://archive.org/advancedsearch.php?q=soviet+revolutionary+songs&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=5&output=json
+openlibrary-search	https://openlibrary.org/search.json?q=mao&limit=3
+# --- 苏俄图片源 ---
+russiainphoto	https://russiainphoto.ru/
+russiainphoto-about	https://russiainphoto.ru/about/
+plakaty	https://plakaty.ru/
+mosfilm-yt	https://www.youtube.com/@Mosfilm
+sovietmovies-yt	https://www.youtube.com/@sovietmoviesonline
+# --- 中国官方图片源 ---
+photo-people	http://photo.people.com.cn/
+xinhua-photo	http://www.xinhuanet.com/photo/
+namoc	http://www.namoc.org/
+chnmuseum	https://www.chnmuseum.cn/
+saac	http://www.saac.gov.cn/
+81-photo	http://www.81.cn/
+qstheory	http://www.qstheory.cn/
+# --- 音视频 ---
+bilibili-search	https://search.bilibili.com/all?keyword=
+yangshipin	https://www.yangshipin.cn/
+cctv	https://www.cctv.com/
+tv-cctv	https://tv.cctv.com/
+music-163	https://music.163.com/
+qqmusic	https://y.qq.com/
+# --- 文本/书籍 ---
+zh-wikisource	https://zh.wikisource.org/
+zh-m-wikisource	https://zh.m.wikisource.org/
+marxists-cn	https://www.marxists.org/chinese/index.html
+# --- CC0 纹理 ---
+ambientcg-api	https://ambientcg.com/api/v2/full_json?type=Material&limit=5
+polyhaven-api	https://api.polyhaven.com/assets?t=textures

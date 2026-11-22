@@ -77,3 +77,4 @@ html/international/international-column/tieliu-yu-xianfeng.html
 **改动前置条件**：
 - 修改 `data/history-events.js` 的数据结构（而非仅追加条目）时，先同步核对首页与全站搜索的读取字段
 - 日历页脚本/样式更新后，同步递增 `?v=` 缓存参数（当前 `20261101`）
+- 补史实、补来源、补图前先看 [materials/international.md](../../materials/international.md)（党史机构/档案/组织官网/存疑定向源）与 [materials/reachability.md](../../materials/reachability.md)（该站能否直连：A/B/C/D 档）；缺什么、先补哪个见 [preparing/资料抓取-缺口与批次.md](../../preparing/资料抓取-缺口与批次.md)。B 档（marxists/Commons/Archive 等）只在代理窗口期批量执行

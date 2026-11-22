@@ -1,0 +1,81 @@
+2026-11-20T01:58:34.730Z	marxists-cn-index	ERR	0	10037ms			This operation was aborted
+2026-11-20T01:58:34.777Z	marxists-en-index	ERR	0	10013ms			This operation was aborted
+2026-11-20T01:58:34.779Z	marxists-subject	ERR	0	10014ms			This operation was aborted
+2026-11-20T01:58:34.780Z	marxists-history	ERR	0	10014ms			This operation was aborted
+2026-11-20T01:58:34.782Z	marxists-glossary	ERR	0	10016ms			This operation was aborted
+2026-11-20T01:58:34.785Z	marxists-glossary-people	ERR	0	10018ms			This operation was aborted
+2026-11-20T01:58:44.767Z	marxists-comintern	ERR	0	10009ms			This operation was aborted
+2026-11-20T01:58:44.782Z	marxists-socialdemocracy	ERR	0	10005ms			This operation was aborted
+2026-11-20T01:58:44.783Z	marxists-marx-bio	ERR	0	10004ms			This operation was aborted
+2026-11-20T01:58:44.783Z	marxists-lenin-bio	ERR	0	10003ms			This operation was aborted
+2026-11-20T01:58:44.784Z	marxists-etol	ERR	0	10002ms			This operation was aborted
+2026-11-20T01:58:44.785Z	marxists-chn-marxengels	ERR	0	10000ms			This operation was aborted
+2026-11-20T01:58:54.775Z	marxists-chn-reference	ERR	0	10008ms			This operation was aborted
+2026-11-20T01:58:44.862Z	cpc-people-renwu	200	41343	80ms	text/html	http://cpc.people.com.cn/GB/443712/443829/index.html	人物长廊 --中国共产党新闻网
+2026-11-20T01:58:44.833Z	cpc-people-zhengyao	200	57493	50ms	text/html	http://cpc.people.com.cn/GB/64162/394696/index.html	中国政要资料库--资料中心--人民网
+2026-11-20T01:58:44.859Z	dangshi-ziliao	200	22197	76ms	text/html	http://dangshi.people.com.cn/GB/234123/index.html	党史资料库--党史频道--人民网
+2026-11-20T01:58:44.843Z	dangshi-bainian	200	10076	59ms	text/html	http://dangshi.people.com.cn/GB/437127/index.html	��ʷѧϰ�����ٷ���վ
+2026-11-20T01:58:44.922Z	dswxyjy	200	105096	136ms	text/html	https://www.dswxyjy.org.cn/	中央党史和文献研究院官网
+2026-11-20T01:58:44.873Z	12371-home	200	139427	39ms	text/html	https://www.12371.cn/	共产党员网_中共中央组织部
+2026-11-20T01:58:44.948Z	12371-sitemap	200	133215	105ms	text/html	https://www.12371.cn/map/	网站地图_共产党员网
+2026-11-20T01:58:44.902Z	people-home	200	132608	43ms	text/html	http://www.people.com.cn/	人民网_网上的人民日报
+2026-11-20T01:58:44.901Z	xinhua	200	166174	39ms	text/html	http://www.xinhuanet.com/	新华网_让新闻离你更近
+2026-11-20T01:58:45.066Z	qstheory	200	123685	193ms	text/html	https://www.qstheory.cn/	求是网 - 思想建党 理论强党
+2026-11-20T01:58:44.958Z	gov-cn	200	69778	57ms	text/html	https://www.gov.cn/	中国政府网_中央人民政府门户网站
+2026-11-20T01:58:44.976Z	81-cn	200	156627	74ms	text/html	http://www.81.cn/	中国军网 - 中国人民解放军官方军事新闻门户
+2026-11-20T01:58:45.076Z	dangjian-xianfeng	200	41962	154ms	text/html	http://dangjian.people.com.cn/GB/78694/index.html	先锋人物 --中国共产党新闻网
+2026-11-20T01:58:54.962Z	solidnet-home	ERR	0	10014ms			This operation was aborted
+2026-11-20T01:58:54.964Z	solidnet-parties	ERR	0	10006ms			This operation was aborted
+2026-11-20T01:58:54.977Z	kke	ERR	0	10001ms			This operation was aborted
+2026-11-20T01:58:55.070Z	pcf	ERR	0	10004ms			This operation was aborted
+2026-11-20T01:58:55.085Z	cpusa	ERR	0	10009ms			This operation was aborted
+2026-11-20T01:58:59.151Z	kprf	200	79822	4376ms	text/html	https://kprf.ru/	Официальный сайт КПРФ
+2026-11-20T01:59:02.391Z	pcdob	200	422158	7429ms	text/html	https://pcdob.org.br/	PCdoB
+2026-11-20T01:59:00.289Z	cpim	200	96696	5325ms	text/html	https://cpim.org/	Communist Party Of India (Marxist)
+2026-11-20T01:59:00.290Z	icmlpo	200	928	5313ms	text/html	https://www.icmlpo.de/	ICMLPO-International Conference of Marxist-Leninist Parties and Organizations
+2026-11-20T01:59:01.074Z	idcommunism	200	345701	6004ms	text/html	https://www.idcommunism.com/	In Defense of Communism
+2026-11-20T01:59:01.223Z	monthlyreview	403	5908	6137ms	text/html	https://monthlyreview.org/	Just a moment...
+2026-11-20T01:59:03.937Z	dangcongsan	200	224707	4786ms	text/html	https://dangcongsan.vn/	Cổng thông tin điện tử Đảng Cộng sản Việt Nam
+2026-11-20T01:59:10.301Z	granma	ERR	0	10012ms			This operation was aborted
+2026-11-20T01:59:10.303Z	cubadebate	ERR	0	10013ms			This operation was aborted
+2026-11-20T01:59:04.784Z	kcna	ERR	0	3710ms			fetch failed
+2026-11-20T01:59:10.474Z	pflp	502	2527	9251ms	text/html	https://pflp.ps/	502 — Something went wrong · DEV CLOUD
+2026-11-20T01:59:06.131Z	jvp	403	93	3740ms	text/html	https://jvpsrilanka.com/	403 Forbidden Request forbidden by administrative rules.
+2026-11-20T01:59:06.392Z	tudeh	ERR	0	2455ms			fetch failed
+2026-11-20T01:59:07.643Z	cpp-ph	ERR	0	2859ms			fetch failed
+2026-11-20T01:59:09.386Z	sacp	200	125415	3255ms	text/html	https://www.sacp.org.za/	South African Communist Party (SACP)
+2026-11-20T01:59:09.883Z	pcp-pt	200	267871	3490ms	text/html	https://www.pcp.pt/	Partido Comunista Português
+2026-11-20T01:59:13.181Z	pce-es	200	1026803	5538ms	text/html	https://www.pce.es/	Partido Comunista de España
+2026-11-20T01:59:12.588Z	rifondazione	200	1329	3202ms	text/html	https://www.rifondazione.it/	Rifondazione Comunista
+2026-11-20T01:59:12.778Z	hrono	200	395	2895ms	text/html	https://hrono.ru/	
+2026-11-20T01:59:12.789Z	hrono-persons	200	395	2487ms	text/html	https://hrono.ru/person.html	
+2026-11-20T01:59:20.313Z	ruwiki-cpsu	ERR	0	10010ms			This operation was aborted
+2026-11-20T01:59:20.481Z	wikidata-stalin	ERR	0	10007ms			This operation was aborted
+2026-11-20T01:59:22.601Z	wikidata-sparql	ERR	0	10013ms			This operation was aborted
+2026-11-20T01:59:16.924Z	blinken-osa	200	809866	4146ms	text/html	https://archivum.org/	Blinken OSA Archivum | Facts for real
+2026-11-20T01:59:15.499Z	iisg	200	71972	2710ms	text/html	https://iisg.amsterdam/nl	IISG | Internationaal Instituut voor Sociale Geschiedenis
+2026-11-20T01:59:16.551Z	rgaspi	200	82022	3369ms	text/html	https://rgaspi.su/	- Российский государственный архив социально-политической истории (РГАСПИ)
+2026-11-20T01:59:19.040Z	archives-gov	200	29358	3541ms	text/html	https://www.archives.gov/	National Archives | Home
+2026-11-20T01:59:26.554Z	cia-readingroom	ERR	0	10003ms			This operation was aborted
+2026-11-20T01:59:26.940Z	history-state	ERR	0	10016ms			This operation was aborted
+2026-11-20T01:59:29.053Z	frus	ERR	0	10013ms			This operation was aborted
+2026-11-20T01:59:30.315Z	kathmandupost	ERR	0	10002ms			This operation was aborted
+2026-11-20T01:59:30.486Z	thehimalayantimes	ERR	0	10005ms			This operation was aborted
+2026-11-20T01:59:28.800Z	election-np	ERR	0	6199ms			fetch failed
+2026-11-20T01:59:28.053Z	dailymirror-lk	200	344799	1499ms	text/html	https://www.dailymirror.lk/	Daily Mirror - Sri Lanka Latest Breaking News and Headlines
+2026-11-20T01:59:29.073Z	sis-egypt	ERR	0	2133ms			fetch failed
+2026-11-20T01:59:30.385Z	hellenic-parliament	200	78969	2332ms	text/html	https://www.hellenicparliament.gr/	ΒΟΥΛΗ ΤΩΝ ΕΛΛΗΝΩΝ
+2026-11-20T01:59:31.085Z	ypes-ekloges	200	16955	2285ms	text/html	https://ekloges.ypes.gr/	Εκλογές 2024
+2026-11-20T01:59:30.776Z	tass	200	1786	1723ms	text/html	https://tass.ru/	
+2026-11-20T01:59:32.811Z	ria	200	190386	3738ms	text/html	https://ria.ru/	РИА Новости - события в Москве, России и мире сегодня: темы дня, фото, видео, инфографика, радио
+2026-11-20T01:59:31.961Z	tap-tn	ERR	0	1646ms			fetch failed
+2026-11-20T01:59:31.199Z	un-news	200	145514	814ms	text/html	https://news.un.org/en/	UN News | Global perspective Human stories
+2026-11-20T01:59:40.495Z	reuters	ERR	0	10009ms			This operation was aborted
+2026-11-20T01:59:31.424Z	apnews	403	5667	648ms	text/html	https://apnews.com/	Just a moment...
+2026-11-20T01:59:41.099Z	bbc	ERR	0	10014ms			This operation was aborted
+2026-11-20T01:59:41.207Z	aljazeera	ERR	0	10008ms			This operation was aborted
+2026-11-20T01:59:41.437Z	webarchive	ERR	0	10013ms			This operation was aborted
+2026-11-20T01:59:41.984Z	dw	ERR	0	10023ms			This operation was aborted
+2026-11-20T01:59:34.558Z	libyaherald	200	85438	1747ms	text/html	https://libyaherald.com/	Libya Herald - The Independent Libya daily online
+2026-11-20T01:59:44.563Z	middleeasteye	ERR	0	10005ms			This operation was aborted
+2026-11-20T01:59:50.510Z	theguardian	ERR	0	10015ms			This operation was aborted

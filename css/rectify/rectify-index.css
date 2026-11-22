@@ -348,3 +348,15 @@
                 max-height: 3.2em;
             }
         }
+
+/* 筹备中（不可点的"阅读全文"占位）：页面翻新脚本 _tools/research/refresh-pages-1.cjs 生成 */
+.article-card .soon-link {
+    display: inline-block;
+    padding: 2px 8px;
+    border: 1px dashed #c9b8ae;
+    border-radius: 10px;
+    color: #9b8b82;
+    font-size: 0.78rem;
+    cursor: default;
+}
+.dark-mode .article-card .soon-link { border-color: #555; color: #8a8a8a; }

@@ -1,0 +1,1940 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html;charset=UTF-8"/>
+<meta http-equiv="Content-Language" content="utf-8" />
+<meta content="all" name="robots" />
+<title>中央党史和文献研究院官网</title>
+<meta name="keywords" content="中国共产党历史和文献,党史,中央文献,党的理论,党的历史和理论,党史和文献,党的历史,党的历史和文献,党史文献,党的文献,中央文献,党和国家重要文献,党和国家领导人,编译,马恩经典,马克思主义传播,马克思主义中国化,国外马克思主义,马克思主义经典,共运史,文献研究室,党史研究室,编译局,中央党史和文献,理论研究,文献编辑,编译,马克思,列宁,马克思列宁" />
+<meta name="description" content="中央党史和文献研究院是党的历史和理论研究专门机构，是党中央直属事业单位" />
+<meta name="filetype" content="1" />
+<meta name="publishedtype" content="1" />
+<meta name="pagetype" content="2" />
+<meta name="catalogs" content="423644" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+
+<base target="_blank" />
+  <!-- 引入首页样式 -->
+     <link rel="stylesheet" href="/img/MAIN/2019/06/119328/css/common.css">
+     <link rel="stylesheet" href="/img/MAIN/2019/06/119328/css/index.css">
+     <link rel="stylesheet" href="/img/MAIN/2019/06/119328/css/idangerous.swiper.css">
+
+	<link rel="stylesheet" type="text/css" href="/img/MAIN/2019/06/119328/css/self_update.css"/>
+	<link rel="stylesheet" type="text/css" href="/img/MAIN/2019/06/119328/css/academy_organizations.css"/>
+	<link rel="stylesheet" type="text/css" href="/img/MAIN/2019/06/119328/css/hidden-frame.css"/>
+  <!-- 引入首式js -->
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/jquery-1.10.1.min.js"></script>
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/jquery-migrate-3.5.2.min.js"></script>
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/idangerous.swiper.min.js"></script>
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/jquery.SuperSlide.2.1.1.js"></script>
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/Carousel.js"></script>
+     <script type="text/javascript" src="/img/MAIN/2019/06/119328/js/swiper.js"></script>
+     
+<script type="text/javascript" src="/img/MAIN/2019/06/119328/js/academy_organizations.js"></script>
+<script>
+$(document).ready(function () {
+	try{
+		var swiper_top = new Swiper('.swiper_top', {
+			mode: 'vertical',
+			autoplay: 5000,
+			autoplayDisableOnInteraction: false,
+			speed: 1000,
+			loop: true,
+			slidesPerView: 1,
+			slidesPerGroup: 1,
+			paginationClickable: true,
+			mousewheelControl: false,
+			onSlideChangeEnd: function (swiper) {
+			}
+		});
+	}
+	catch(e){}
+	try{
+		$(".swiper-container-t1 div.swiper-slide").each(function(){
+			var ttdLink = $(this).find("a").attr("href");
+			//console.log($(this).find("a").attr("href"),ttdLink);
+			if(ttdLink == "http://www.dswxyjy.org.cn/GB/434461/index.html"){
+				$(this).find("a").attr("href",ttdLink+"?v="+Math.random());
+			}
+		})
+	}catch(e){}
+	try{
+		$(".topnews_list span").each(function(){
+			var ttdLink1 = $(this).find("a").attr("href");
+			//console.log($(this).find("a").attr("href"),ttdLink);
+			if(ttdLink1 == "http://www.dswxyjy.org.cn/GB/434461/index.html"){
+				$(this).find("a").attr("href",ttdLink1+"?v="+Math.random());
+			}
+		})
+	}catch(e){}
+    try {
+	  var t1Len = $(".swiper-container-t1").find("div.swiper-slide").length;
+	  if(t1Len>3){
+      var swiper_t1 = new Swiper('.swiper-container-t1', {
+        mode: 'horizontal',
+        autoplay: 5000,
+        autoplayDisableOnInteraction: false,
+        loop: true,
+        slidesPerView: 3,
+        slidesPerGroup: 1,
+        //pagination: '.swiper-pagination',
+        paginationClickable: true,
+        mousewheelControl: false,
+        onSlideChangeEnd: function (swiper) {
+        }
+      });
+      $(".swiper-container-t1").mouseenter(function () { //滑过悬停
+        swiper_t1.stopAutoplay();
+      }).mouseleave(function () { //离开开启
+        swiper_t1.startAutoplay();
+      });
+	  $(".swiper-container-t1").find("div.swiper-slide").css("text-align","center");
+	  }else{
+		  $(".swiper-container-t1").find("div.swiper-slide").eq(0).css("marginLeft","10px");
+		  $(".swiper-container-t1").find("div.swiper-slide").eq(0).css("marginRight","20px");
+		  $(".swiper-container-t1").find("div.swiper-slide").eq(1).css("marginRight","20px");
+	  }
+    } catch (e) {}
+	try {
+	  var t2Len = $(".swiper-container-t2").find("div.swiper-slide").length;
+	  if(t2Len>3){
+      var swiper_t2 = new Swiper('.swiper-container-t2', {
+        mode: 'horizontal',
+        autoplay: 5000,
+        autoplayDisableOnInteraction: false,
+        loop: true,
+        slidesPerView: 3,
+        slidesPerGroup: 1,
+        //pagination: '.swiper-pagination',
+        paginationClickable: true,
+        mousewheelControl: false,
+        onSlideChangeEnd: function (swiper) {
+        }
+      });
+      $(".swiper-container-t2").mouseenter(function () { //滑过悬停
+        swiper_t2.stopAutoplay();
+      }).mouseleave(function () { //离开开启
+        swiper_t2.startAutoplay();
+      });
+	  }else{
+		  $(".swiper-container-t2").find("div.swiper-slide").eq(0).css("marginRight","20px");
+		  $(".swiper-container-t2").find("div.swiper-slide").eq(1).css("marginRight","20px");
+	  }
+    } catch (e) {}
+	try{
+		var swiper_p9 = new Swiper('.swiper_p9', {
+			mode: 'horizontal',
+			autoplay: 5000,
+			autoplayDisableOnInteraction: false,
+			loop: true,
+			slidesPerView: 5,
+			slidesPerGroup: 1,
+			paginationClickable: true,
+			mousewheelControl: false,
+			onSlideChangeEnd: function (swiper) {
+			}
+		});
+		$(".swiper_p9").mouseenter(function () { //滑过悬停
+        	swiper_p9.stopAutoplay();
+      	}).mouseleave(function () { //离开开启
+        	swiper_p9.startAutoplay();
+      	});
+		$(document).on("click", ".p9_btn_prev", function (e) {
+			e.preventDefault()
+			swiper_p9.swipePrev();
+		});
+		$(document).on("click", ".p9_btn_next", function (e) {
+			e.preventDefault()
+			swiper_p9.swipeNext();
+		});
+	}
+	catch(e){}
+	try{
+		$(".p10_pic li").hover(function(){
+			if($(this).find("div.code")){				
+				$(this).find("div.code").stop().animate({top: "0px"},200).parent().addClass("active");
+			}
+		},function(){
+			$(this).find("div.code").stop().animate({top: "170px"},200).parent().removeClass("active");
+		})
+		$(".p10_picB li:gt(1)").find("span img").css("width",80);
+		$(".p10_picB li").eq(6).find("span img").css("width",90);
+	}catch(e){}
+	try{
+		$(".right_p2_list").find("li:gt(6)").hide();
+		$(".p8").find("div.line2").hide();		
+	}catch(e){}
+})	
+</script>
+<style>
+/*20200216*/
+.topnews{ width:1000px;}
+.topnews p{ font-size:26px; letter-spacing:0px; }
+.topnews p.topnews_list {letter-spacing:0; }
+ .logo_text .nav .nav_ul .nav_li .academy-organizations-hiddenframe ul li a{color:#000}
+.academy-organizations-hiddenframe{top:310px;}
+.xueshu_qikan_hiddenframe{top:260px}
+/*20191031*/
+.left_p3 {
+    margin-top: 20px;
+}
+.left_p5_right .left_p5_list li {
+    padding-left: 0px;
+    width: 320px;
+    background: none;
+}
+.left_p5_list li:last-child a {
+   font-family: DFPLiJinHeiW8;
+   color: #8D91AA;
+   padding-right: 48px;
+   background: url(/img/MAIN/2019/06/119328/images/shape.png)right no-repeat;
+ }
+ .left_p5_list li.gczy{
+   text-align:right;
+   width: 290px;
+ }
+.left_p6_left{
+	float: none;
+}
+.left_p6_title{
+	overflow: hidden;
+}
+.left_p6_title span {
+    float: left;
+	display: block;
+    width: auto;
+	min-width: 70px;
+	margin-right: 10px;
+    font-size: 14px;
+    font-family: DFPLiJinHeiW8;
+    color: #717382;
+    line-height: 22px;
+    border-bottom: none;
+    padding-bottom: 5px;
+	cursor: pointer;
+	text-align: center;
+}
+.left_p6_title span.select {
+	font-weight: 700;
+    font-size: 16px;
+    color: #c5181f;
+}
+.left_p6_list li {
+    padding-left: 0px;
+    width: 320px;
+	background: none;
+}
+.left_p6_list li:last-child a {
+   font-family: PingFangSC-Regular;
+   color: #333;
+   padding-right: 0;
+   background: none;
+}
+.nav_ul{
+position: relative;
+background:#C5181F;
+}
+.p8_list li{
+display: inline-block;
+float: left;
+margin-right: 15px;
+margin-bottom: 30px;
+}
+
+.left_title .span {
+    display: block;
+    float: left;
+    margin-left: 25px;
+    line-height: 27px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.left_title .span a {
+    color: rgb(197, 24, 31);
+}
+/*20200416*/
+.right_p1_title #tit{
+	overflow: hidden;
+}
+.top_ li.text,.left_title h2,.left_title2 h2,.left_p3_title h2,.left_p4_title h2,.left_p5_title h2,.left_p6_title h2{
+	width: auto;
+}
+.logo_text .nav .nav_ul .nav_li{
+	width: 955px;
+	height: 60px;
+}
+.logo_text .nav .nav_ul .nav_li a{
+	font-size: 16px!important;
+}
+/*20200420*/
+.left_p6_title div.pdLink {
+    display: block;
+    float: right;
+    margin-right: 25px;
+    line-height: 28px;
+    font-size: 16px;
+    font-weight: bold;
+	color: #c5181f;
+}
+.left_p6_title div.pdLink a{
+	color: #c5181f;
+}
+.left_p6_title div.pdLink a.link1 {
+	display: block;
+}
+.left_p6_title div.pdLink a.link2 {
+	display: none;
+}
+@media (min-device-width: 320px) and (max-width: 689px), (max-device-width: 480px) {
+	.left_p6_title div.pdLink a.link1 {
+		display: none;
+	}
+	.left_p6_title div.pdLink a.link2 {
+		display: block;
+	}
+}
+/*20200612*/
+.t2a{
+	width: 680px;
+    height: 105px;
+    margin-top: 20px;
+	margin-right: -20px;
+	overflow: hidden;
+}
+.t2a div{
+	width: 320px;
+	margin-right: 20px;
+	float: left;
+}
+.t2a img {
+}
+/*20200812*/
+.tuijian ul li {
+	display: block;
+	width: 100%;
+	height: 66px;
+	overflow: hidden;
+	margin: 0 auto;
+	padding-left: 0;
+	background: none;
+	font-size: 17px;
+}
+.tuijian ul li p {
+    display: table-cell;
+    vertical-align: middle;
+    width: 380px;
+    height: 66px;
+	overflow: hidden;
+    line-height: 20px;
+    text-align: left;
+}
+/*20200901*/
+.right_p3 {
+    margin-top: 15px;
+}
+.right_p3_list li {
+    margin-top: 12px;
+}
+.right_p4 {
+    margin-top: 20px;
+}
+.left_p5_title h5.gczy{
+    float: right;
+    font-family: DFPLiJinHeiW8;
+    color: #8D91AA;
+    margin-right: 15px;
+    font-size: 14px;
+    line-height: 28px;
+}
+.left_p5_title h5.gczy a{
+    color: #8D91AA;
+    padding-right: 18px;
+    background: url(/img/MAIN/2019/06/119328/images/shape.png) right no-repeat;
+}
+.left_p5_list li:last-child a {
+    font-family: PingFangSC-Regular;
+    color: #333;
+    padding-right: 0;
+    background: none;
+}
+/*20200907*/
+.left_p5_title .span{
+	display: block;
+	float: left;
+	margin-left: 25px;
+	line-height: 27px;
+	font-size: 15px;
+	font-weight: bold;
+}
+.left_p5_title .span a{
+	color: rgb(197, 24, 31);
+}
+/*20200915*/
+.swiper-box-t1{
+	overflow: hidden;
+	width: 1020px;
+	margin: 20px auto 0;	
+}
+.swiper-box-t2{
+	overflow: hidden;
+	width: 680px;
+    height: 105px;
+	margin-top: 20px;
+    margin-right: -20px;
+}
+/*20201120*/
+.logo_text {
+    width: 100%;
+    height: 270px;
+    background: url(/img/MAIN/2019/06/119328/images/logo_text_bg.png) top center no-repeat;
+    margin-top: -8px;
+}
+.logo_text .nav {
+    margin-top: 55px;
+}
+.logo_text div.w1000{
+	position: relative;
+}
+.logo_text div.swiper_top{
+	width: 730px;
+	height: 100px;
+	overflow: hidden;
+	position: absolute;
+	top: 50px;
+	left: 110px;
+}
+.logo_text div.swiper_top div.swiper-slide{
+	text-align: left;
+	overflow: hidden;
+}
+.content{
+	width: 100%;
+}
+.p1_bg{
+	width: 100%;
+    height: 300px;
+    margin-top: 30px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_bg.png) top center no-repeat;
+}
+.p1 {
+    width: 1000px;
+    height: 300px;
+    margin-top: 0px;
+    background: none;
+}
+.p2 {
+    margin-top: 30px;
+}
+.swiper-box-t2{
+	overflow: hidden;
+	width: 1020px;
+    height: 105px;
+	margin-top: 20px;
+/*margin-right: -20px;*/
+}
+.left_p1{	
+	height: 305px;
+	padding-top: 5px;
+}
+.left_ul li{
+	padding-top: 15px;
+}
+.left_ul li p {
+    line-height: 22px;
+overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.left_ul li p span.author{
+    cursor: pointer;
+}
+.left_p2 {
+    margin-top: 20px;	
+    height: 305px;
+	padding-top: 5px;
+}
+.left_ul2 li{
+	padding-top: 15px;
+}
+.left_ul2 li p {
+    line-height: 22px;
+overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.left_ul2 li p span.author{
+    cursor: pointer;
+}
+.left_p4_list li,.left_p5_list li{
+	line-height: 36px;
+}
+.left_p6_list{
+	height: 190px;
+	padding-top: 3px;
+}
+.right_p1 {
+	height: 290px;
+	padding-top: 5px;
+    padding-bottom: 15px;
+}
+.right_p2 {
+    height: 290px;	
+	padding-top: 5px;
+	padding-bottom: 15px;
+}
+.right_p2_list li {
+    line-height: 38px;
+}
+.right_p3 {
+    margin-top: 20px;
+}
+.right_p4 {
+    padding-bottom: 5px;
+}
+.right_p4_list {
+    margin-top: 10px;
+}
+.right_p4_list li{
+	line-height: 36px;
+}
+.right_p5{
+	margin-top: 15px;
+}
+.right_p6 {
+    width: 320px;
+    height: auto;
+    margin-top: 20px;
+    background: #FAFAFB;
+}
+.right_p6_title {
+    position: relative;
+	z-index: 5;
+}
+.right_p6_carousel{
+	margin-top: -20px;
+}
+.right_p6_line{
+	width: 90%;
+	border-top: 1px dashed #ccc;
+	margin-top: 5px;
+}
+.right_p6_list_title{
+	width: 100%;
+	margin-top: -5px;
+}
+.right_p6_list_title h6{
+	float: right;
+    font-size: 12px;
+    font-family: MicrosoftYaHei;
+    line-height: 24px;
+    cursor: pointer;
+}
+.right_p6_list {
+	margin: 10px auto;
+}
+.right_p6_list li {
+	width: 300px;
+	line-height: 35px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-size: 16px;
+	font-family: PingFangSC-Regular;
+	font-weight: 400;
+	color: #333;
+	width: 300px;
+	padding-left: 15px;
+	text-indent: 0;
+}
+.right_p6_list li:first-child {
+	margin-top: 0px
+}
+.poster-item-title{
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.p8 {
+    margin: 20px auto 30px;
+}
+.p8_list {
+    height: 350px;
+}
+/*p9*/
+.p9 {
+    margin: 30px auto;
+}
+.p9_title {
+    width: 1000px;
+    line-height: 60px;
+    position: relative;
+}
+.p9_title h2{
+  font-size:22px;
+  font-family:DFPLiJinHeiW8;
+  color:#D43E42;
+  text-align: center;
+  line-height:60px;
+  font-weight:600;
+}
+.p9_title h2:before, .p9_title h2:after{
+  content: " ";
+  display: inline-block;
+  width: 25px;
+  height: 12px;
+  margin-right: 10px;
+  background: url(/img/MAIN/2019/06/119328/images/h5.png) center 3px no-repeat;
+}
+.p9_title h2:after{
+  margin-left: 5px;
+}
+.p9_title h6{
+  position: absolute;
+  right: 2px;
+  top:20px;
+}
+.swiper_p9_pos{	
+	width: 1000px;
+	height: 235px;
+	margin: 0;
+	overflow: visible;
+	position: relative;
+}
+.swiper_p9{
+	width: 1035px;
+	height: 235px;
+	margin: 0;
+	overflow: hidden;
+}
+.swiper_p9 div.swiper-slide{
+}
+.swiper_p9 div.swiper-slide div.box{
+	width: 170px;
+	height: 235px;
+	margin: 0;
+	overflow: hidden;
+}
+.p9_btn_prev,.p9_btn_next{
+	width: 31px;
+    height: 54px;
+    position: absolute;
+    top: 50%;
+    margin-top: -27px;
+    cursor: pointer;
+}
+.p9_btn_prev{
+    background: url(/img/MAIN/2019/06/119328/images/p9_btn_left.png) center center no-repeat;
+	left: -41px;
+}
+.p9_btn_next{
+    background: url(/img/MAIN/2019/06/119328/images/p9_btn_right.png) center center no-repeat;
+	right: -41px;
+}
+/*p10*/
+.p10 {
+    margin: 30px auto;
+}
+.p10_title {
+    width: 1000px;
+    line-height: 60px;
+    position: relative;
+}
+.p10_title h2{
+  font-size:22px;
+  font-family:DFPLiJinHeiW8;
+  color:#D43E42;
+  text-align: center;
+  line-height:60px;
+  font-weight:600;
+}
+.p10_title h2:before, .p10_title h2:after{
+  content: " ";
+  display: inline-block;
+  width: 25px;
+  height: 12px;
+  margin-right: 10px;
+  background: url(/img/MAIN/2019/06/119328/images/h5.png) center 3px no-repeat;
+}
+.p10_title h2:after{
+  margin-left: 5px;
+}
+.p10_title h6{
+  position: absolute;
+  right: 2px;top:20px;
+}
+.p10_pic{
+	width: 1040px;
+	margin: 0 0 25px -15px;
+}
+.p10_pic li{
+	width: 123px;
+	min-height: 155px;
+	overflow: hidden;
+	float: left;
+	margin-left: -8px;
+	position: relative;
+	cursor: pointer;
+}
+.p10_pic li p{
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	font-family: PingFangSC, PingFangSC-Regular;
+	text-align: center;
+	color: #333333;
+}
+.p10_pic li div.code{
+	width: 115px;
+	height: 115px;
+	background: #fff;
+	text-align: center;
+	position: absolute;
+	top: 170px;
+	left: 4px;
+}
+.p10_pic li div.code img{
+	width: 115px;
+	height: 115px;
+}
+/*20210108*/
+.div_list p {
+    padding-left: 100px;
+}
+.div_list p:nth-child(odd) {
+    padding-left: 25px;
+}
+/*20210218*/
+.topnews p {
+    line-height: 1.2;
+    margin: 30px auto;
+}
+/*20210225*/
+.div_list p{
+	line-height: 26px;	
+}
+/*20210316*/
+.tl_banner1 {
+    margin: 20px auto 0;
+}
+.left_p2 {
+    margin-top: 0px;
+}
+.right_p2 {
+    margin-top: 0px;
+}
+/*20210402*/
+.p1_bg {
+    height: 298px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_bg.jpg) top center no-repeat;
+}
+/*20210513*/
+.swiper-container-focus .swiper-slide img{
+    width: 555px;
+	height: 366px;
+object-fit: contain;
+/*background: #c10000;*/
+}
+/*20210623*/
+body{
+    min-width: 1280px;
+    /* overflow-x: scroll !important; */
+}
+.banner_big {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.banner_bg{
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 50%;
+}
+.banner_title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-left: -2587px;
+    opacity: 0;
+}
+.banner_top{
+	display: none;
+    height: 360px;
+    background: url("/img/MAIN/2019/06/119328/images/cpc100/banner.jpg") top center no-repeat;
+}
+/*20210712*/
+.p10_pic li{
+	width: 122px;
+	min-height: 155px;
+	overflow: hidden;
+	float: left;
+	margin-left: -8px;
+	position: relative;
+	cursor: pointer;
+}
+.p10_pic li span{
+	display: inline-block;
+	display: table-cell;
+	width: 122px;
+	height: 122px;
+	overflow: hidden;
+	vertical-align: middle;
+	text-align: center;
+}
+.p10_pic li span img{
+	width: 114px;
+	height: auto;
+	vertical-align: middle;
+}
+.p10_pic li div.code{
+	width: 120px;
+	height: 120px;
+	left: 1px;
+	z-index: 2;
+}
+.p10_pic li div.code img{
+	width: 120px;
+	height: 120px;
+}
+.p10_pic li div.code_five{
+	width: 630px;
+	height: 165px;
+}
+.p10_pic li div.code_five div{
+	width: 120px;
+	height: 150px;
+	float: left;
+	margin-top: 5px;
+	margin-right: 5px;
+	text-align: center;
+}
+.p10_pic li div.code_five div i{
+	font-style: normal;
+	font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: PingFangSC, PingFangSC-Regular;
+    text-align: center;
+    color: #333333;
+}
+.p10_pic li div.code_two{
+	width: 250px;
+}
+.p10_pic li div.code_four{
+	width: 500px;
+}
+.p10_pic li.active{
+	overflow: visible;
+}
+/*
+.p10_picA{
+	width: 1000px;
+	margin: 0 0 25px 0;
+}
+.p10_picA li{
+	width: 125px;
+	min-height: 155px;
+	overflow: hidden;
+	float: left;
+	margin-left: 0px;
+	position: relative;
+	cursor: pointer;
+}
+*/
+/*20220420*/
+.academy-organizations-hiddenframe {
+    left: 520px;
+    top: 79px;
+}
+.xueshu_qikan_hiddenframe{
+    right: -10px;
+    top: 33px;
+}
+/*20220816*/
+.p1_bg {
+    width: 100%;
+    min-height: 300px;
+	height: 350px;
+    margin-top: 30px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_bg_new.jpg) bottom center no-repeat;
+}
+.p1 {
+    width: 1000px;
+    height: 350px;
+    margin-top: 0px;
+    background: none;
+}
+.p1>a {
+    display: block;
+    width: 100%;
+    height: 41px;	
+    background: url(/img/MAIN/2019/06/119328/images/p1_title_new.jpg) center center no-repeat;
+    margin-top: 48px;
+}
+.p1_zt_box{
+	margin: 30px auto;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 1;
+	text-align: center;
+	color: #c5181f;
+}
+.p1_zt_box span{
+	padding: 0 1px 0 0;
+	color: #c5181f;
+}
+.p1_zt_box a{
+	padding: 0 8px;
+	color: #c5181f;
+}
+/*20230116*/
+.p8_list li span {
+    width: 210px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+/*20230220*/
+.p1_zt_box {
+    margin: 30px auto;
+    line-height: 1.4;
+}
+/*20230412*/
+.p1_bg {
+    width: 100%;
+    min-height: 300px;
+	height: 480px;
+    margin-top: 30px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_bg_new_0412.jpg) bottom center no-repeat;
+}
+.p1 {
+    width: 1000px;
+    height: 480px;
+    margin-top: 0px;
+    background: none;
+}
+.p1>a {
+    display: block;
+    width: 100%;
+    height: 86px;	
+    background: url(/img/MAIN/2019/06/119328/images/p1_title_new_0412.png) center center no-repeat;
+    margin-top: 48px;
+}
+/*20230421*/
+.p1>a {
+    display: block;
+    width: 100%;
+    height: 86px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_title_new_0421.png) center center no-repeat;
+    margin-top: 48px;
+}
+/*20230426*/
+.p1_bg {
+    width: 100%;
+    min-height: 300px;
+    height: 480px;
+    margin-top: 30px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_bg_new_0511.jpg) bottom center no-repeat;
+}
+.p1>a {
+    display: block;
+    width: 100%;
+    height: 103px;
+    background: url(/img/MAIN/2019/06/119328/images/p1_title_new_0426.png) center center no-repeat;
+    margin-top: 38px;
+}
+
+</style>
+
+
+<script>
+// local tab切换
+$(function(){
+	var localTitNum = 0;
+	var localCanMove = true;
+	$('#localTit span').mouseenter(function() {
+		localCanMove = false;
+		clearInterval(local_timer);
+		localTitNum = $(this).index();
+		$(this).addClass('select').siblings().removeClass('select');
+		$('#localTit h6').eq(localTitNum).show().siblings().hide();
+		$('#localCon ul.left_p6_list').eq(localTitNum).show().siblings().hide();
+	});
+	$(".left_p6_left").mouseenter(function(){//只要用户鼠标在这个区域内，就不自动跳转
+        localCanMove=false;
+    }).mouseleave(function(){
+        clearInterval(local_timer);
+        setTimeout(function(){localCanMove=true;},5000);//5秒后自动切换
+    });
+	function local_timer(){
+        if(localCanMove){
+            localTitNum++;
+            if(localTitNum==$('#localTit span').length){
+                localTitNum=0;
+            }
+            $('#localTit span').eq(localTitNum).addClass('select').siblings().removeClass('select');
+            $('#localTit h6').eq(localTitNum).show().siblings().hide();
+            $('#localCon ul.left_p6_list').eq(localTitNum).show().siblings().hide();
+        } 
+    }
+	setInterval(local_timer,5000);//每5秒切换
+	//
+	$(".left_p1 li").each(function(){
+//		var leftP1Title = $(this).children("a").attr("title");
+//		if(leftP1Title == "社会主义社会治理中法治和德治的价值统一性"){
+//			$(this).find("span.postfix").show();
+//		}
+//		var leftP1Title = $(this).children("a").attr("title");
+//		if(leftP1Title == "坚持和加强党的领导的三重逻辑"){
+//			$(this).find("span.postfix").show();
+//		}
+		var leftP1PostFix = $(this).find("span.postfix").text();
+		if( leftP1PostFix != "来源：" ){
+			$(this).find("span.postfix").show();
+			$(this).find("span.postfix").css("margin-right","10px");
+			$(this).find("span.origin").hide();
+		}
+	})
+	$(".left_p2 li").each(function(){
+		var leftP2PostFix = $(this).find("span.postfix").text();
+		if( leftP2PostFix != "来源：" ){
+			$(this).find("span.postfix").show();
+			$(this).find("span.postfix").css("margin-right","10px");
+			$(this).find("span.origin").hide();
+		}
+	})
+	//20231016
+//	$(".p8_list").find("li").eq(3).after('<div class="p8_title p8_title_s"><h2>【全国党史和文献部门优委短视频作品展播】</h2></div>');
+})
+</script>
+<style>
+	.p8_title_s{
+		margin-top: -30px;
+	}
+	.p8_title_s h2{
+		font-size: 18px;
+	}
+	.p8_title_s h2:before, .p8_title_s h2:after{
+		display: none;
+	}
+	
+/*20240930add*/
+html,body {
+    min-width: 1480px;
+}
+
+/*20260630*/
+.left_p3_title .span {
+    display: block;
+    float: left;
+    margin-left: 25px;
+    line-height: 27px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.left_p3_title .span a {
+    color: rgb(197, 24, 31);
+}
+</style>
+ </head>
+ <body>
+	<!--<div class="bannerTop" style="height: 538px; background: url(/img/MAIN/2026/02/122714/images/banner_top_home.jpg) top center no-repeat;"><a href="/GB/427277/461866/index.html" target="_blank" style="display: block; width: 100%; height: 538px;"></a></div>-->
+     <div class='body'>
+		<!-- nav -->
+		<div class='logo '>
+			<ul class='top_ clearfix'>
+<li class='weibo'>
+<div class='wb_hover' style="z-index: 9;">
+ <i><img src="/img/MAIN/2019/06/119328/images/p10_code01.png" alt=""></br>"党史网"微博 </i>
+</div>
+ </li> 
+
+<li class='weixin' style="padding: 15px 10px 0 20px; z-index: 8;">
+<div class='w_hover' style="left: 50px;">
+ <i><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code05.jpg" alt=""></br>党的历史和文献</i>
+</div>
+ </li> 
+
+ <li class='text'><a href="https://www.theorychina.org.cn/" target="_blank">理论中国网</a></li></ul>
+		</div>     
+        <div class='logo_text  clearfix'>
+			<div class='w1000 clearfix'>
+				<div class="swiper_top">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide"><img src="/img/MAIN/2019/06/119328/images/logo_text1.png" width="725" height="100" ></div>
+						<div class="swiper-slide"><img src="/img/MAIN/2019/06/119328/images/logo_text2.png" width="725" height="100" ></div>
+					</div>
+				</div>
+				<div class='sou clearfix'> <li>
+  <form action="https://www.dswxyjy.org.cn/GB/458021/index.html" name="searchForm" id="searchForm" method="get" target="_blank">
+  <input type="text" name="keywords" Id="keyword" placeholder="搜索" autocomplete="off">
+  <span><input name="SearchSubmit" type="image" id="submitButton" src="/img/MAIN/2019/06/119328/images/Shape1.png"></span>
+  </form>
+</li>
+<script>
+$('#searchForm').submit(function() {
+	$keyword = $('#keyword');
+	$keyword.val(escape(($keyword.val())));
+});
+$('#submitButton').click(function() {
+	$('#searchForm').submit();
+	$('#keyword').val('');
+});
+</script></div>
+                <div class='nav clearfix'>                 
+                	<div class='nav_ul clearfix'>
+						<div class="ifrBox" data-url="/img/MAIN/2019/06/119328/copy_nav.html"></div>
+                	</div>
+           		</div>
+            </div>
+        </div>
+	 </div>
+             
+       
+<!--end nav -->
+<div class='w1000 content'>
+	<!-- 头条 -->
+	<div class='topnews'>
+		<p><a href='/n1/2026/1120/c423712-40837493.html' > 习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话 </a>
+</p>  <p class='topnews_list'><span><a href='/n1/2026/1030/c423712-40824384.html' target=_blank title=" 中共二十届五中全会在京举行 "> 中共二十届五中全会在京举行 </a></span>
+<span><a href='/n1/2026/1102/c423712-40825751.html' target=_blank title=" 《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》 "> 《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》 </a></span>
+<span><br></span><span><a href='/n1/2026/1101/c423712-40825412.html' target=_blank title="习近平：关于《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》的说明">习近平：关于《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》的说明</a></span>
+<span><br></span><span><a href='/n1/2026/1031/c423712-40824986.html' target=_blank title="党的二十届五中全会侧记">党的二十届五中全会侧记</a></span>
+<span><a href='/n1/2026/1103/c423712-40826621.html' target=_blank title="《决定》诞生记 ">《决定》诞生记 </a></span>
+<span><a href='/n1/2026/1031/c423712-40825006.html' target=_blank title="中共中央举行新闻发布会解读党的二十届五中全会精神">中共中央举行新闻发布会解读党的二十届五中全会精神</a></span>
+<span><a href="https://www.dswxyjy.org.cn/GB/427277/462777/index.html" target="_blank" rel="noopener">专题 </a></span></p>  
+ 	</div>
+	<!-- p1 -->
+	<div class="p1_bg clearfix">
+		<div class='w1000 p1 clearfix'>    
+			<a href='/GB/427277/422505/index.html'></a>
+			<div class="clearfix">
+				<ul class='p1_ul'>
+                      <p><a href='/GB/427277/422505/425528/index.html'>学习路上</a></p><li><a href='/n1/2026/1115/c423712-40834133.html' target=_blank title="携手共建亚太命运共同体">携手共建亚太命运共同体</a></li>
+<li><a href='/n1/2026/1113/c423712-40833017.html' target=_blank title=" 在纪念孙中山先生诞辰160周年大会上的讲话 "> 在纪念孙中山先生诞辰160周年大会上的讲话 </a></li>
+<li><a href='/n1/2026/1102/c423712-40825752.html' target=_blank title=" 关于《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》的说明 "> 关于《中共中央关于持之以恒推进全面从严治党若干…</a></li>
+<li><a href='/n1/2026/1023/c423712-40820054.html' target=_blank title=" 在纪念中国工农红军长征胜利90周年大会上的讲话 "> 在纪念中国工农红军长征胜利90周年大会上的讲话 </a></li>
+<li><a href='/n1/2026/1015/c423712-40815480.html' target=_blank title="以更高标准、更实举措推进全面从严治党">以更高标准、更实举措推进全面从严治党</a></li>
+
+</ul> 
+				<ul class='p1_ul   '>
+                        <p><a href='http://www.dswxyjy.org.cn/GB/427277/422505/422511/index.html'>理论阐释</a></p><li><a href='/n1/2026/1119/c427152-40837042.html' target=_blank title=" 以党的政治建设为统领持之以恒推进全面从严治党（深入学习贯彻习近平新时代中国特色社会主义思想） "> 以党的政治建设为统领持之以恒推进全面从严治党（…</a></li>
+<li><a href='/n1/2026/1118/c422511-40836278.html' target=_blank title=" 科学把握推进制度型开放的战略意义和实践要求（深入学习贯彻习近平新时代中国特色社会主义思想·《习近平谈治国理政》第一至五卷通读） "> 科学把握推进制度型开放的战略意义和实践要求（深…</a></li>
+<li><a href='/n1/2026/1117/c427152-40835484.html' target=_blank title=" 持续增强党的政治领导力（深入学习贯彻习近平新时代中国特色社会主义思想） "> 持续增强党的政治领导力（深入学习贯彻习近平新时…</a></li>
+<li><a href='/n1/2026/1117/c427152-40835478.html' target=_blank title="全面从严治党必须持之以恒">全面从严治党必须持之以恒</a></li>
+<li><a href='/n1/2026/1116/c427152-40834700.html' target=_blank title=" 深刻把握持之以恒推进全面从严治党的原则（深入学习贯彻习近平新时代中国特色社会主义思想） "> 深刻把握持之以恒推进全面从严治党的原则（深入学…</a></li>
+
+</ul> 
+				<ul class='p1_ul   '>
+                        <p><a href='http://www.dswxyjy.org.cn/GB/427277/422505/422509/index.html'>贯彻落实</a></p><li><a href='/n1/2026/1120/c427152-40837507.html' target=_blank title=" 锤炼坚强党性  保持政治本色（深入学习贯彻习近平新时代中国特色社会主义思想） "> 锤炼坚强党性  保持政治本色（深入学习贯彻习近…</a></li>
+<li><a href='/n1/2026/1119/c427152-40837045.html' target=_blank title="确保党长期执政的重大战略部署——持之以恒推进全面从严治党的重大意义">确保党长期执政的重大战略部署——持之以恒推进全面…</a></li>
+<li><a href='/n1/2026/1119/c427152-40837044.html' target=_blank title="推进新时代党的建设新的伟大工程的纲领性文件">推进新时代党的建设新的伟大工程的纲领性文件</a></li>
+<li><a href='/n1/2026/1119/c427152-40837043.html' target=_blank title="深刻理解持之以恒推进全面从严治党">深刻理解持之以恒推进全面从严治党</a></li>
+<li><a href='/n1/2026/1110/c427152-40831186.html' target=_blank title=" 以中华民族大团结促进中国式现代化的科学指南（深入学习贯彻习近平新时代中国特色社会主义思想·《习近平谈治国理政》第一至五卷通读） "> 以中华民族大团结促进中国式现代化的科学指南（深…</a></li>
+
+</ul> 
+			</div>
+			<div class="p1_zt_box">
+				<span style="float:left;">热点聚焦：</span>
+<div class="textBox" style="float:left;"><a href="https://www.dswxyjy.org.cn/GB/427152/462316/index.html" target="_blank">深入学习贯彻习近平党建思想</a><a href="https://www.dswxyjy.org.cn/GB/427152/447940/index.html">深入学习贯彻习近平文化思想</a><a href="https://www.dswxyjy.org.cn/GB/427152/461050/">学习《习近平谈治国理政》第五卷</a><a href="https://www.dswxyjy.org.cn/GB/427277/422505/422512/index.html">习近平总书记重要著作数字图书</a></div>
+<style>
+.p1_zt_box {
+    margin: 40px auto 15px;
+    font-size: 15px;
+    text-align: left;
+    margin-left: 30px;
+    overflow: hidden;
+}
+</style>
+			</div>
+		</div>
+	</div>
+         
+	<!-- p2 -->
+	<div class='w1000 p2 clearfix'>
+		<div class='p2_left'>
+			<div class="swiper-container-focus">
+                        <div class="swiper-wrapper"><div class="swiper-slide" style="height:416px;"> <div class="shadow"></div><p></p><a href="https://www.dswxyjy.org.cn/n1/2026/1022/c423712-40819684.html" target=_blank><img src="/NMediaFile/2026/1022/MAIN1792651023873NXCYXSQ6LY.jpeg" width="555" height='366' alt="习近平出席纪念中国工农红军长征胜利90周年大会并发表重要讲话"/><div class="shadow"></div><p>习近平出席纪念中国工农红军长征胜利90周年大会并发表重要讲话</p></a></div>
+<div class="swiper-slide" style="height:416px;"> <div class="shadow"></div><p></p><a href="https://www.dswxyjy.org.cn/n1/2026/1118/c427134-40836495.html" target=_blank><img src="/NMediaFile/2026/1119/MAIN17950538415114NDCDP4N4X.jpeg" width="555" height='366' alt="坚持人民至上价值取向 向世界阐释持之以恒推进全面从严治党的伟大成就和系统部署"/><div class="shadow"></div><p>坚持人民至上价值取向 向世界阐释持之以恒推进全面从严治党的伟大成就和系统部署</p></a></div>
+<div class="swiper-slide" style="height:416px;"> <div class="shadow"></div><p></p><a href="https://www.dswxyjy.org.cn/n1/2026/1119/c428186-40836980.html" target=_blank><img src="/NMediaFile/2026/1119/MAIN1795054304897YTO1KQQN61.jpeg" width="555" height='366' alt="中国中共党史学会第九届理事会第二次会议在京召开"/><div class="shadow"></div><p>中国中共党史学会第九届理事会第二次会议在京召开</p></a></div>
+<div class="swiper-slide" style="height:416px;"> <div class="shadow"></div><p></p><a href="https://www.dswxyjy.org.cn/n1/2026/1105/c427134-40828461.html" target=_blank><img src="/NMediaFile/2026/1105/MAIN179387367580099JN6YBK64.jpg" width="555" height='366' alt="中央党史和文献研究院召开全院大会学习贯彻党的二十届五中全会精神"/><div class="shadow"></div><p>中央党史和文献研究院召开全院大会学习贯彻党的二十届五中全会精神</p></a></div>
+</div>
+                       <div class="swiper-pagination"></div>
+                    </div> 
+			<div class='tuijian clearfix'><i></i>	  <ul class="news_li"><li><p><a href='/n1/2026/0628/c427152-40749071.html' target=_blank title="深入学习领会习近平党建思想的科学内涵">深入学习领会习近平党建思想的科学内涵</a></p></li>
+<li><p><a href='/n1/2026/1019/c427152-40817138.html' target=_blank title=" 学习《习近平文化文选》第一卷、第二卷座谈会发言摘编 "> 学习《习近平文化文选》第一卷、第二卷座谈会发言摘编 </a></p></li>
+<li><p><a href='/n1/2026/1020/c427152-40817783.html' target=_blank title=" 深入学习贯彻习近平文化思想，筑牢强国建设、民族复兴的文化根基 "> 深入学习贯彻习近平文化思想，筑牢强国建设、民族复兴的文化根基 </a></p></li>
+<li><p><a href='/n1/2026/0624/c427152-40746162.html' target=_blank title=" 深刻认识习近平党建思想的特殊重要地位（深入学习贯彻习近平新时代中国特色社会主义思想） "> 深刻认识习近平党建思想的特殊重要地位（深入学习贯彻习近平新时代中国特色社会主义思想） </a></p></li>
+<li><p><a href='/n1/2026/1105/c427152-40828288.html' target=_blank title="关于深化习近平文化思想体系化学理化研究阐释的几个问题">关于深化习近平文化思想体系化学理化研究阐释的几个问题</a></p></li>
+</ul> <ul class="swap"></ul>
+			 
+	</div> 
+		</div>
+		<div class='p2_right more'>
+			<div class='p2_title clearfix'>
+                        <h2>时政要闻</h2>
+                        <h6><a href="/GB/423712/index.html">更多</a></h6>
+                    </div>
+                    <ul class='p2_ul'><li><a href='/n1/2026/1120/c423712-40837493.html' target=_blank title=" 习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话 "> 习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话 </a></li>
+<li><a href='/n1/2026/1120/c423712-40837494.html' target=_blank title=" 习近平主持中俄美元首会晤 "> 习近平主持中俄美元首会晤 </a></li>
+<li><a href='/n1/2026/1120/c423712-40837495.html' target=_blank title=" 习近平会见美国总统特朗普 "> 习近平会见美国总统特朗普 </a></li>
+<li><a href='/n1/2026/1120/c423712-40837496.html' target=_blank title="习近平对老龄工作作出重要指示">习近平对老龄工作作出重要指示</a></li>
+<li><a href='/n1/2026/1120/c423712-40837497.html' target=_blank title=" 建设亚太共同体，续写“亚太奇迹”新篇章 "> 建设亚太共同体，续写“亚太奇迹”新篇章 </a></li>
+<li><a href='/n1/2026/1120/c423712-40837498.html' target=_blank title=" 中俄美元首和平宣言 "> 中俄美元首和平宣言 </a></li>
+</ul> 
+			<div class='p2_title title2 clearfix'>
+                            <h2>本院动态</h2>
+                            <h6><a href="/GB/427134/index.html">更多</a></h6>
+                        </div>
+                        <ul class='p2_ul'><li><a href='/n1/2026/1119/c428186-40836980.html' target=_blank title="中国中共党史学会第九届理事会第二次会议在京召开">中国中共党史学会第九届理事会第二次会议在京召开</a></li>
+<li><a href='/n1/2026/1118/c427134-40836495.html' target=_blank title="坚持人民至上价值取向 向世界阐释持之以恒推进全面从严治党的伟大成就和系统部署">坚持人民至上价值取向 向世界阐释持之以恒推进全面从严治党的伟大成就和系统部署</a></li>
+<li><a href='/n1/2026/1112/c427134-40832753.html' target=_blank title="学习贯彻党的二十届五中全会精神中央宣讲团成员曲青山在浙江宣讲">学习贯彻党的二十届五中全会精神中央宣讲团成员曲青山在浙江宣讲</a></li>
+<li><a href='/n1/2026/1105/c427134-40828461.html' target=_blank title="中央党史和文献研究院召开全院大会学习贯彻党的二十届五中全会精神">中央党史和文献研究院召开全院大会学习贯彻党的二十届五中全会精神</a></li>
+<li><a href='/n1/2026/1018/c427134-40816623.html' target=_blank title="曲青山在青海省委理论学习中心组（扩大）学习会上作专题辅导报告">曲青山在青海省委理论学习中心组（扩大）学习会上作专题辅导报告</a></li>
+<li><a href='/n1/2026/1111/c427134-40832008.html' target=_blank title="全国党史和文献部门宣教工作培训班在四川长征干部学院泸州四渡赤水分院举办">全国党史和文献部门宣教工作培训班在四川长征干部学院泸州四渡赤水分院举办</a></li>
+</ul> 
+		</div>
+	</div>
+	<!-- t1 通栏图片 -->
+	<style>
+.tl_banner1 { width: 1020px; margin: 20px auto 0;}
+.tl_banner1 img{ float: left; padding: 0 5px;}
+</style>
+<div class="tl_banner1 w1000 clearfix"><a href="https://www.dswxyjy.org.cn/GB/427277/462777/index.html" target="_blank"><img src="/NMediaFile/2026/1030/MAIN1793325739745R4B5CM8FSW.jpg" width="500" height="100"/></a>
+<a href="https://www.dswxyjy.org.cn/GB/427277/461804/index.html" target="_blank"><img src="/NMediaFile/2026/0304/MAIN1772616198674C88S27MBCB.jpg" width="500" height="100"/></a>
+</div>
+	
+	<!-- p -->
+	<div class='w1000 p clearfix'>
+		<div class='p_left'>
+			<!--left_p1  -->
+			<div class='left_p1 more'>
+                        <div class='left_title clearfix'>
+                            <h2>理论研究</h2>
+<span class="span"><a href="/GB/427277/444914/index.html">深入学习贯彻党的二十大精神</a></span>
+<span class="span"><a href="/GB/427277/457733/index.html">理响中国</a></span>
+                            <h6><a href="/GB/427152/index.html">更多</a></h6>
+                        </div>
+                        <ul class='left_ul clearfix'><li><a href='/n1/2026/0624/c427152-40746162.html' target=_blank title=" 深刻认识习近平党建思想的特殊重要地位（深入学习贯彻习近平新时代中国特色社会主义思想） "> 深刻认识习近平党建思想的特殊重要地位（深入学习贯彻习近平新时代中国特色社会主义思想） </a><p><span class="author" title="曲青山" style="margin-right:10px;">作者: 曲青山</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="http://paper.people.com.cn/rmrb/pc/content/202606/24/content_30164604.html" target="_blank">人民网－人民日报</a></span></p></li>
+<li><a href='/n1/2026/1020/c427152-40817783.html' target=_blank title=" 深入学习贯彻习近平文化思想，筑牢强国建设、民族复兴的文化根基 "> 深入学习贯彻习近平文化思想，筑牢强国建设、民族复兴的文化根基 </a><p><span class="author" title="中共中央党史和文献研究院" style="margin-right:10px;">作者: 中共中央党史和文献研究院</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="http://paper.people.com.cn/rmrb/pc/content/202610/20/content_30186731.html" target="_blank">人民网－人民日报</a></span></p></li>
+<li><a href='/n1/2026/1120/c427152-40837507.html' target=_blank title=" 锤炼坚强党性  保持政治本色（深入学习贯彻习近平新时代中国特色社会主义思想） "> 锤炼坚强党性  保持政治本色（深入学习贯彻习近平新时代中国特色社会主义思想） </a><p><span class="author" title="中共中央党史和文献研究院院务会理论学习中心组" style="margin-right:10px;">作者: 中共中央党史和文献研究院院务会理论学习中心组</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="http://paper.people.com.cn/rmrb/pc/content/202611/20/content_30192249.html" target="_blank">人民网－人民日报</a></span></p></li>
+<li><a href='/n1/2026/1019/c427152-40817393.html' target=_blank title="马克思主义文化理论中国化时代化的集大成之作">马克思主义文化理论中国化时代化的集大成之作</a><p><span class="author" title="黄一兵" style="margin-right:10px;">作者: 黄一兵</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1105/c427152-40828288.html' target=_blank title="关于深化习近平文化思想体系化学理化研究阐释的几个问题">关于深化习近平文化思想体系化学理化研究阐释的几个问题</a><p><span class="author" title="王均伟" style="margin-right:10px;">作者: 王均伟</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1020/c427152-40818399.html' target=_blank title="深刻把握习近平文化思想的理论特质和世界意义">深刻把握习近平文化思想的理论特质和世界意义</a><p><span class="author" title="孙东升" style="margin-right:10px;">作者: 孙东升</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1119/c427152-40837045.html' target=_blank title="确保党长期执政的重大战略部署——持之以恒推进全面从严治党的重大意义">确保党长期执政的重大战略部署——持之以恒推进全面从严治党的重大意义</a><p><span class="author" title="季正聚" style="margin-right:10px;">作者: 季正聚</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1119/c427152-40837044.html' target=_blank title="推进新时代党的建设新的伟大工程的纲领性文件">推进新时代党的建设新的伟大工程的纲领性文件</a><p><span class="author" title="欧阳淞" style="margin-right:10px;">作者: 欧阳淞</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+
+</ul></div>
+		</div>
+		<div class='p_right'>
+			<!-- right_p1 -->
+			<div class='right_p1'>
+				<div class='right_p1_title clearfix'><h2><a href="/GB/427143/index.html">机构概况</a></h2>
+<div id="tit">
+<span><a href="/GB/427143/427144/index.html">本院简介</a></span>/<span><a href="/GB/427143/427145/index.html">领导成员</a></span>/<span><a href="/GB/427143/427149/index.html">机构组织</a></span>                                    
+</div></div>       
+				<ul id="con">
+ 				                         
+				<li class='show'>
+                                <div class='div_list'> <p>院&nbsp&nbsp&nbsp长:</p>
+ <p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/427146/index.html" target="_blank">曲青山</a></p>
+<p>副院长：</p>
+<p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/437284/index.html" target="_blank">黄一兵</a></p>
+
+<p>副院长：</p>
+<p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/441813/index.html" target="_blank">王全春</a></p>
+
+ <p>院学术和编审委员会主任（副部长级）:</p>
+ <p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/441814/index.html" target="_blank">王均伟</a></p>
+
+<p>副院长：</p>
+<p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/457552/index.html" target="_blank">孙东升</a></p>
+
+ <p>副院长、中央编译局局长：</p>
+ <p><a href="http://www.dswxyjy.org.cn/GB/427143/427145/458286/index.html" target="_blank">季正聚</a></p>
+
+<style>
+.div_list p {
+    line-height: 22px;
+}
+</style></div>
+                            </li>  
+				      
+				</ul>
+			</div>                  
+		</div>
+	</div>	
+	
+	<!-- t1 图片 -->
+	<div class="swiper-box-t1 clearfix">
+	<div class="swiper-container-t1">
+		<div class="swiper-wrapper"><div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/462086/index.html" target="_blank"><img src="/NMediaFile/2026/1022/MAIN1792653105490ZSAHSA948B.jpg" width="320" height="100"/></a></div>
+<div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/460580/index.html" target="_blank"><img src="/NMediaFile/2025/0725/MAIN17534245149463K0LRETYLP.jpg" width="320" height="100"/></a></div>
+<div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/458562/index.html" target="_blank"><img src="/NMediaFile/2024/0304/MAIN1709548740856BZXZIM5AN6.jpg" width="320" height="100"/></a></div>
+</div>
+	</div>
+</div>
+	
+	<!-- p -->
+	<div class='w1000 p clearfix'>
+		<div class='p_left'>
+			<!-- left_p2 -->
+			<style>
+.left_title2 .span {
+    margin-left: 10px;
+    font-size: 14px;
+    letter-spacing: -1px;
+}</style> 
+<div class='left_p2 more'>
+                            <div class='left_title2 clearfix'>
+                                <h2>党史研究</h2><span class="span"><a href="/GB/427277/462255/index.html">庆祝中国共产党成立105周年</a></span><span class="span"><a href="/GB/427277/458264/index.html">纪念毛泽东同志诞辰130周年</a></span><span class="span"><a href="/GB/427277/458938/index.html">纪念邓小平同志诞辰120周年</a></span>
+                                <h6><a href="/GB/427167/index.html">更多</a></h6>
+                            </div>
+                            <ul class='left_ul2 clearfix'><li><a href='/n1/2026/0901/c427167-40790282.html' target=_blank title="与时俱进是江泽民同志鲜明的思想品格">与时俱进是江泽民同志鲜明的思想品格</a><p><span class="author" title="曲青山" style="margin-right:10px;">作者: 曲青山</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/0818/c427167-40781408.html' target=_blank title=" 学习江泽民同志与时俱进的创新精神 "> 学习江泽民同志与时俱进的创新精神 </a><p><span class="author" title="曲青山" style="margin-right:10px;">作者: 曲青山</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="http://paper.people.com.cn/rmrb/pc/content/202608/18/content_30175597.html" target="_blank">人民网－人民日报</a></span></p></li>
+<li><a href='/n1/2026/1118/c427167-40836294.html' target=_blank title="弘扬伟大长征精神 走好新的长征路 ">弘扬伟大长征精神 走好新的长征路 </a><p><span class="author" title="王继凯" style="margin-right:10px;">作者: 王继凯</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1118/c427167-40836290.html' target=_blank title="红军长征中的行军阅读及其历史意义">红军长征中的行军阅读及其历史意义</a><p><span class="author" title="王雪楠" style="margin-right:10px;">作者: 王雪楠</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="" target="_blank">光明日报</a></span></p></li>
+<li><a href='/n1/2026/1118/c427167-40836289.html' target=_blank title="中国共产党领导文化事业发展的历史进程与启示">中国共产党领导文化事业发展的历史进程与…</a><p><span class="author" title="刘宗灵" style="margin-right:10px;">作者: 刘宗灵</span><span class="postfix" style="display:none;">来源：</span><span class="origin">来源：<a href="" target="_blank">光明日报</a></span></p></li>
+<li><a href='/n1/2026/1116/c462087-40834724.html' target=_blank title="弘扬伟大长征精神高质量推进国防和军队现代化">弘扬伟大长征精神高质量推进国防和军队现…</a><p><span class="author" title="习近平强军思想研究中心" style="margin-right:10px;">作者: 习近平强军思想研究中心</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1111/c427167-40832006.html' target=_blank title="长征的历史从未远去">长征的历史从未远去</a><p><span class="author" title="军事科学院军队政治工作研究院" style="margin-right:10px;">作者: 军事科学院军队政治工作研究院</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+<li><a href='/n1/2026/1106/c427167-40829116.html' target=_blank title="从伟大长征精神中汲取强大力量">从伟大长征精神中汲取强大力量</a><p><span class="author" title="习近平强军思想研究中心" style="margin-right:10px;">作者: 习近平强军思想研究中心</span><span class="postfix" style="display:none;">来源：</span><span class="origin"></span></p></li>
+
+</ul>
+                    </div> 
+			<!-- 图片-->
+			<div class="swiper-box-t2 clearfix">
+	<div class="swiper-container-t2">
+		<div class="swiper-wrapper"><div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/444912/index.html" target=_blank><img src="/NMediaFile/2025/0902/MAIN1756775859856CT4IXWSY78.jpg" width="320" height="105"/></a></div>
+<div class="swiper-slide"><a href="http://www.dswxyjy.org.cn/GB/434461/index.html" target=_blank><img src="/NMediaFile/2023/1222/MAIN1703230794207SXCQHXPVW9.png" width="320" height="105" alt="党史百年天天"/></a></div>
+<div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/457339/index.html" target=_blank><img src="/NMediaFile/2023/1222/MAIN1703231666301SW6DKW9932.jpg" width="320" height="105" alt="大兴调查研究"/></a></div>
+<div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/460903/index.html" target=_blank><img src="/NMediaFile/2026/0818/MAIN178703682655710PJNF13U9.jpg" width="320" height="105"/></a></div>
+<div class="swiper-slide"><a href="https://www.dswxyjy.org.cn/GB/427277/448653/index.html" target=_blank><img src="/NMediaFile/2023/0201/MAIN202302011608094785602651060.png" width="320" height="105"/></a></div>
+<div class="swiper-slide"><a href="http://www.dswxyjy.org.cn/GB/427277/441879/index.html" target=_blank><img src="/NMediaFile/2022/0429/MAIN202204291708418036523850905.png" width="320" height="105" alt="向青年人才学习"/></a></div>
+</div>
+	</div>
+</div>
+		</div>
+		<div class='p_right'>
+			<!-- right_p2 -->
+			<div class='right_p2 more'>            
+				<div class='right_p2_title clearfix'>
+                                 <h2>专家学者</h2>
+                                 <h6><a href="/GB/427209/index.html">更多</a></h6>
+                             </div>
+                             <ul class='right_p2_list'><li>曲青山&nbsp;|&nbsp;<a href='/n1/2026/0624/c427152-40746162.html' target=_blank title=" 深刻认识习近平党建思想的特殊重要地位（深入学习贯彻习近平新时代中国特色社会主义思想） "> 深刻认识习近平党建思想的特殊重要地位（深入学习…</a></li>
+<li>曲青山&nbsp;|&nbsp;<a href='/n1/2026/0320/c427152-40685940.html' target=_blank title="深入学习贯彻习近平总书记关于树立和践行正确政绩观的重要论述">深入学习贯彻习近平总书记关于树立和践行正确政绩观…</a></li>
+<li>黄一兵&nbsp;|&nbsp;<a href='/n1/2026/1019/c427152-40817393.html' target=_blank title="马克思主义文化理论中国化时代化的集大成之作">马克思主义文化理论中国化时代化的集大成之作</a></li>
+<li>王全春&nbsp;|&nbsp;<a href='/n1/2026/0520/c427152-40723691.html' target=_blank title="以辩证思维树立和践行正确政绩观">以辩证思维树立和践行正确政绩观</a></li>
+<li>王均伟&nbsp;|&nbsp;<a href='/n1/2026/1105/c427152-40828288.html' target=_blank title="关于深化习近平文化思想体系化学理化研究阐释的几个问题">关于深化习近平文化思想体系化学理化研究阐释的几个…</a></li>
+<li>孙东升&nbsp;|&nbsp;<a href='/n1/2026/1020/c427152-40818399.html' target=_blank title="深刻把握习近平文化思想的理论特质和世界意义">深刻把握习近平文化思想的理论特质和世界意义</a></li>
+<li>季正聚&nbsp;|&nbsp;<a href='/n1/2026/1102/c427152-40826024.html' target=_blank title="永葆党的旺盛生机活力的根本遵循">永葆党的旺盛生机活力的根本遵循</a></li>
+</ul>      
+			</div>                      
+		</div>
+	</div>
+
+	<!-- p -->
+	<div class='w1000 clearfix'>
+		<div class='p_left'>
+			<!-- left_p3  -->
+			<div class='left_p3 clearfix'>
+				<div class='left_p3_left more'>
+                            <div class='left_p3_title clearfix'>
+                                <h2>文献编辑</h2>
+                                <h6><a href="/GB/423733/index.html">更多</a></h6>
+ <!--<span style="
+    display: block;
+    float: left;
+    margin-left: 5px;
+    line-height: 30px;
+    font-size: 14px;
+    font-weight: bold;
+	letter-spacing: -1.5px;
+    color: rgb(197, 24, 31);
+"><a href="/GB/427152/447107/index.html" style="color: rgb(197, 24, 31);">学习《习近平谈治国理政》第四卷</a></span>-->
+                            </div>  <ul class='left_p3_list'><li><a href='/n1/2026/1111/c423712-40831769.html' target=_blank title=" 习近平同志《论减贫脱贫》主要篇目介绍 "> 习近平同志《论减贫脱贫》主要篇目介绍 </a></li>
+<li><a href='/n1/2026/1110/c423712-40831436.html' target=_blank title="习近平同志《论减贫脱贫》出版发行">习近平同志《论减贫脱贫》出版发行</a></li>
+<li><a href='/n1/2026/0914/c427152-40798145.html' target=_blank title=" 奋力开创新时代新征程基层工作新局面的强大思想武器 "> 奋力开创新时代新征程基层工作新局面的强大思想武器 </a></li>
+<li><a href='/n1/2026/0828/c423733-40787926.html' target=_blank title=" 《习近平文化文选》第一卷、第二卷主要篇目介绍 "> 《习近平文化文选》第一卷、第二卷主要篇目介绍 </a></li>
+<li><a href='/n1/2026/0827/c423712-40787410.html' target=_blank title="《习近平文化文选》第一卷、第二卷出版发行">《习近平文化文选》第一卷、第二卷出版发行</a></li>
+
+</ul>
+                        </div> 
+				<div class='left_p3_right more'>
+                                <div class='left_p3_title clearfix'>
+                                        <h2>人物研究</h2>
+                                        <h6><a href="/GB/423724/index.html">更多</a></h6>
+                                    </div>
+                                    <ul class='left_p3_list'><li><a href='/n1/2026/1030/c423725-40824659.html' target=_blank title="推进新时代党的建设新的伟大工程">推进新时代党的建设新的伟大工程</a></li>
+<li><a href='/n1/2026/1028/c423725-40823386.html' target=_blank title="从毛泽东诗词感悟长征精神">从毛泽东诗词感悟长征精神</a></li>
+<li><a href='/n1/2026/0928/c423731-40806864.html' target=_blank title="陈云与新中国成立初期的工商业调整和改造">陈云与新中国成立初期的工商业调整和改造</a></li>
+<li><a href='/n1/2026/0922/c423726-40803562.html' target=_blank title="解放战争时期周恩来关于对外宣传工作的思考与实践">解放战争时期周恩来关于对外宣传工作的思考与实践</a></li>
+<li><a href='/n1/2026/0911/c423725-40797115.html' target=_blank title="毛泽东长征诗词：“诗史合一”的光辉典范">毛泽东长征诗词：“诗史合一”的光辉典范</a></li>
+
+</ul>
+                        </div> 
+			</div>
+			<!-- t2 图片 -->
+			<div class='t2'><a href="http://www.dswxyjy.org.cn/GB/427277/427280/398751/index.html" target=_blank><img src="/NMediaFile/2025/0407/MAIN1744026328111Z0DBN8P2M1.png" width="660" height='105'/></a>
+</div> 
+			<!-- left_p4  -->
+			<div class='left_p4 clearfix'>
+				<div class='left_p4_left more'>
+                                    <div class='left_p4_title clearfix'>
+                                        <h2>经典编译</h2>
+                                        <h6><a href="/GB/427184/index.html">更多</a></h6>
+                                    </div>
+                                    <ul class='left_p4_list'><li><a href='/n1/2026/1117/c427184-40835488.html' target=_blank title="“为有所作为而奋斗”">“为有所作为而奋斗”</a></li>
+<li><a href='/n1/2026/1110/c427184-40831288.html' target=_blank title="牢固树立党章意识">牢固树立党章意识</a></li>
+<li><a href='/n1/2026/1103/c427184-40826880.html' target=_blank title="“空谈和实干是不可调和的对立面”">“空谈和实干是不可调和的对立面”</a></li>
+<li><a href='/n1/2026/1027/c427184-40822413.html' target=_blank title="不改其心 不移其志 不毁其节">不改其心 不移其志 不毁其节</a></li>
+<li><a href='/n1/2026/1013/c427184-40813745.html' target=_blank title="尊崇英雄 学习英雄 争做英雄">尊崇英雄 学习英雄 争做英雄</a></li>
+
+</ul>
+                            </div> 
+				<div class='left_p4_right more'>
+                                    <div class='left_p4_title clearfix'>
+                                            <h2>对外翻译</h2>
+                                            <h6><a href="/GB/427185/index.html">更多</a></h6>
+                                        </div>
+                                        <ul class='left_p4_list'><li><a href='/n1/2026/0601/c423712-40731260.html' target=_blank title=" 《习近平法治文选》第一卷英文版出版发行 "> 《习近平法治文选》第一卷英文版出版发行 </a></li>
+<li><a href='/n1/2025/1012/c423712-40580539.html' target=_blank title="《习近平关于妇女儿童和妇联工作论述摘编》《习近平关于注重家庭家教家风建设论述摘编》多语种版出版发行">《习近平关于妇女儿童和妇联工作论述摘编》《习近平关于注重家庭家教家风建设论述摘编》多语种版出版发行</a></li>
+<li><a href='/n1/2025/0907/c427134-40558652.html' target=_blank title="《习近平关于妇女儿童和妇联工作论述摘编》《习近平关于注重家庭家教家风建设论述摘编》英文版出版发行">《习近平关于妇女儿童和妇联工作论述摘编》《习近平关于注重家庭家教家风建设论述摘编》英文版出版发行</a></li>
+<li><a href='/n1/2025/0730/c423712-40532402.html' target=_blank title="《习近平谈治国理政》第五卷中英文版出版发行">《习近平谈治国理政》第五卷中英文版出版发行</a></li>
+<li><a href='/n1/2025/0620/c423712-40504800.html' target=_blank title=" 《习近平关于中国式现代化论述摘编》日文版首发式&#13;暨“全球发展的中国方案”交流研讨会在东京举行 "> 《习近平关于中国式现代化论述摘编》日文版首发式
+暨“全球发展的中国方案”交流研讨会在东京举行 </a></li>
+
+</ul>
+                            </div> 
+			</div>
+			<!-- t3 图片 -->
+			<div class='t3'>  <ul class='book_cgzk clearfix'><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/279" target="_blank">马克思恩格斯全集（第一卷）</A> </li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/284" target="_blank">资本论（第一卷）</A> </li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/15" target="_blank">毛泽东选集（第一卷）</A> </li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/222" target="_blank">毛泽东年谱（1893-1949）（上卷）</A></li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/7" target="_blank">邓小平文选（第一卷）</A></li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/9" target="_blank">江泽民文选（第一卷）</A></li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/92" target="_blank">胡锦涛文选（第一卷）</A></li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/336" target="_blank">习近平关于全面从严治党论述摘编（2021年版）</A></li><li class='cgzks'><a href="//ebook.dswxyjy.org.cn/detail/327">习近平谈治国理政（第三卷）</a></li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/322" target="_blank">中国共产党一百年大事记（1921年7月—2021年6月）</A>
+</li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/324" target="_blank">十九大以来重要文献选编（上）</A> 
+</li><li class='cgzks'><a href="//ebook.dswxyjy.org.cn/detail/163">建国以来重要文献选编（第一册）</a>
+
+
+</li><li class='cgzks'><A href="//ebook.dswxyjy.org.cn/detail/128" target="_blank">建党以来重要文献选编（第一册）</A> 
+</li><li class='c_more '>
+<a href="//ebook.dswxyjy.org.cn/" target="_blank">更多
+<img src='/img/MAIN/2019/06/119328/images/cgzk_more.png' >
+</a>
+</li> </ul></div> 
+			<!-- left_p5  -->
+			<div class='left_p5 clearfix'>
+				<div class='left_p4_left more'>
+                                    <div class='left_p5_title clearfix'>
+                                        <h2>宣传教育</h2>
+<span class="span" style="font-size: 16px;"><!--<a href="https://www.12371.cn/2023/12/21/VIDA1703129391941738.shtml">《榜样8》在线观看</a>--></span>
+                                        <h6><a href="/GB/427186/index.html">更多</a></h6>
+                                    </div>
+                                    <ul class='left_p4_list'><li><a href='/n1/2026/1113/c244516-40833480.html' target=_blank title="把加强党性修养作为终身课题">把加强党性修养作为终身课题</a></li>
+<li><a href='/n1/2026/1106/c244516-40829119.html' target=_blank title="乌泥关下忠魂不泯">乌泥关下忠魂不泯</a></li>
+<li><a href='/n1/2026/1030/c244516-40824708.html' target=_blank title="英魂永驻遵义城">英魂永驻遵义城</a></li>
+<li><a href='/n1/2026/1026/c244516-40821796.html' target=_blank title="时光无言，镌刻伟大转折">时光无言，镌刻伟大转折</a></li>
+<li><a href='/n1/2026/1023/c244516-40820577.html' target=_blank title="【文艺评论】纪录片《长征二十夜》“广电+党史”生动讲述长征故事 提升理论宣传效果">【文艺评论】纪录片《长征二十夜》“广电+党史”生动讲述长征故事 提升理论宣传效果</a></li>
+
+</ul>
+                            </div> 
+				<div class='left_p5_right more'>
+                                    <div class='left_p5_title clearfix'>
+                                            <h2>馆藏资源</h2>
+                                            <h6><a href="/GB/427195/index.html">更多</a></h6>
+                                        </div>
+                                        <ul class='left_p5_list'><li>
+<a href='/n1/2026/0707/c427134-40755332.html' target=_blank title="“领航新征程——习近平新时代中国特色社会主义思想文献展”开幕">“领航新征程——习近平新时代中国特色社会主义思想文献展”开幕</a>
+</li>
+<li>
+<a href='/n1/2025/0821/c427134-40547192.html' target=_blank title="“红色记忆·跨越山海——海（境）外藏新民主主义革命时期档案文献精品展”拉开帷幕">“红色记忆·跨越山海——海（境）外藏新民主主义革命时期档案文献精品展”拉开帷幕</a>
+</li>
+<li>
+<a href='/n1/2025/0611/c427195-40498460.html' target=_blank title="英国档案与八路军抗战的历史书写">英国档案与八路军抗战的历史书写</a>
+</li>
+<li>
+<a href='/n1/2025/0214/c427134-40418707.html' target=_blank title="“信仰之光——马克思主义文献典藏展”开幕">“信仰之光——马克思主义文献典藏展”开幕</a>
+</li>
+<li>
+<a href='/n1/2024/1010/c427195-40336447.html' target=_blank title="中国人写的《西行漫记》——《延安一月》">中国人写的《西行漫记》——《延安一月》</a>
+</li>
+
+<!--<li class='gczy'><a href="http://lib.dswxyjy.org.cn/" target="_blank">馆藏检索</a></li>-->
+  </ul>
+                            </div> 
+			</div>
+			<!-- left_p6  -->
+			<div class='left_p6 '>
+				<div class='left_p6_left more'>
+					<div class="left_p6_title clearfix" id="localTit">
+
+<div class="mainTit" style="float: left; margin-right:15px;">
+<h2>地方工作</h2>
+</div>
+
+<div class="mainSub" style="float:leftl">
+<span class="select">工作动态</span>
+<span>编研成果</span>
+<span>学术信息</span>
+</div>
+
+<div class="more" style="float: right;">
+<h6><a href="/GB/427192/index.html">更多</a></h6>
+<h6 style="display: none;"><a href="/GB/427192/index.html#1">更多</a></h6>
+<h6 style="display: none;"><a href="/GB/427192/index.html#2">更多</a></h6>
+</div>
+
+</div>
+					<div id="localCon">
+						<ul class='left_p6_list clearfix'><li>
+ <span style='color: #FDA55C'>[陕西]</span> 
+<a href='/n1/2026/1119/c428011-40837189.html' target=_blank title="陕西省举办党史“七进”工作推进会暨观摩交流活动">陕西省举办党史“七进”工作推进会暨观摩交流活动</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[北京]</span> 
+<a href='/n1/2026/1117/c427957-40835743.html' target=_blank title="北京市委党史研究室、市地方志办开展史志进校园活动">北京市委党史研究室、市地方志办开展史志进校园活动</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[江西]</span> 
+<a href='/n1/2026/1113/c427998-40833485.html' target=_blank title="纪念中华苏维埃共和国成立95周年研究成果汇报会召开">纪念中华苏维埃共和国成立95周年研究成果汇报会召开</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[广东]</span> 
+<a href='/n1/2026/1111/c428003-40831997.html' target=_blank title="“老一辈无产阶级革命家在广东的光辉足迹与时代回响”党史宣讲活动举办">“老一辈无产阶级革命家在广东的光辉足迹与时代回响”党史宣讲活动举办</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[山东]</span> 
+<a href='/n1/2026/1111/c427999-40831995.html' target=_blank title="山东省第四届擦亮红色地标短视频大赛优秀作品展播活动暨党史史志短视频创作推进会举行">山东省第四届擦亮红色地标短视频大赛优秀作品展播活动暨党史史志短视频创作推进会举行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[四川]</span> 
+<a href='/n1/2026/1105/c428007-40828463.html' target=_blank title="四川省攀枝花市委党史研究室创新推行党史进企业服务模式">四川省攀枝花市委党史研究室创新推行党史进企业服务模式</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[甘肃]</span> 
+<a href='/n1/2026/1104/c428012-40827796.html' target=_blank title="《红军长征在甘肃》系列图书出版座谈会召开">《红军长征在甘肃》系列图书出版座谈会召开</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[宁夏]</span> 
+<a href='/n1/2026/1103/c428014-40827008.html' target=_blank title="宁夏回族自治区党委党史研究室召开全区党史工作调研座谈会">宁夏回族自治区党委党史研究室召开全区党史工作调研座谈会</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[上海]</span> 
+<a href='/n1/2026/1027/c427993-40822464.html' target=_blank title="上海党史宣传工作座谈会召开">上海党史宣传工作座谈会召开</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[宁波]</span> 
+<a href='/n1/2026/1023/c431730-40820521.html' target=_blank title="宁波开展“薪火甬传·童心向党”系列活动 推动青少年党史学习教育走深走实">宁波开展“薪火甬传·童心向党”系列活动 推动青少年党史学习教育走深走实</a>
+</li>
+
+</ul>
+						<ul class='left_p6_list clearfix' style="display: none"><li>
+ <span style='color: #FDA55C'>[重庆]</span> 
+<a href='/n1/2026/1029/c428006-40823850.html' target=_blank title="《中央红军长征转战綦江》出版">《中央红军长征转战綦江》出版</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[沈阳]</span> 
+<a href='/n1/2026/1027/c431716-40822619.html' target=_blank title="《中国共产党沈阳历史大事记（1925—2025）》出版">《中国共产党沈阳历史大事记（1925—2025）》出版</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[北京]</span> 
+<a href='/n1/2026/1023/c427957-40820268.html' target=_blank title="《中共北京市委工作纪事（2025）》出版">《中共北京市委工作纪事（2025）》出版</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[山东]</span> 
+<a href='/n1/2026/1008/c427999-40810868.html' target=_blank title="《南下，从这里出发》出版发行">《南下，从这里出发》出版发行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[广东]</span> 
+<a href='/n1/2026/0903/c428003-40792019.html' target=_blank title="《广东中央苏区纵览》丛书亮相2026南国书香节">《广东中央苏区纵览》丛书亮相2026南国书香节</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[上海]</span> 
+<a href='/n1/2026/0901/c427993-40790148.html' target=_blank title="《长三角一体化发展的新实践》出版">《长三角一体化发展的新实践》出版</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[海南]</span> 
+<a href='/n1/2026/0819/c428005-40782632.html' target=_blank title="《中共琼崖一大召开100年历史大事记（1926—2026）》出版发行">《中共琼崖一大召开100年历史大事记（1926—2026）》出版发行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[江西]</span> 
+<a href='/n1/2026/0430/c427998-40712240.html' target=_blank title="《瑞金建政》正式出版">《瑞金建政》正式出版</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[河南]</span> 
+<a href='/n1/2026/0417/c428000-40703487.html' target=_blank title="“中国共产党河南历史集成”（社会主义革命和建设时期）丛书出版发行">“中国共产党河南历史集成”（社会主义革命和建设时期）丛书出版发行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[宁夏]</span> 
+<a href='/n1/2026/0416/c428014-40702561.html' target=_blank title="《宁夏脱贫攻坚口述实录》出版发行">《宁夏脱贫攻坚口述实录》出版发行</a>
+</li>
+
+</ul>
+						<ul class='left_p6_list clearfix' style="display: none"><li>
+ <span style='color: #FDA55C'>[通知公告]</span> 
+<a href='/n1/2025/1205/c427276-40618198.html' target=_blank title="关于开展“百年辉煌 知史爱党” 全国党史短视频征集展播活动的通知">关于开展“百年辉煌 知史爱党” 全国党史短视频征集展播活动的通知</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[广东]</span> 
+<a href='/n1/2026/1030/c428003-40824913.html' target=_blank title="广东省纪念中国工农红军长征胜利90周年暨南方红军三年游击战争学术研讨会召开">广东省纪念中国工农红军长征胜利90周年暨南方红军三年游击战争学术研讨会召开</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[湖南]</span> 
+<a href='/n1/2026/0901/c428002-40790317.html' target=_blank title="“湖南与伟大长征精神”学术研讨会征文启事">“湖南与伟大长征精神”学术研讨会征文启事</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[北京]</span> 
+<a href='/n1/2026/0713/c427957-40759722.html' target=_blank title="“伟大建党精神与中国式现代化——第三届北大红楼与伟大建党精神学术研讨会”举办">“伟大建党精神与中国式现代化——第三届北大红楼与伟大建党精神学术研讨会”举办</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[福建]</span> 
+<a href='/n1/2026/0630/c427997-40750344.html' target=_blank title="福建省党史方志系统庆祝中国共产党成立105周年暨福建党组织成立100周年学术研讨会举行">福建省党史方志系统庆祝中国共产党成立105周年暨福建党组织成立100周年学术研讨会举行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[河南]</span> 
+<a href='/n1/2025/1209/c428000-40620760.html' target=_blank title="河南省党史界2025年学术年会在郑州举办">河南省党史界2025年学术年会在郑州举办</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[湖北]</span> 
+<a href='/n1/2025/1106/c428001-40598315.html' target=_blank title="“传承弘扬恽代英革命精神暨纪念恽代英同志诞辰130周年”学术研讨会在华中师范大学举行">“传承弘扬恽代英革命精神暨纪念恽代英同志诞辰130周年”学术研讨会在华中师范大学举行</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[陕西]</span> 
+<a href='/n1/2025/1029/c428011-40592538.html' target=_blank title="纪念陕甘革命根据地创建暨中共中央和中央红军长征胜利到达陕北90周年理论研讨会在西安召开">纪念陕甘革命根据地创建暨中共中央和中央红军长征胜利到达陕北90周年理论研讨会在西安召开</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[甘肃]</span> 
+<a href='/n1/2025/1014/c428012-40582055.html' target=_blank title="甘肃省召开南梁精神研究会成立大会 举行“南梁精神与统一战线”研讨会">甘肃省召开南梁精神研究会成立大会 举行“南梁精神与统一战线”研讨会</a>
+</li>
+<li>
+ <span style='color: #FDA55C'>[北京]</span> 
+<a href='/n1/2025/1009/c427957-40578531.html' target=_blank title="北京市大兴区平南红色文化研讨会召开">北京市大兴区平南红色文化研讨会召开</a>
+</li>
+
+</ul>
+					</div>
+				</div> 
+			</div>
+		</div>
+		<div class='p_right'>
+			<!--  right_p3  -->
+			<div class='right_p3 more'>            
+				<div class='right_p3_title clearfix'>
+                                <h2>学术团体</h2>
+                              <!--  <h6><a href="/GB/427219/index.html">更多</a></h6>-->
+                            </div>
+                            <ul class='right_p3_list'><li> <span><a href="/GB/427219/219042/index.html">中国中共党史学会</a></span></li><li> <span><a href="/GB/427219/423778/index.html">中国中共文献研究会</a></span></li><li><span><a href="/GB/427219/219041/index.html">中国中共党史人物研究会</a></span></li><li><span><a href="/GB/427219/423789/index.html">中国毛泽东诗词研究会</a></span></li><li><span><a href="/GB/427219/427237/index.html">中国马克思恩格斯研究会</a></span></li><li><span><a href="/GB/427219/427238/index.html">中国国际共产主义运动史学会</a></span></li><li><span><a href="/GB/427219/427239/index.html">中国索引学会</a></span></li></ul>      
+			</div>
+			<!--  right_p4  -->
+			<div class='right_p4 more'>            
+				<div class='right_p4_title clearfix'>
+                                <h2>高端智库</h2>
+                                <h6><a href="/GB/427240/index.html">更多</a></h6>
+                            </div>
+                            <ul class='right_p4_list'><li><a href='/n1/2026/0713/c427134-40759520.html' target=_blank title="“红厅论坛·高端对话：百年大党长期执政的软实力”国际研讨会在上海举行">“红厅论坛·高端对话：百年大党长期执政的软实力”国际研讨会在上海举行</a></li>
+<li><a href='/n1/2026/0512/c427134-40718431.html' target=_blank title="“红厅论坛·开罗对话会：构建面向新时代的中埃命运共同体”在埃及开罗成功举办">“红厅论坛·开罗对话会：构建面向新时代的中埃命运共同体”在埃及开罗成功举办</a></li>
+<li><a href='/n1/2026/0424/c427134-40708068.html' target=_blank title="“红厅论坛·高端对话：新时代治国理政的理论创造和伟大实践”主题研讨会在北京举行">“红厅论坛·高端对话：新时代治国理政的理论创造和伟大实践”主题研讨会在北京举行</a></li>
+<li><a href='/n1/2026/0409/c427243-40698230.html' target=_blank title="中央党史和文献研究院国家高端智库举办2026年培训">中央党史和文献研究院国家高端智库举办2026年培训</a></li>
+<li><a href='/n1/2026/0313/c427243-40681565.html' target=_blank title="中央党史和文献研究院召开2026年智库工作会议">中央党史和文献研究院召开2026年智库工作会议</a></li>
+
+</ul>      
+			</div>
+			<!--  right_p5  -->
+			<div class='right_p5 more'>            
+				<div class='right_p5_title clearfix'>
+                                    <h2>学术期刊</h2>
+                                    <h6></h6>
+                                </div>
+                                <div class='right_p5_lunbo slideBox' id="slideBox">
+                                        <div class="hd">
+                                               <ul><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li></ul>
+                                        </div>
+                                        <div class="bd">
+                                                <ul><li class='swiper-slides clearfix'><a href="/GB/427245/219030/index.html" target=_blank><img src="/NMediaFile/2026/1026/MAIN17930000581098AZELY4M0I.jpg" width="89" height='125' alt="中共党史研究&#13;                                                                          联系电话：010-83089342&#13;                                                                           &#13;                                                                             投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>中共党史研究</strong>
+                                                                          <p>联系电话：010-83089342</p>
+                                                                          <div class='t'> <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="javascript:void(0);" target="_self" style="cursor:default">投稿平台</a> </div>
+                                                                            </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/423799/index.html" target=_blank><img src="/NMediaFile/2026/1111/MAIN1794383402513HZSJ4PAYAT.png" width="89" height='125' alt="党的文献&#13;                                                                          联系电话：010－63095897&#13;                                                                          &#13;&#13;                                                                            投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>党的文献</strong>
+                                                                          <p>联系电话：010－63095897</p>
+                                                                          <div class='t'>
+
+   <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">                                                                         <a href="javascript:void(0);" target="_self" style="cursor:default">投稿平台 </a></div>
+                                                                            </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/427254/index.html" target=_blank><img src="/NMediaFile/2026/1026/MAIN1793000090812OKSXL6D9QT.jpg" width="89" height='125' alt="马克思主义与现实&#13;                                                                          联系电话：010-55626632&#13;                                                                           &#13;                                                                             投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>马克思主义与现实</strong>
+                                                                          <p>联系电话：010-55626632</p>
+                                                                          <div class='t'> <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="http://mksz.cbpt.cnki.net" target="_self" style="cursor:default">投稿平台</a> </div>
+                                                                            </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/427258/index.html" target=_blank><img src="/NMediaFile/2026/1030/MAIN1793344054146BXVHCHAHJI.png" width="89" height='125' alt="当代世界与社会主义&#13;                                                                          联系电话：010-55626656&#13;                                                                           &#13;                                                                             投稿平台                                          "/></a><div class='right_z'><strong>当代世界与社会主义</strong>
+                                                                          <p>联系电话：010-55626656</p>
+                                                                          <div class='t'> <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="https://ddsj.cbpt.cnki.net/" target="_blank">投稿平台</a> </div>                                         </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/427263/index.html" target=_blank><img src="/NMediaFile/2026/1027/MAIN1793070428858NYRA8A94F9.jpg" width="89" height='125' alt="经济社会体制比较&#13;                                                                          联系电话：010-52612333&#13;                                                                           &#13;                                                                             投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>经济社会体制比较</strong>
+                                                                          <p>联系电话：010-52612333</p>
+                                                                          <div class='t'> <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="http://jjsh.cbpt.cnki.net" target="_blank">投稿平台</a> </div>
+                                                                            </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/427267/index.html" target=_blank><img src="/NMediaFile/2026/1111/MAIN1794383690768JGJBQI2OT0.jpg" width="89" height='125' alt="国外理论动态&#13;                                                                          联系电话：010－55626771&#13;                                                                          &#13; &#13;                                                                             投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>国外理论动态</strong>
+                                                                          <p>联系电话：010－55626771</p>
+                                                                          <div class='t'>
+ <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="javascript:void(0);" target="_self" style="cursor:default">投稿平台</a> </div>
+                                                                            </div></li>
+<li class='swiper-slides clearfix'><a href="/GB/427245/219031/index.html" target=_blank><img src="/NMediaFile/2026/1026/MAIN17930001353785L2QM0VAJS.jpg" width="89" height='125' alt="百年潮&#13;                                                                          联系电话：010－82517135&#13;                                                                          &#13; &#13;                                                                             投稿平台 &#13;                                                                            "/></a><div class='right_z'><strong>百年潮</strong>
+                                                                          <p>联系电话：010－82517135</p>
+                                                                          <div class='t'>
+ <img class='aa' src="/img/MAIN/2019/06/119328/images/aa.png" alt="">
+                                                                             <a href="javascript:void(0);" target="_self" style="cursor:default">投稿平台</a> </div>
+                                                                            </div></li>
+</ul>
+                                        </div>
+                                </div>     
+			</div>
+			<!--  right_p6  -->
+			<div class='right_p6 more'>            
+				<div class='right_p6_title clearfix'>
+                                    <h2>图书出版</h2>
+                                    <h6><a href="/GB/427275/index.html">更多</a></h6>
+                                </div>
+                                 <div class='right_p6_carousel poster-main'>
+                                        <div class="poster-btn poster-prev-btn"></div>
+                                        <ul class="poster-list"><li class="poster-item"><a href="https://www.dswxyjy.org.cn/n1/2024/1223/c423712-40387397.html" target=_blank><img src="/NMediaFile/2024/1223/MAIN1734938440761UC47SIJ9E2.jpg"  alt="《中国共产党历史》第三卷上册"/></a><span class="poster-item-title" style="width: 270px; transform: translateX(-81px)">《中国共产党历史》第三卷上册</span></li>
+<li class="poster-item"><a href="https://www.dswxyjy.org.cn/n1/2024/0906/c428038-40315005.html" target=_blank><img src="/NMediaFile/2024/1121/MAIN17321798667872BF0P94I7E.jpg"  alt="《以全面深化改革推进中国式现代化》"/></a><span class="poster-item-title" style="width: 270px; transform: translateX(-81px)">《以全面深化改革推进中国式现代化》</span></li>
+<li class="poster-item"><a href="https://www.dswxyjy.org.cn/n1/2024/0929/c427134-40330933.html" target=_blank><img src="/NMediaFile/2024/1121/MAIN17321789494262D4YS6J6DB.jpg"  alt="《中国共产党编年史》"/></a><span class="poster-item-title" style="width: 270px; transform: translateX(-81px)">《中国共产党编年史》</span></li>
+<li class="poster-item"><a href="https://www.dswxyjy.org.cn/n1/2023/0327/c428038-32651876.html" target=_blank><img src="/NMediaFile/2023/0329/MAIN202303291014254841737558713.jpg"  alt="《漫谈党史学习》"/></a><span class="poster-item-title" style="width: 270px; transform: translateX(-81px)">《漫谈党史学习》</span></li>
+<li class="poster-item"><a href="https://www.dswxyjy.org.cn/n1/2024/0426/c434085-40224634.html" target=_blank><img src="/NMediaFile/2024/0604/MAIN1717463961776F7BOHT2U4S.jpg"  alt="《加强纪律性 革命无不胜——党纪学习教育中的人与事》"/></a><span class="poster-item-title" style="width: 270px; transform: translateX(-81px)">《加强纪律性 革命无不胜——党纪学习教育中的人与事》</span></li>
+</ul>
+                                        <div class="poster-btn poster-next-btn"></div>
+                                 </div>
+				<div class="right_p6_line"></div>
+<ul class="right_p6_list"><li><a href='/n1/2026/1029/c427919-40823952.html' target=_blank>运用扎实史料讲述长征</a></li>
+<li><a href='/n1/2026/1015/c434085-40815320.html' target=_blank>《红军长征记》修订再版</a></li>
+<li><a href='/n1/2026/0918/c434085-40801352.html' target=_blank>《红军长征在四川大事记》公开出版</a></li>
+<li><a href='/n1/2026/0831/c434085-40789511.html' target=_blank>《图说长征》再版</a></li>
+
+</ul>
+<div class="right_p6_list_title clearfix">
+<h6><a href="/GB/427275/434085/index.html">更多</a></h6>
+</div>
+			</div>
+			<!--right_p7  -->
+			<div class='right_p7 more'>
+				<div class='right_p7_title clearfix'>
+                                <h2>通知公告</h2>
+                                <h6><a href="/GB/427276/index.html">更多</a></h6>
+                            </div>
+                            <ul class='right_p7_list'><li><a href='/n1/2026/1110/c427276-40831272.html' target=_blank>中央党史和文献研究院所属企业工资信息披露</a></li>
+<li><a href='/n1/2026/0428/c427276-40710277.html' target=_blank>“传承弘扬莫高精神  充分彰显时代价值”学术研讨…</a></li>
+<li><a href='/n1/2026/0407/c427276-40696678.html' target=_blank>“老一辈革命家与重大历史转折”理论研讨会暨中国中…</a></li>
+
+</ul>    
+			</div>
+		</div>
+	</div>
+	
+	<!-- p8 -->
+	<div class='w1000 p8 clearfix more'>
+		<div class='line1'></div>
+                <div class='p8_title'>
+                    <h2>影像纪录  </h2>
+                    <h6><a href="/GB/427202/index.html">更多</a></h6>
+                </div>
+                 
+                 <ul class='p8_list'><li><a href="https://www.dswxyjy.org.cn/n1/2026/1020/c462718-40817800.html" target=_blank><img src="/NMediaFile/2026/1020/MAIN17924579092237YO61LR9V5.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/1020/c462718-40817800.html" target=_blank title="《长征二十夜》第二十集：共迎曙光的夜">《长征二十夜》第二十集：共迎曙光的夜</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/n1/2026/1020/c462718-40817799.html" target=_blank><img src="/NMediaFile/2026/1020/MAIN1792457875797BVTFJVWH6M.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/1020/c462718-40817799.html" target=_blank title="《长征二十夜》第十九集：果敢突围的夜">《长征二十夜》第十九集：果敢突围的夜</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/n1/2026/1019/c462718-40817618.html" target=_blank><img src="/NMediaFile/2026/1019/MAIN1792400884205M689GEVP6H.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/1019/c462718-40817618.html" target=_blank title="《长征二十夜》第十八集：奠基西北的夜">《长征二十夜》第十八集：奠基西北的夜</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/GB/427202/427205/462718/index.html" target=_blank><img src="/NMediaFile/2026/1019/MAIN1792400877834RJYES3UXWN.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/GB/427202/427205/462718/index.html" target=_blank title="《长征二十夜》第十七集：锚定方向的夜">《长征二十夜》第十七集：锚定方向的夜</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/n1/2026/0928/c437095-40806841.html" target=_blank><img src="/NMediaFile/2026/0928/MAIN17905791512547RR3UQ29C4.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/0928/c437095-40806841.html" target=_blank title="中国共产党为什么能？">中国共产党为什么能？</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/n1/2026/0921/c437095-40802744.html" target=_blank><img src="/NMediaFile/2026/0921/MAIN1789959976363JCDWVUPCMG.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/0921/c437095-40802744.html" target=_blank title="理响中国｜文献里的党史密码：打铁必须自身硬">理响中国｜文献里的党史密码：打铁必须自身硬</a></span><i></i></li>
+<li><a href="http://www.dswxyjy.org.cn/n1/2026/0917/c437095-40800489.html" target=_blank><img src="/NMediaFile/2026/0917/MAIN17896095708821ZU6F4BGVL.jpg" width="235" height='157'/></a><span><a href="http://www.dswxyjy.org.cn/n1/2026/0917/c437095-40800489.html" target=_blank title="理响中国｜文献里的党史密码：敢于斗争、敢于胜利">理响中国｜文献里的党史密码：敢于斗争、敢于胜利</a></span><i></i></li>
+<li><a href="https://www.dswxyjy.org.cn/n1/2026/0827/c437095-40787290.html" target=_blank><img src="/NMediaFile/2026/0827/MAIN1787815243980X8QRIBMGWF.jpg" width="235" height='157'/></a><span><a href="https://www.dswxyjy.org.cn/n1/2026/0827/c437095-40787290.html" target=_blank title="理响中国｜文献里的党史密码：勇立潮头，必须解答好这个重要“课题”">理响中国｜文献里的党史密码：勇立潮头，必须解答好这个重要“课题”</a></span><i></i></li>
+</ul>
+                <div class='line2'></div>    
+	</div>
+	
+	<!-- p9 -->
+	<div class='w1000 p9 clearfix more'>
+		
+	</div>
+	
+	<!-- p10 -->
+	<div class='w1000 p10 clearfix more'>
+		<div class="line1"></div>
+		<div class="p10_title">
+			<h2>中央党史和文献研究院新媒体矩阵</h2>
+		</div>
+<ul class="p10_pic p10_picA clearfix">
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon19.png"  border="0"/></span><p>百年辉煌</p>
+	<div class="code code_five">
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code19_1.jpg" alt=""><i>“百年辉煌”<br>抖音号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code19_5.jpg" alt=""><i>“百年辉煌”<br>快手号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code19_2.jpg" alt=""><i>“百年辉煌”<br>今日头条号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code19_3.jpg" alt=""><i>“百年辉煌”<br>微信视频号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code19_4.jpg" alt=""><i>“百年辉煌”<br>微信公众号</i></div>
+	</div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon02.png"  border="0"/></span><p>黄城根下<br>视频</p>
+	<div class="code code_five code_four">
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code02_2.jpg" alt=""><i>“黄城根下”<br>抖音号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code02_3.jpg" alt=""><i>“黄城根下”<br>爱奇艺号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code02_4.jpg" alt=""><i>“黄城根下”<br>好看视频号</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code02_5.jpg" alt=""><i>“黄城根下”<br>B站号</i></div>
+	</div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon01.png"  border="0"/></span><p>党史网<br>微博/音频</p>
+	<div class="code code_five code_two">
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code01.png" alt=""><i>党史网微博</i></div>
+		<div><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code03.png" alt=""><i>党史网音频</i></div>
+	</div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon05.png"  border="0"/></span><p>党的历史和文献<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code05.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon04.png"  border="0"/></span><p>黄城根下<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code04.png" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon06.png"  border="0"/></span><p>理论中国<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code06.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon07.jpg"  border="0"/></span><p>中央文献翻译<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code07.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon08.png"  border="0"/></span><p>读文献学阿语<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code08.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon18.jpg"  border="0" style="width:80px;"/></span><p>中研院老干部之家<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code18.jpg" alt=""></div>
+</li>
+</ul>
+<ul class="p10_pic p10_picB clearfix">
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon09.png"  border="0"/></span><p>中共党史研究<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code09.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon10.png"  border="0"/></span><p>党的文献<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code10.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon11.jpg"  border="0" style="width:80px;"/></span><p style="letter-spacing: -1.5px;">马克思主义与现实<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code11.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon12.jpg"  border="0" style="width:80px;"/></span><p style="letter-spacing: -1.5px;">当代世界与社会主义<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code12.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon13.jpg"  border="0" style="width:80px;"/></span><p style="letter-spacing: -1.5px;">经济社会体制比较<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code13.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon14.jpg"  border="0" style="width:80px;"/></span><p>国外理论动态<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code14.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code15.jpg"  border="0" style="width:90px;"/></span><p>中央文献出版社<br>微信</p>
+<!--	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code15.jpg" alt=""></div>-->
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon16.jpg"  border="0" style="width:80px;"/></span><p>中共党史出版社<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code16.jpg" alt=""></div>
+</li>
+<li>
+	<span><img src="/img/MAIN/2019/06/119328/images/ewm/p10_icon17.png"  border="0" style="width:80px;"/></span><p>中央编译出版社<br>微信</p>
+	<div class="code"><img src="/img/MAIN/2019/06/119328/images/ewm/p10_code17.jpg" alt=""></div>
+</li>
+</ul>
+		<div class="line2"></div>
+	</div>
+	
+	<!-- link -->
+           
+</div>
+         
+<!-- 链接+版权-->
+<div  class="link"> <div class='w1000 y_link'><p>友情链接</p>
+                <a href="http://www.people.com.cn">    人民网</a>
+                <a href="http://www.xinhuanet.com">新华网</a>
+                <a href="http://www.qstheory.cn">    求是网</a>
+                <a href="http://www.ccps.gov.cn">中央党校网</a>
+                <a href="http://www.gmw.cn">光明网</a>
+                <a href="http://www.qizhiwang.org.cn">旗帜网</a>
+                <a href="http://www.cctv.com">央视网</a>
+                <a href="http://www.china.com.cn">中国网</a>
+                <a href="http://www.cri.cn/">国际在线</a>
+                <a href="http://www.ce.cn">中国经济网</a>
+                <a href="http://www.cac.gov.cn/">网信网</a>
+                <a href="http://www.cyol.com/">中青在线</a>
+                <a href="http://www.dangjian.cn">党建网</a>
+                <a href="https://www.xuexi.cn">学习强国</a>
+                <a href="http://www.cnr.cn/">央广网</a>
+                <a href="http://cn.chinadaily.com.cn/">中国日报网</a>
+                <a href="http://www.chinaso.com">中国搜索</a>
+                <a href="https://www.guancha.cn">观察者网</a>
+                <a href="http://www.ccgp.gov.cn">中国政府采购网</a>
+                <a href="http://www.taiwan.cn">中国台湾网</a>
+                <a href="http://www.tibet.cn">中国西藏网</a>
+                <a href="http://www.ccdi.gov.cn">中央纪委国家监委网</a>
+                <a href="http://www.81.cn/">中国军网</a>
+                <a href="http://www.wenming.cn">中国文明网</a>
+                <a href="https://www.bjd.com.cn/index.shtml">京报网</a>
+                <a href="https://www.thepaper.cn">澎湃网</a>
+                <a href="http://www.huanqiu.com">环球网</a>
+                <a href="https://www.1921.org.cn/">中华魂网</a>
+                <a href="https://www.cela.gov.cn/home/">中国干部网络学院</a>
+                <a href="https://ds.gbykt.com/portal/index.do">中研院干部培训网</a></div>         </div> </div>
+<div class="ifrBox" data-url="/img/MAIN/2019/06/119328/copy_footer.html"></div> 
+
+
+<script>
+$(function(){
+	var scrollnum = $(window).height()+630;
+	window.setTimeout((function() {
+        scrollnum = 630;
+    }), 3000);
+/*	
+	$(window).scroll(function(){
+	var bignav =$(".nav_ul");      //获取到导航栏
+	if($(this).scrollTop() > scrollnum){  //当滚动距离大于270px时执行下面的东西，飘红后270+360
+		bignav.css({
+			width:"1000px",
+			position:"fixed",
+            top:"0px",
+			zIndex:20,
+			//background:"#C5181F",
+			padding:"20px 0"
+		});
+        $(".logo_text .nav .nav_ul>p").css({
+			width:"33px" ,
+			marginLeft:"10px"
+		})    
+		bignav.css({"marginTop":"0px"})
+		$(".xueshu_qikan_hiddenframe").css({"right":"-10px","top":"50px","z-index":'9999' })  
+		$(".academy-organizations-hiddenframe").css({"left":"520px","top":"90px"})
+     }else{//当滚动距离小于250的时候执行下面的内容，也就是让导航栏恢复原状
+		 bignav.css({"position":"relative","marginTop":"10px","padding":"20px 0"})
+		 $(".academy-organizations-hiddenframe").css({ "left":"520px","top":"95px"})  
+		 $(".xueshu_qikan_hiddenframe").css({ "right":"-10px","top":"50px","z-index":"9999"})  
+	 }
+	})
+*/
+})
+</script>
+<script type="text/javascript" src="/img/MAIN/2019/06/119328/js/ifrLogin.js"></script>
+<script src="/css/2010tianrun/webdig_test.js" type="text/javascript" async></script>
+<script src="/img/MAIN/2019/06/119328/js/baidu_count.js"></script>
+
+<script type="text/javascript" src="//maidianjs.peopletech.cn/open/js/embedding-3.0.3-min.js"></script>
+<script type="text/javascript" src="/img/MAIN/2019/06/119328/js/embed-0.1.js?v=0.1" charset="utf-8"></script>
+
+<script type="text/javascript" src="//maidianjs.peopletech.cn/open/js/embedding-pc-clickheat-3.0.3-min.js"></script>
+ 
+ </body>
+ </html>

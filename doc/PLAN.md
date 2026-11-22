@@ -1,7 +1,7 @@
 # QmlmReader 编辑计划（PLAN）
 
 > **性质**：产品层② 编辑计划。**只供项目所有者阅读与分派**；AI 接到任务后只负责执行并回来改状态格，不需要通读全表。
-> 全局索引用 [README.md](README.md)；未竣工模块的进度在 [preparing/](preparing/)；过程知识与教训沉淀 [learnings.md](learnings.md)。
+> 全局索引用 [README.md](README.md)；未竣工模块的进度在 [preparing/](preparing/)；过程知识与教训沉淀 [learnings.md](preparing/learnings.md)。
 > 本文件是**干净表单**：完成 = 只改状态格；实施细节、踩坑记录一律不留在表内——出表进 learnings.md。
 
 ## 计划令牌（分类法）
@@ -37,6 +37,9 @@
 | A6 | `articleIndex` 整条复制全字段 | ✅ 2026-11-07 | |
 | A7 | 马列体美术设计细拆，提炼 UI 技巧进学习层 | ⬜ | 素材：research/马列体/马列体生成器-美术设计.md |
 | A8 | 文档三层结构落地（README/PLAN 拆分、preparing/、learnings.md） | ✅ 2026-11-07 | |
+| A9 | 首页展厅内容映射与「还有哪些没做」登记成文 | ✅ 2026-11-19 | [preparing/home-hall-content-map.md](preparing/home-hall-content-map.md) |
+| A10 | 学习层·资料目录落地：来源总账 / 可达性分档 / 三线来源地图 / 登记与许可 | ✅ 2026-11-20 | 知识进 [materials/](materials/README.md)（reachability/international/people/arts/registration）；缺口与批次留 [preparing/资料抓取-缺口与批次.md](preparing/资料抓取-缺口与批次.md)；B 档不阻塞主线 |
+| A11 | 陈旧硬编码页面翻新：先修 P0（占位裸露/死链/漂移计数），再按清单推进 | 🟡 进行中 | 清单与判据见 [preparing/页面翻新-清单与计划.md](preparing/页面翻新-清单与计划.md)；扫描脚本 `_tools/research/audit-pages.cjs` |
 
 ### B 令牌与约束治理
 
@@ -79,8 +82,9 @@
 | E1 | data/ 全量归属表入数据层 README | ✅ 2026-11-07 | |
 | E2 | 双 manifest 保留 | 🔒 2026-11-07 保留 | 供导入/重建管线 6 脚本使用 |
 | E3 | 阅读历史恢复：本地记录 + 可取消自动跳转 | ⬜ | 章节导航暂不调整 |
-| E4 | 桌面版 3D 展厅推进 | ⬜ | 方案见 [preparing/3d-hall-roadmap.md](preparing/3d-hall-roadmap.md) |
+| E4 | 首页展厅：3D 烘焙方案作废，改「矢量骨架 + 栅格内容窗口」正立面 | 🔨 2026-11-19 | 试点在仓库外 `hall-pilot/`；内容映射与待办见 [preparing/home-hall-content-map.md](preparing/home-hall-content-map.md) |
 | E5 | 马列体收尾推进：马/恩导师 → Vercel 代理试点 → 外部蒸馏落地 → 小件收尾 | 🔨 2026-11-13 | 五导师齐备；共享护栏/语气光谱/服务端同源已落地；五导师张力与底料已按本地原典语料考证；C1 片段要点（146/146）、溯源「去读原文」、78 篇论敌库、179 条议题库已落地（337+16+26+26 项校验通过）；Vercel 暂缓，改本地 `_tools/local_server.cjs` 调试（静态 + 本地 /api/translate，Key 走 env/`_local/deepseek.key`/页面个人 Key）；[preparing/马列体生成器-开发进度.md](preparing/马列体生成器-开发进度.md) |
 | E6 | 小册子推进：直冲阶段 3 AI 装帧师，风格谱系三派先行 | ⬜ | 立意/产品层已定案 2026-11-08；[preparing/小册子-开发进度.md](preparing/小册子-开发进度.md) |
 | E7 | 赛博样板戏推进：Prompt 禁则重写 + 骨架库等三批升级 | ⬜ | 立意已定案 2026-11-08；[preparing/赛博样板戏-开发进度.md](preparing/赛博样板戏-开发进度.md) |
 | E8 | 万物皆可红立项：一键相机 + 劳动者显形，图像 API 选型实测后动工 | ⬜ | 立意/产品/技术层已定案 2026-11-08；[preparing/万物皆可红-开发进度.md](preparing/万物皆可红-开发进度.md) |
+| E9 | 站点模块边界盘点：页面 → 模块 → 唯一入口 → 别名黑名单 | ⬜ | 先行文档、不动代码；耦合证据与建议顺序见 [preparing/home-hall-content-map.md](preparing/home-hall-content-map.md) §6 |

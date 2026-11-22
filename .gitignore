@@ -47,3 +47,6 @@ downloads/posters/soviet-*.zip
 
 # 本地调试（API Key / 临时转换产物，勿提交）
 _local/
+
+# 研究证据原文（约 138MB，本地留存用于回查/sha256 校验，不进版本库）
+_research/raw/

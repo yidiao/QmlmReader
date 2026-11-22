@@ -91,7 +91,7 @@ python _tools/build_data.py --write
 
 ## 5. 响应式状态中心（现状参考）
 
-> 设计动机、草案演进与迁移史已收编至 [../learnings.md](../learnings.md) 条目 11；本节只保留维护所需的现状参考。
+> 设计动机、草案演进与迁移史已收编至 [../preparing/learnings.md](../preparing/learnings.md) 条目 11；本节只保留维护所需的现状参考。
 
 ### 5.1 五个内置域
 

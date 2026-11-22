@@ -1,0 +1,110 @@
+{
+  "stat": {
+    "update": 93,
+    "delete": 83,
+    "add": 8
+  },
+  "perYear": {
+    "1940": {
+      "update": 4,
+      "delete": 0,
+      "add": 0,
+      "total": 8
+    },
+    "1941": {
+      "update": 10,
+      "delete": 6,
+      "add": 0,
+      "total": 16
+    },
+    "1942": {
+      "update": 4,
+      "delete": 1,
+      "add": 0,
+      "total": 6
+    },
+    "1943": {
+      "update": 12,
+      "delete": 4,
+      "add": 1,
+      "total": 18
+    },
+    "1944": {
+      "update": 13,
+      "delete": 7,
+      "add": 1,
+      "total": 23
+    },
+    "1945": {
+      "update": 30,
+      "delete": 42,
+      "add": 3,
+      "total": 84
+    },
+    "1946": {
+      "update": 1,
+      "delete": 0,
+      "add": 0,
+      "total": 7
+    },
+    "1947": {
+      "update": 6,
+      "delete": 1,
+      "add": 0,
+      "total": 10
+    },
+    "1948": {
+      "update": 5,
+      "delete": 0,
+      "add": 1,
+      "total": 7
+    },
+    "1949": {
+      "update": 8,
+      "delete": 22,
+      "add": 2,
+      "total": 124
+    }
+  },
+  "errors": [
+    "[引文未命中 lemo41] delete 1941 6月5日 苏德战争前夕 :: 未在原文中找到片段: OhneKriegserklärungmarschiertdiedeutsche",
+    "[desc长度 58] update 1941 6月22日 德国入侵苏联",
+    "[desc长度 59] update 1941 12月8日 美国正式参战",
+    "[desc长度 57] update 1941 12月11日 德意对美宣战",
+    "[desc长度 58] update 1943 11月29日 德黑兰会议闭幕",
+    "[引文未命中 lemo44] update 1944 2月22日 匈牙利被德国占领 :: 未在原文中找到片段: DieWehrmachtbesetztUngarn.",
+    "[引文未命中 lemo44] update 1944 4月3日 匈牙利犹太人被驱逐 :: 未在原文中找到片段: DieerstenTransporteungarischerJudenerrei",
+    "[引文未命中 lemo44] update 1944 6月6日 诺曼底登陆 :: 未在原文中找到片段: DieAlliiertenlandeninderNormandie.",
+    "[引文未命中 lemo44] update 1944 6月8日 盟军诺曼底推进 :: 未在原文中找到片段: DieAlliiertenbeginnenmitderAusweitungihr",
+    "[desc长度 58] update 1944 6月8日 盟军诺曼底推进",
+    "[引文未命中 lemo45] delete 1944 6月10日 挪威被盟军解放 :: 未在原文中找到片段: DiedeutschenStreitkräfteinNorwegenkapitu",
+    "[引文未命中 lemo44] update 1944 7月20日 德国刺杀希特勒事件 :: 未在原文中找到片段: AttentataufAdolfHitlerimFührerhauptquart",
+    "[desc长度 58] update 1944 7月20日 德国刺杀希特勒事件",
+    "[desc长度 59] update 1944 7月22日 波兰起义被镇压",
+    "[desc长度 55] update 1944 8月24日 巴黎解放",
+    "[引文未命中 lemo45] update 1945 2月3日 雅尔塔会议举行 :: 未在原文中找到片段: Stalin,ChurchillundRoosevelttreffensicha",
+    "[引文未命中 lemo45] delete 1945 2月4日 雅尔塔会议进行中 :: 未在原文中找到片段: Stalin,ChurchillundRoosevelttreffensicha",
+    "[引文未命中 lemo45] update 1945 2月8日 雅尔塔会议闭幕 :: 未在原文中找到片段: Stalin,ChurchillundRoosevelttreffensicha",
+    "[引文未命中 lemo45] delete 1945 2月12日 丘吉尔雅尔塔返程 :: 未在原文中找到片段: Stalin,ChurchillundRoosevelttreffensicha",
+    "[desc长度 58] update 1945 4月25日 美苏军队易北河会师",
+    "[desc长度 59] update 1945 4月30日 希特勒自杀",
+    "[引文未命中 hsgNuremberg] update 1945 8月14日 日本正式投降 :: 未在原文中找到片段: JapansurrenderedonAugust14,1945",
+    "[引文未命中 cpc] update 1949 4月11日 国共和谈最后期限 :: 未在原文中找到片段: 4月15日，中共代表团提出《国内和平协定》（最后修正案），并宣布4月20日为最后",
+    "[desc长度 59] update 1949 4月11日 国共和谈最后期限",
+    "[引文未命中 cpc] delete 1949 4月15日 渡江战役准备就绪 :: 未在原文中找到片段: 4月15日，中共代表团提出《国内和平协定》（最后修正案）",
+    "[引文未命中 cpc] delete 1949 4月19日 国民党代总统李宗仁 :: 未在原文中找到片段: 4月15日，中共代表团提出《国内和平协定》（最后修正案）",
+    "[引文未命中 cpc] update 1949 4月21日 毛泽东、朱德发布《向全国进军的命令 :: 未在原文中找到片段: 4月21日毛泽东、朱德发布《向全国进军的命令》，",
+    "[引文未命中 cpc] delete 1949 5月17日 武汉三镇解放庆祝 :: 未在原文中找到片段: 5月解放武汉三镇。",
+    "[desc长度 58] update 1949 6月2日 青岛解放完成",
+    "[定位失败] delete 1949 7月13日 毛泽东发表《“友谊”还是侵略？》",
+    "[引文未命中 cpc] delete 1949 7月3日 毛泽东接见文艺界代表 :: 未在原文中找到片段: 7月2日中华全国文学艺术工作者代表大会在北平开幕。",
+    "[引文未命中 cpc] delete 1949 7月9日 毛泽东发表《论人民民主专政》讨论稿 :: 未在原文中找到片段: 6月30日毛泽东发表《论人民民主专政》。",
+    "[引文未命中 cpc] delete 1949 7月29日 毛泽东接见全国工会代表 :: 未在原文中找到片段: 6月30日毛泽东发表《论人民民主专政》。",
+    "[引文未命中 cpc] delete 1949 8月3日 毛泽东接见民主党派代表 :: 未在原文中找到片段: 6月30日毛泽东发表《论人民民主专政》。",
+    "[引文未命中 cpc] delete 1949 9月19日 毛泽东发表《论人民民主专政》正式发表 :: 未在原文中找到片段: 6月30日毛泽东发表《论人民民主专政》。",
+    "[desc长度 54] update 1949 10月20日 中国人民解放军空军成立"
+  ],
+  "warns": [
+    "[新标题与既有条目同名] update 1949 6月2日 青岛解放完成 -> 青岛解放 (19495月26日)"
+  ]
+}

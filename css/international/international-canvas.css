@@ -12,6 +12,8 @@
   --cv-glass:rgba(255,253,247,.96); --cv-glass-line:rgba(255,253,247,.6);
   --cv-hud-ink:#252822; --cv-hud-muted:#61685e; --cv-hud-line:#d0cbbf;
   --cv-ruler:rgba(9,28,40,.88); --cv-ruler-line:rgba(255,255,255,.14);
+  /* 热度色阶（标点 0 灰 → 4 深红）：颜色=共运烈度，档位见 atlas.js HEAT_LEVEL */
+  --heat-0:#7d8a8a; --heat-1:#9d8078; --heat-2:#e07a3f; --heat-3:#d94444; --heat-4:#b31e30;
   /* 实底阅读面令牌（BUG-2 根因修复：--surface 必须在本层显式定义，禁止裸回退色） */
   --surface:#fffdf7; --surface-ink:#252822; --surface-muted:#6d736a; --surface-line:#d0cbbf;
   --shadow-sm:0 4px 14px rgba(4,16,24,.22); --shadow:0 14px 40px rgba(4,16,24,.35);
@@ -128,7 +130,8 @@ body.dragging, body.dragging *{user-select:none!important}
 .cv-control hr{width:24px;border:0;border-top:1px solid var(--cv-hud-line);margin:2px 0}
 
 /* ---------- 图例弹层 ---------- */
-.cv-legend-pop{position:fixed;left:14px;bottom:352px;z-index:96;padding:13px 16px;font-size:11.5px;color:var(--cv-hud-ink);display:none;width:280px}
+.cv-legend-pop{position:fixed;left:14px;bottom:352px;z-index:96;padding:13px 16px;font-size:11.5px;color:var(--cv-hud-ink);display:none;width:280px;
+  max-height:calc(100vh - var(--masthead-h,0px) - 372px);overflow:auto}
 .cv-legend-pop.open{display:block}
 .cv-legend-pop h4{font-family:var(--mono);font-size:9px;letter-spacing:.16em;color:var(--cv-hud-muted);margin:8px 0 8px}
 .cv-legend-pop h4:first-child{margin-top:0}
@@ -138,6 +141,9 @@ body.dragging, body.dragging *{user-select:none!important}
 .cv-legend-pop ul.atlas-legend, .cv-legend-pop ul.atlas-camp-legend{display:block;border:0;padding:0;gap:0}
 .cv-legend-pop ul.atlas-legend li, .cv-legend-pop ul.atlas-camp-legend li{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:11.5px;color:var(--cv-hud-muted)}
 .cv-legend-pop .cv-select{width:100%;margin:4px 0 8px;padding:7px 9px;border:1px solid var(--cv-hud-line);border-radius:8px;background:transparent;color:var(--cv-hud-ink);font-size:12px}
+.cv-legend-pop .legend-note{font-size:11px;line-height:1.75;color:var(--cv-hud-muted);margin:4px 0 6px}
+.cv-legend-pop .legend-note b{color:var(--cv-hud-ink)}
+.cv-legend-pop .legend-ver{font-family:var(--mono);font-size:9px;color:var(--cv-hud-muted);margin:8px 0 0;border-top:1px dashed var(--cv-hud-line);padding-top:6px}
 .cv-legend-pop #atlasArmedNotes{font-size:11px;line-height:1.8;color:var(--cv-hud-muted);border-top:1px dashed var(--cv-hud-line);padding-top:8px;margin-top:6px}
 .cv-legend-pop #atlasArmedNotes h3{font-size:12.5px;margin:0 0 4px}
 .cv-legend-pop #atlasArmedNotes a{color:var(--color-brand-red,#c41e3a)}
@@ -145,7 +151,9 @@ body.dragging, body.dragging *{user-select:none!important}
 /* ---------- 右侧档案抽屉（四室互斥 + 图志资料库；顶部让位于站点导航） ----------
    关闭态 visibility:hidden：不仅防误点击，更重要的是掐断关闭态阴影向视口内渗光
    （-24px 0 60px 的阴影会从屏外渗入右缘 ~84px，正是"边缘残条"类视觉垃圾的来源） */
-.cv-drawer{position:fixed;top:var(--masthead-h,0px);right:0;bottom:0;width:min(470px,94vw);z-index:150;background:var(--surface);color:var(--surface-ink);
+/* 抽屉底边停在时间之轴上方（轴高 96px）：轴是"唯一时钟"，抽屉展开时仍要能点任意年份刻度，
+   否则后段年份被抽屉盖住——"点刻度出专题"就变成"只能点前三分之一"。 */
+.cv-drawer{position:fixed;top:var(--masthead-h,0px);right:0;bottom:96px;width:min(470px,94vw);z-index:150;background:var(--surface);color:var(--surface-ink);
   border-left:1px solid var(--surface-line);box-shadow:-24px 0 60px rgba(4,16,24,.45);transform:translateX(calc(100% + 30px));visibility:hidden;
   transition:transform .3s cubic-bezier(.33,0,.15,1),visibility 0s linear .3s;display:flex;flex-direction:column}
 .cv-drawer.open{transform:none;visibility:visible;transition:transform .3s cubic-bezier(.33,0,.15,1),visibility 0s}
@@ -232,7 +240,9 @@ body.dragging, body.dragging *{user-select:none!important}
 
 /* 左侧地图详情面板：实底阅读面（玻璃只留给轻量悬浮件），关闭钮清空选中。
    关闭态 visibility:hidden：掐断 box-shadow 向左缘渗出的"像素残条"（BUG-1 症状之一） */
-.cv-mapdetail{position:fixed;top:calc(var(--masthead-h,0px) + 12px);left:14px;bottom:130px;width:min(400px,88vw);z-index:92;
+/* 左面板层级必须高于顶部工具条（.cv-topbar z:100）：两者在左上角重叠，
+   否则面板右上角的 × 被工具条抓手盖住，鼠标点不到——"叉号关不掉"的真实成因之一 */
+.cv-mapdetail{position:fixed;top:calc(var(--masthead-h,0px) + 12px);left:14px;bottom:130px;width:min(400px,88vw);z-index:120;
   background:var(--surface);color:var(--surface-ink);border:1px solid var(--cv-hud-line);border-radius:12px;
   box-shadow:var(--shadow);transform:translateX(calc(-100% - 30px));visibility:hidden;
   transition:transform .3s cubic-bezier(.33,0,.15,1),visibility 0s linear .3s}
@@ -250,6 +260,14 @@ body.dragging, body.dragging *{user-select:none!important}
 .cv-mapdetail button{border:1px solid var(--cv-hud-line);background:transparent;color:var(--color-brand-red,#c41e3a);border-radius:6px;padding:7px 11px;margin:5px 8px 5px 0;font-size:12px;cursor:pointer}
 .cv-mapdetail a{color:var(--color-brand-red,#c41e3a);font-size:12px}
 .cv-mapdetail ul{padding-left:16px;font-size:12px;line-height:1.8;color:var(--cv-hud-muted);margin:6px 0}
+.cv-mapdetail ul.country-entries{list-style:none;padding:0;margin:8px 0}
+.cv-mapdetail ul.country-entries li{display:flex;align-items:baseline;gap:8px;border-top:1px dashed var(--cv-hud-line);padding:5px 0}
+.cv-mapdetail ul.country-entries button{border:0;background:transparent;padding:2px 0;margin:0;color:var(--color-brand-red,#c41e3a);text-align:left;flex:1;font-size:12.5px;cursor:pointer;line-height:1.55}
+.cv-mapdetail ul.country-entries button:hover{text-decoration:underline}
+.cv-mapdetail .dotc{width:8px;height:8px;border-radius:2px;flex:none}
+.cv-mapdetail ul.country-entries .entry-heat{font-family:var(--mono);font-size:10px;font-weight:700;color:#b31e30;flex:none;min-width:18px;text-align:center}
+.cv-mapdetail ul.country-entries li.in-era{background:rgba(196,30,58,.06)}
+.cv-mapdetail ul.country-entries .entry-era{font-family:var(--mono);font-size:9px;color:var(--cv-hud-muted);flex:none;letter-spacing:.05em}
 .cv-mapdetail details.atlas-camp-method{border-top:1px dashed var(--cv-hud-line);margin-top:12px;padding-top:8px;color:var(--cv-hud-muted);font-size:12px}
 .cv-mapdetail details.atlas-camp-method>summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--cv-hud-ink)}
 
@@ -264,10 +282,10 @@ body.dragging, body.dragging *{user-select:none!important}
   color:#8fa9b5;font-size:10px;cursor:pointer;z-index:3;background:transparent}
 .cv-axis .axis-fold:hover{color:#ffd9a0;background:rgba(232,195,106,.14)}
 /* 截面行密度自适应：>16 刻度隐国名，>30 刻度再缩年份字号（后续补充数据的可扩展性） */
-.cv-axis .tick-row.dense .nm{display:none}
-.cv-axis .tick-row.very-dense .nm{display:none}
-.cv-axis .tick-row.very-dense .yr{font-size:8.5px;letter-spacing:-.02em}
+.cv-axis .tick-row.dense .yr{font-size:9px}
+.cv-axis .tick-row.very-dense .yr{font-size:8px;letter-spacing:-.02em}
 .cv-axis .tick-row.very-dense .tick .bar{width:46%;max-width:20px}
+#atlasChinaLabels, .atlas-china-label{pointer-events:none}
 .cv-axis .era-row{flex:1.1;display:flex;align-items:stretch;padding:0 6px}
 .cv-axis .era-seg{flex:var(--w,1);display:flex;align-items:center;justify-content:center;gap:9px;border-left:1px dashed var(--cv-ruler-line);
   position:relative;min-width:0;cursor:pointer;padding:0 6px}

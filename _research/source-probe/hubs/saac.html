@@ -1,0 +1,1002 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="SiteName" content="中华人民共和国国家档案局"/>
+<meta name="SiteDomain" content="www.saac.gov.cn"/>
+<meta name="SiteIDCode" content="N000007082"/>
+
+<meta name="others" content="页面生成时间 2026-11-20 09:54:07" />
+<title>中华人民共和国国家档案局</title>
+<link href="/daj/xhtml/css/publicx.css" rel="stylesheet" type="text/css" />
+<link href="/daj/xhtml/css/style.css" rel="stylesheet" type="text/css" />
+<link href="/daj/xhtml/css/swiper.min.css" rel="stylesheet" type="text/css" />
+<script src="/daj/xhtml/js/jquery.min.js"></script>
+<script src="/daj/xhtml/js/pic.js"></script>
+<script src="/daj/xhtml/js/jquery.SuperSlide.2.1.1.js"></script>
+<script type="text/javascript">
+$(function(){
+	/*$.ajax({
+			url : 'http://www.gov.cn/pushinfo/v150203/pushinfo.jsonp',
+			dataType : "jsonp",
+			jsonp : "pushInfoJsonpCallBack",
+			jsonpCallback:"pushInfoJsonpCallBack",
+			success : function(data) {
+				$.each(data,function(i,json){
+					
+					if(i<8){
+					var title=json.title;
+					if(title.length>16){
+					title=title.substring(0,16)+"...";
+					}
+					
+					$("#govnews").append("<li><span class='fr'>["+json.pubDate+"]</span>· <a target='_blank' href='/daj/xhtml/"+json.link+"'>"+title+"</a></li>");
+					}
+					$('#govnews li').find('a').each(function(){
+						$(this).attr('href',$(this).attr('href').replace(/\/daj\/xhtml\//g,''));
+					})
+
+				})
+			},
+			 error:function(){
+		           
+		    }
+
+		});*/
+
+	if($('#keyword').val() == '/daj/xhtml/'){
+		$('#keyword').val('关键字');
+	}
+
+	$('#keyword').keydown(function(e){
+		if(e.keyCode == 13){
+			doSubmit();
+		}
+	});
+
+});
+
+
+
+function doSubmit(){
+	if($('#keyword').val() == "关键字"){
+		$('#keyword').val("");
+	}
+	document.queryForm.submit();
+}
+	
+</script>
+</head>
+
+<body >
+  <link href="/daj/xhtml/css/publicx.css" rel="stylesheet" type="text/css" />
+
+  
+  
+<div class="headtop">
+	<div class="w1100">
+    	<span class="fl">中华人民共和国国家档案局.政务       www.saac.gov.cn</span>
+        <div class="fr">
+        	<span><a href="http://mail.saac.gov.cn/" target="_blank">公务邮箱</a></span>
+			
+        	<span class="weixinr"><a><img src="/daj/xhtml/images/head_wx.png" />微信</a>
+				<div>
+					<span></span>
+					<img src="/daj/xhtml/images/wxewm.jpg" />
+				</div>
+			</span>
+            <!--<span><a><img src="/daj/xhtml/images/head_yyd.png" />移动端</a></span>-->
+            <span><a>中</a> | <a>EN</a></span>
+                  </div>
+    </div>
+</div>
+<div class="w1100  yddbgNone">
+	
+	<img src="/daj/xhtml/images/logo.png" class="logo fl" />
+    <div class="search fr">
+      <form name="searchFrom" action="/cms-search/search.do" method="post" target="_blank" onsubmit="return advsearch()">
+    	<input type="text" value="请输入关键字搜索" class="search_text" onblur="if (value ==''){value='请输入关键字搜索'}" onfocus="if (value =='请输入关键字搜索'){value =''}" id="searchword" name="keyword" />
+        <input type="submit" value=" " class="search_sub" />
+      </form>
+    </div>
+	<script>
+					function advsearch() {
+						var sSearchWord = document.getElementById("searchword").value;
+						var sSearchWordNew = "";
+						sSearchWord = sSearchWord.replace(/(^\s*)|(\s*$)/g, "");
+						if (sSearchWord == '' || sSearchWord == '请输入关键字搜索') {
+							alert('关键字不能为空！');
+							return false;
+						} else {
+							var sSearchWords = sSearchWord.split(" ");
+							if (sSearchWords.length > 1) {
+								for (var i = 0; i < sSearchWords.length; i++) {
+									sWord = sSearchWords[i];
+									if (sWord != "") {
+										if (sSearchWordNew != "") {
+											sSearchWordNew += " " + sWord;
+										} else {
+											sSearchWordNew = sWord;
+										}
+									}
+								}
+								document.getElementById("searchword").value = sSearchWordNew;
+							}
+						}
+					}
+				</script>
+    <div class="clear"></div>
+    <div class="nav">
+    	<ul>
+        	<li><a href="/daj/index.shtml" target="_parent"> 首页</a></li>
+            <li><a href="/daj/jggk/jggk.shtml" target="_parent">机构概况</a>
+				<ul class="xl_nav_1">
+										<li><a href="/daj/gjld/leader_list.shtml"  target="_parent">馆局领导</a></li>
+					<li><a href="/daj/znjj/jgjg.shtml"  target="_parent">机构概况</a></li>
+
+				</ul>
+			</li>
+            <li><a href="/daj/xwdt/xwdt.shtml" target="_parent">新闻动态</a>
+				<ul class="xl_nav_2">
+										<li><a href="/daj/yaow/list.shtml"  target="_parent">要闻</a></li>
+					<li><a href="/daj/tzgg/list.shtml"  target="_parent">通知公告</a></li>
+					<li><a href="http://www.gov.cn/pushinfo/v150203/"  target="_parent">国务院要闻</a></li>
+					<li><a href="/daj/dfdt/dfdt.shtml"  target="_parent">地方动态</a></li>
+
+				</ul>
+			</li>
+            <li><a href="/daj/gzdt/gzdt.shtml" target="_parent">工作动态</a>
+				<ul class="xl_nav_3">
+					 
+					<li><a href="/daj/ywgzdt/lmlist.shtml" target="_parent">档案馆室</a></li>
+					 
+					<li><a href="/daj/qydagz/lmlist.shtml" target="_parent">经科档案</a></li>
+					
+					 
+					<li><a href="/daj/fzgz/lmlist.shtml" target="_parent">法标与规划统计</a></li>
+					
+					 
+					<li><a href="/daj/jygzdt/lmlist.shtml" target="_parent">教育培训</a></li>
+					
+					 
+					<li><a href="/daj/kjgzdt/lmlist.shtml" target="_parent">科技与信息化</a></li>
+					
+					 
+					<li><a href="/daj/gjjldt/lmlist.shtml" target="_parent">国际档案</a></li>
+					
+				</ul>
+			</li>
+			<li><a href="/daj/fgbzk/fgbzk.shtml" target="_parent">法规标准库</a>
+				<ul class="xl_nav_4">
+					<li><a href="/daj/falv/dazc_list.shtml" target="_parent">档案政策法规库</a></li>
+					<li><a href="/daj/gjbz/dabz_list.shtml" target="_parent">档案标准库</a></li>
+					<!---->
+				</ul>
+			</li>
+            <li><a href="/daj/zwfw/zwfw.shtml" target="_parent">政务服务</a>
+				<ul class="xl_nav_5">
+										<li><a href="/daj/zwfwu/list.shtml"  target="_parent">政务服务</a></li>
+					<li><a href="/daj/xxgk/list.shtml"  target="_parent">政府信息公开</a></li>
+					<li><a href="/daj/xzfgk/xzfgk.shtml"  target="_parent">部门规章库</a></li>
+
+				</ul>
+			</li>
+            <li><a href="/daj/zhuant/ztrd.shtml" target="_parent">专题热点</a>
+				<ul class="xl_nav_6">
+										<li><a href="/daj/ztrd/lmlist_pic.shtml"  target="_parent">热点专题</a></li>
+					<li><a href="/daj/dazl/lmlist.shtml"  target="_parent">档案展览</a></li>
+					<li><a href="/daj/tpsp/lmlist_pic.shtml"  target="_parent">图片视频</a></li>
+
+				</ul>
+			</li>
+            <li><a href="/daj/hdjl/hdjl.shtml" target="_parent">互动交流</a>
+				<ul class="xl_nav_7">
+										<li><a href="/daj/wsdc/wsdc.shtml"  target="_parent">网上调查</a></li>
+					<li><a href="/daj/yjzj/list.shtml"  target="_parent">意见征集</a></li>
+					<li><a href="/daj/zxft/list.shtml"  target="_parent">在线访谈</a></li>
+
+				</ul>
+			</li>
+        </ul>
+    </div>
+</div>
+<script>
+	$(function(){
+		//$('.nav ul li:first-child').addClass('hover');
+		//$('.nav ul').find('li').each(function(){
+		//	if($.trim($(this).text())==$.trim($('.dqlm').text())){
+		//		$(this).addClass('hover');
+		//	}else if($.trim($('.dqlm').text())==''){
+				//$('.nav>ul>li:first-child').addClass('hover');
+		//	}
+		//})
+		
+	})
+	
+</script>
+  <div class="main_hs"> 
+<div class="w1100 bgfff">	
+   <!--<div><a href="https://www.saac.gov.cn/daj/ddesd/esdzt.shtml" target="_blank"><img src="/daj/xhtml/images/topics_20_topbg_20221009.jpg" width="100%"></a></div>-->
+	
+  <div class="column1_1" id="topBar">
+		<ul>
+           
+
+			<li><a href="/daj/yaow/202601/7c6d40e879d042f3993fe1966809c07d.shtml" target="_blank" title='王绍忠同志在全国档案局长馆长会议上的报告'  >王绍忠同志在全国档案局长馆长会议上的报告</a></li>
+
+			<li><a href="/daj/toutiao/202512/b28169c3ebed473e9399f79a64b0893f.shtml" target="_blank" title='中央档案馆公布一批日本731部队罪行档案'  >中央档案馆公布一批日本731部队罪行档案</a></li>
+
+			<li><a href="/daj/toutiao/202504/426ae08ea8ea4ee6a2ddad898a87c00e.shtml" target="_blank" title='我国再添3项“世界记忆”入选项目增至18项'  >我国再添3项“世界记忆”入选项目增至18项</a></li>
+
+		</ul>
+</div>
+<script type="text/javascript">if($("#topBar ul li").length>1){jQuery("#topBar").slide({ mainCell:"ul",autoPlay:true,effect:"topLoop",interTime:5000 });}</script>
+   <!-- <div class="column1_2"> 
+[<a href="/daj/toutiao/202512/b28169c3ebed473e9399f79a64b0893f.shtml" target="_blank" title='中央档案馆公布一批日本731部队罪行档案'  >中央档案馆公布一批日本731部队罪行档案</a>]  丨 [<a href="/daj/toutiao/202504/426ae08ea8ea4ee6a2ddad898a87c00e.shtml" target="_blank" title='我国再添3项“世界记忆”入选项目增至18项'  >我国再添3项“世界记忆”入选项目增至1...</a>]  丨 
+ 
+[<a href="/daj/toutiao/202512/b28169c3ebed473e9399f79a64b0893f.shtml" target="_blank" title='中央档案馆公布一批日本731部队罪行档案'  >中央档案馆公布一批日本731部队罪行档案</a>][<a href="/daj/toutiao/202504/426ae08ea8ea4ee6a2ddad898a87c00e.shtml" target="_blank" title='我国再添3项“世界记忆”入选项目增至18项'  >我国再添3项“世界记忆”入选项目增至1...</a>]
+</div>-->
+    <div class="sytpxw fl">
+    	<!--<div class="home_c02_img">
+				<div id="banner">	
+					<div id="banner_bg"></div>  <!--标题背景-->
+					<!--<div id="banner_info"></div>
+					<ul></ul>
+					<div id="banner_list">
+						 
+							<a href="/daj/tpxw/202601/252c6a1ee02942c0bcef9829e1603db5.shtml" target="_blank"><img src='/daj/tpxw/202601/252c6a1ee02942c0bcef9829e1603db5/images/a8b5a7a5917c4826b036461b48991ce5.png
+' alt="全国档案局长馆长会议在京召开" /></a>
+                          
+
+							<a href="/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f.shtml" target="_blank"><img src='/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f/images/5b84bd7e30524e46b70833c1e290ea26.png
+' alt="中俄人文合作委员会档案合作分委会第十次会议在山东召开" /></a>
+                          
+
+							<a href="/daj/tpxw/202512/5b4170851fd044288980708c6aef3944.shtml" target="_blank"><img src='/daj/tpxw/202512/5b4170851fd044288980708c6aef3944/images/d835975f46b3400ba79fa93f72dd2047.jpg
+' alt="我们的“十四五”故事" /></a>
+                          
+
+							<a href="/daj/tpxw/202504/6c4494983b3147638698fcf537f24ed1.shtml" target="_blank"><img src='/daj/tpxw/202504/6c4494983b3147638698fcf537f24ed1/images/0f8b17bc815d47838816b882a905c40e.jpg
+' alt="古巴科学、技术与环境部文件管理与档案局<br>局长一行到访国家档案局" /></a>
+                          
+
+							<a href="/daj/dwpwxyc/ztmb.shtml" target="_blank"><img src='/daj/tpxw/202311/08535e624c2043baae0816d78927105b/images/50e514114f114bb0bb5ed1b19eb900fb.jpg
+' alt="第五批中国档案文献遗产系列微视频" /></a>
+                          
+
+
+					</div>
+				</div>
+			</div>-->
+		<div class="swiper-container">
+			<div class="swiper-wrapper">
+				 
+				<div class="swiper-slide">
+					<a href="/daj/tpxw/202601/252c6a1ee02942c0bcef9829e1603db5.shtml" target="_blank"><img src='/daj/tpxw/202601/252c6a1ee02942c0bcef9829e1603db5/images/a8b5a7a5917c4826b036461b48991ce5.png
+' alt="" /></a>
+					<span><a href="/daj/tpxw/202601/252c6a1ee02942c0bcef9829e1603db5.shtml" target="_blank"  >全国档案局长馆长会议在京召开</a></span>
+				</div>
+				<div class="swiper-slide">
+					<a href="/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f.shtml" target="_blank"><img src='/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f/images/5b84bd7e30524e46b70833c1e290ea26.png
+' alt="" /></a>
+					<span><a href="/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f.shtml" target="_blank"  >中俄人文合作委员会档案合作分委会第十次会议在山东召开</a></span>
+				</div>
+				<div class="swiper-slide">
+					<a href="/daj/tpxw/202512/5b4170851fd044288980708c6aef3944.shtml" target="_blank"><img src='/daj/tpxw/202512/5b4170851fd044288980708c6aef3944/images/d835975f46b3400ba79fa93f72dd2047.jpg
+' alt="" /></a>
+					<span><a href="/daj/tpxw/202512/5b4170851fd044288980708c6aef3944.shtml" target="_blank"  >我们的“十四五”故事</a></span>
+				</div>
+				<div class="swiper-slide">
+					<a href="/daj/tpxw/202504/6c4494983b3147638698fcf537f24ed1.shtml" target="_blank"><img src='/daj/tpxw/202504/6c4494983b3147638698fcf537f24ed1/images/0f8b17bc815d47838816b882a905c40e.jpg
+' alt="" /></a>
+					<span><a href="/daj/tpxw/202504/6c4494983b3147638698fcf537f24ed1.shtml" target="_blank"  >古巴科学、技术与环境部文件管理与档案局<br>局长一行到访国家档案局</a></span>
+				</div>
+				<div class="swiper-slide">
+					<a href="/daj/dwpwxyc/ztmb.shtml" target="_blank"><img src='/daj/tpxw/202311/08535e624c2043baae0816d78927105b/images/50e514114f114bb0bb5ed1b19eb900fb.jpg
+' alt="" /></a>
+					<span><a href="/daj/dwpwxyc/ztmb.shtml" target="_blank"  >第五批中国档案文献遗产系列微视频</a></span>
+				</div>
+
+			</div>	
+			<div class="swiper-pagination"></div>
+		</div>
+		<script src="/daj/xhtml/js/swiper.min.js"></script>
+		<script>
+		var swiper = new Swiper('.swiper-container', {
+		  spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 6000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+		});
+	  </script>
+    
+    </div>
+    <div class="fr yaowen">
+    	<div class="yw_lmtit">
+        	<ul>
+            	<li class="hover"><a href="/daj/yaow/list.shtml">要闻</a><span>|</span></li>
+				<li><a href="/daj/tzgg/list.shtml">通知公告</a><span>|</span></li>
+                <li><a href="http://www.gov.cn/pushinfo/v150203/">国务院要闻</a></li>
+                
+            </ul>
+        </div>
+        <div class="clear"></div>
+        <div class="yw_lmcon">
+        	<div class="dis">
+            	<ul class="lmlist1">
+					 
+		
+                	<li><span class="fr">[2026-06-11]</span>· <a href="/daj/yaow/202606/c75591cb82564d669635c859041512cf.shtml" target="_blank" title='中办、国办印发《全国档案事业发展“十五五”规划》（全文）'  >中办、国办印发《全国档案事业发展“十...</a></li>
+		
+                	<li><span class="fr">[2026-06-22]</span>· <a href="/daj/yaow/202606/76910cf13ca046d2afca4f730964df95.shtml" target="_blank" title='全面贯彻习近平总书记重要指示精神 奋力推进“十五五”时期档案事业高质量发展'  >全面贯彻习近平总书记重要指示精神 奋力...</a></li>
+		
+                	<li><span class="fr">[2026-01-29]</span>· <a href="/daj/yaow/202601/7c6d40e879d042f3993fe1966809c07d.shtml" target="_blank" title='乘势而上 开拓进取 奋力做好“十五五”开局之年档案工作——在全国档案局长馆长会议上的报告'  >乘势而上 开拓进取 奋力做好“十五五”...</a></li>
+		
+                	<li><span class="fr">[2026-11-16]</span>· <a href="/daj/yaow/202611/96c6ac7963b74a328355973f8966b20f.shtml" target="_blank" title='国家档案局世界记忆项目负责人就3项档案文献入选《世界记忆亚太地区名录》答记者问'  >国家档案局世界记忆项目负责人就3项档案...</a></li>
+		
+                	<li><span class="fr">[2026-11-12]</span>· <a href="/daj/yaow/202611/4c732409f4ad4860a8057ae29f8f4534.shtml" target="_blank" title='中央档案馆国家档案局召开理论学习中心组集体学习会 深入学习贯彻党的二十届五中全会精神'  >中央档案馆国家档案局召开理论学习中心...</a></li>
+		
+                	<li><span class="fr">[2026-11-12]</span>· <a href="/daj/yaow/202611/6d75e2045bc3463aa2c7c6e8733ba838.shtml" target="_blank" title='国家档案局举办档案统计工作培训班'  >国家档案局举办档案统计工作培训班</a></li>
+		
+                	<li><span class="fr">[2026-11-12]</span>· <a href="/daj/yaow/202611/ee70bdfb0fca49d99d11eb7894cfef3f.shtml" target="_blank" title='国际档案理事会东亚地区分会2026年研讨会在昆明举行'  >国际档案理事会东亚地区分会2026年研讨...</a></li>
+		
+                	<li><span class="fr">[2026-11-06]</span>· <a href="/daj/yaow/202611/5cd1a873644641edba9b490fa819e66e.shtml" target="_blank" title='中国的脱贫攻坚 世界的共同记忆'  >中国的脱贫攻坚 世界的共同记忆</a></li>
+
+                </ul>
+            </div>
+			<div class="">
+            	<ul class="lmlist">
+                	 
+		
+                	<li><span class="fr">[2026-10-27]</span>·<a href="/daj/tzgg/202610/d6f3ca48ce094dcb926bba9f2221b52b.shtml" target="_blank" title='关于征集《档案装具》和《档案存储用可录类蓝光光盘（BD-R）技术要求和应用规范》2项行业标准起草单位及起草人的通知'  >关于征集《档案装具》和《档案存储用可...</a></li>
+		
+                	<li><span class="fr">[2026-10-27]</span>·<a href="/daj/tzgg/202610/f82f35e3c6604cbe978710fbb35f7fa0.shtml" target="_blank" title='国家档案局办公室关于开展机关数字档案室建设案例征集推介工作的通知'  >国家档案局办公室关于开展机关数字档案...</a></li>
+		
+                	<li><span class="fr">[2026-10-23]</span>·<a href="/daj/tzgg/202610/92c7b4bbe9304a96ac6cc0d75feefacd.shtml" target="_blank" title='关于拟废止《档案馆工作通则》公开征求意见的通知'  >关于拟废止《档案馆工作通则》公开征求...</a></li>
+		
+                	<li><span class="fr">[2026-10-15]</span>·<a href="/daj/tzgg/202610/f62fe71a9173403c91ec76383b1f5e35.shtml" target="_blank" title='国家档案局办公室关于印发2026年档案行业标准制修订计划的通知'  >国家档案局办公室关于印发2026年档案行...</a></li>
+		
+                	<li><span class="fr">[2026-08-11]</span>·<a href="/daj/tzgg/202608/b45062a1d9514fe78d5b19d517da83c0.shtml" target="_blank" title='香港档案学深造证书班培训通知'  >香港档案学深造证书班培训通知</a></li>
+		
+                	<li><span class="fr">[2026-08-04]</span>·<a href="/daj/tzgg/202608/5146a8bad4f9421bba5ef56eb4c8b9a2.shtml" target="_blank" title='国家档案局办公室关于开展2026年度国家档案局优秀科技成果奖申报工作的通知'  >国家档案局办公室关于开展2026年度国家...</a></li>
+		
+                	<li><span class="fr">[2026-07-30]</span>·<a href="/daj/tzgg/202607/0b7b49d6514a4859b8d495b1f6254e24.shtml" target="_blank" title='国家档案局办公室关于公布人工智能应用试点项目的通知'  >国家档案局办公室关于公布人工智能应用...</a></li>
+		
+                	<li><span class="fr">[2026-07-30]</span>·<a href="/daj/tzgg/202607/85f686819da842f4be0b7657d2bf816c.shtml" target="_blank" title='国家档案局评选确定人工智能应用试点'  >国家档案局评选确定人工智能应用试点</a></li>
+
+                </ul>
+            </div>
+            <div class="">
+            	<!--<ul class="lmlist" id="govnews">
+                </ul>-->
+              <script src="https://www.gov.cn/pushinfo/v150203/pushinfo.js" type="text/javascript" charset="utf-8"></script>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+    	$(function(){
+			$('.yaowen .yw_lmtit li').hover(function(){
+				$(this).addClass('hover').siblings().removeClass('hover');	
+				$(this).parents('.yaowen').children('.yw_lmcon').find('div').eq($(this).index()).addClass('dis').siblings().removeClass('dis');
+			})	
+		})
+    </script>
+    <div class="clear"></div>
+    
+</div>
+<div class="w1100">
+    <div class="fl bgfff w624 mt25 slideTxtBox">
+        <div class="lmtit"><a href="/daj/gzdt/gzdt.shtml">工作动态</a></div>
+		<ul class="xjlb hd">
+        	<li><a href="/daj/ywgzdt/lmlist.shtml">档案馆室</a></li>
+            <li><a href="/daj/qydagz/lmlist.shtml">经科档案</a></li>
+            <li><a href="/daj/fzgz/lmlist.shtml">法标与规划统计</a></li>
+            <li><a href="/daj/jygzdt/lmlist.shtml">教育培训</a></li>
+           
+<li><a href="/daj/kjgzdt/lmlist.shtml">科技与信息化</a></li>
+
+       
+            <li><a href="/daj/gjjldt/lmlist.shtml">国际档案</a></li>
+        </ul>
+       <div class="bd">
+							<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-11-03]</span>· <a href="/daj/yaow/202611/76e2e9be31d145caacad0645d2ee5f12.shtml" target="_blank" title='党政机关电子公文电子化归档管理试点交流部署会议在南宁召开'  >党政机关电子公文电子化归档管理试点交流部署会议在南宁召开</a></li>
+		
+					<li><span class="fr">[2026-10-30]</span>· <a href="/daj/szda/202610/7f3b0fd99a3447d6ba061b1e3c6a898b.shtml" target="_blank" title='中央和国家机关档案工作第十二协作组交流活动在天津举办'  >中央和国家机关档案工作第十二协作组交流活动在天津举办</a></li>
+		
+					<li><span class="fr">[2026-10-27]</span>· <a href="/daj/tzgg/202610/f82f35e3c6604cbe978710fbb35f7fa0.shtml" target="_blank" title='国家档案局办公室关于开展机关数字档案室建设案例征集推介工作的通知'  >国家档案局办公室关于开展机关数字档案室建设案例征集推介工作的通知</a></li>
+		
+					<li><span class="fr">[2026-10-23]</span>· <a href="/daj/tzgg/202610/92c7b4bbe9304a96ac6cc0d75feefacd.shtml" target="_blank" title='关于拟废止《档案馆工作通则》公开征求意见的通知'  >关于拟废止《档案馆工作通则》公开征求意见的通知</a></li>
+		
+					<li><span class="fr">[2026-10-19]</span>· <a href="/daj/yaow/202610/4a482f723d5e449c8c0a36b4996b00cc.shtml" target="_blank" title='国家档案局召开边疆民族地区档案工作座谈会'  >国家档案局召开边疆民族地区档案工作座谈会</a></li>
+		
+					<li><span class="fr">[2026-09-30]</span>· <a href="/daj/yaow/202609/3b7cd79da80e41f6bf46ffbf38d8d0a6.shtml" target="_blank" title='最高人民法院、国家档案局联合印发《关于人民法院推行电子档案单套管理的通知》'  >最高人民法院、国家档案局联合印发《关于人民法院推行电子档案单套管理的...</a></li>
+				</ul>
+				<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-10-09]</span>· <a href="/daj/yaow/202610/2d44ab29de4e446980f27da3b3b08158.shtml" target="_blank" title='“十五五”时期深化企业集团数字档案馆（室）建设试点工作启动'  >“十五五”时期深化企业集团数字档案馆（室）建设试点工作启动</a></li>
+		
+					<li><span class="fr">[2026-09-29]</span>· <a href="/daj/yaow/202609/c459f4191395451e83c478132be4c5e9.shtml" target="_blank" title='《农村宅基地档案管理办法》制定研讨会在甘肃武威召开'  >《农村宅基地档案管理办法》制定研讨会在甘肃武威召开</a></li>
+		
+					<li><span class="fr">[2026-09-03]</span>· <a href="/daj/jsxm/202609/a8a4484e3e9d4a89bcc5d4a1b5520a1b.shtml" target="_blank" title='雅砻江卡拉水电站电子文件归档和电子档案管理试点项目通过验收'  >雅砻江卡拉水电站电子文件归档和电子档案管理试点项目通过验收</a></li>
+		
+					<li><span class="fr">[2026-08-04]</span>· <a href="/daj/qydagz/202608/ea36c3334c3949ffb1b4073bf4df4736.shtml" target="_blank" title='关于新一轮企业文件材料归档范围和档案保管期限表编制审核工作有关问题的答问'  >关于新一轮企业文件材料归档范围和档案保管期限表编制审核工作有关问题的...</a></li>
+		
+					<li><span class="fr">[2026-06-15]</span>· <a href="/daj/yaow/202606/498dfb6f3e384af19ec5d748b44de924.shtml" target="_blank" title='新一轮企业文件材料归档范围和档案保管期限表编制审核工作即将启动'  >新一轮企业文件材料归档范围和档案保管期限表编制审核工作即将启动</a></li>
+		
+					<li><span class="fr">[2026-05-29]</span>· <a href="/daj/yaow/202605/f5ac70898f90482a979ebd3ece1a6543.shtml" target="_blank" title='在全国民营企业档案工作座谈会上的讲话（摘要）'  >在全国民营企业档案工作座谈会上的讲话（摘要）</a></li>
+				</ul>
+				<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-11-12]</span>· <a href="/daj/yaow/202611/6d75e2045bc3463aa2c7c6e8733ba838.shtml" target="_blank" title='国家档案局举办档案统计工作培训班'  >国家档案局举办档案统计工作培训班</a></li>
+		
+					<li><span class="fr">[2026-10-15]</span>· <a href="/daj/tzgg/202610/f62fe71a9173403c91ec76383b1f5e35.shtml" target="_blank" title='国家档案局办公室关于印发2026年档案行业标准制修订计划的通知'  >国家档案局办公室关于印发2026年档案行业标准制修订计划的通知</a></li>
+		
+					<li><span class="fr">[2026-09-24]</span>· <a href="/daj/yaow/202609/908d72f0fda74a86a663476ae47fae48.shtml" target="_blank" title='国家档案局组织召开全国档案法治工作座谈会'  >国家档案局组织召开全国档案法治工作座谈会</a></li>
+		
+					<li><span class="fr">[2026-09-21]</span>· <a href="/daj/yaow/202609/997d1ba23487478598320a38d9d7f68f.shtml" target="_blank" title='全国档案工作标准化技术委员会第34次年会在京召开'  >全国档案工作标准化技术委员会第34次年会在京召开</a></li>
+		
+					<li><span class="fr">[2026-07-23]</span>· <a href="/daj/zhdt/202607/0d9834f6b14a4842ba52e01f1560138b.shtml" target="_blank" title='2025年度全国档案主管部门和档案馆基本情况摘要（三）'  >2025年度全国档案主管部门和档案馆基本情况摘要（三）</a></li>
+		
+					<li><span class="fr">[2026-07-23]</span>· <a href="/daj/zhdt/202607/bcc700c736184f9b9df8a1811348054c.shtml" target="_blank" title='2025年度全国档案主管部门和档案馆基本情况摘要（二）'  >2025年度全国档案主管部门和档案馆基本情况摘要（二）</a></li>
+				</ul>
+				<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-11-06]</span>· <a href="/daj/yaow/202611/0c8d484bc253468e912d7b126c7da3c8.shtml" target="_blank" title='国家档案局举办第17期档案领导干部培训班'  >国家档案局举办第17期档案领导干部培训班</a></li>
+		
+					<li><span class="fr">[2026-11-02]</span>· <a href="/daj/yaow/202611/0fd18c727fb34919bd41b125c3a5daa8.shtml" target="_blank" title='档案安全体系建设培训班举办'  >档案安全体系建设培训班举办</a></li>
+		
+					<li><span class="fr">[2026-10-29]</span>· <a href="/daj/yaow/202610/65d35e0fc66f43cab83f10a5240c5fa1.shtml" target="_blank" title='《企业文件材料归档范围和档案保管期限规定》及新出台规章制度宣贯培训班在京举办'  >《企业文件材料归档范围和档案保管期限规定》及新出台规章制度宣贯培训班...</a></li>
+		
+					<li><span class="fr">[2026-10-22]</span>· <a href="/daj/yaow/202610/7c85a997ea6541e6a8704915a60b1d43.shtml" target="_blank" title='国家档案局举办2026年全国档案系统新任市县级局长馆长培训班和全国基层档案业务骨干能力提升班'  >国家档案局举办2026年全国档案系统新任市县级局长馆长培训班和全国基层档...</a></li>
+		
+					<li><span class="fr">[2026-09-14]</span>· <a href="/daj/yaow/202609/2987fa6e48b84495a9a6b826b1300f0f.shtml" target="_blank" title='全国档案系统“三支人才队伍”专题研修班在京举办'  >全国档案系统“三支人才队伍”专题研修班在京举办</a></li>
+		
+					<li><span class="fr">[2026-08-11]</span>· <a href="/daj/tzgg/202608/b45062a1d9514fe78d5b19d517da83c0.shtml" target="_blank" title='香港档案学深造证书班培训通知'  >香港档案学深造证书班培训通知</a></li>
+				</ul>
+				<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-10-12]</span>· <a href="/daj/kjcgtg/202610/b8436e41ba6b4837a19efee9e9fd7871/files/8f5b187ade374e8682c8ecfec6d95e61.pdf" target="_blank" title='“十四五”国家档案局优秀科技成果推介'  >“十四五”国家档案局优秀科技成果推介</a></li>
+		
+					<li><span class="fr">[2026-10-12]</span>· <a href="/daj/yaow/202610/b29ef1ebc3374dbb98932e27e4d56542.shtml" target="_blank" title='《档案专题数据库建设工作规范》解读'  >《档案专题数据库建设工作规范》解读</a></li>
+		
+					<li><span class="fr">[2026-09-28]</span>· <a href="/daj/yaow/202609/f26b0c59531443de8ba538757dfd28c9.shtml" target="_blank" title='全国档案信息化工作会议在扬州召开'  >全国档案信息化工作会议在扬州召开</a></li>
+		
+					<li><span class="fr">[2026-09-24]</span>· <a href="/daj/yaow/202609/2fe8197e33594089a32d9402c0980301.shtml" target="_blank" title='全国档案科技工作会议在扬州召开'  >全国档案科技工作会议在扬州召开</a></li>
+		
+					<li><span class="fr">[2026-08-26]</span>· <a href="/daj/daxxh/202608/21d9d1a861284f468b2c355b0666eade.shtml" target="_blank" title='河南省焦作市档案馆：档案“搭桥”解千里之“急”'  >河南省焦作市档案馆：档案“搭桥”解千里之“急”</a></li>
+		
+					<li><span class="fr">[2026-08-26]</span>· <a href="/daj/daxxh/202608/1b31ed8a7caa425ba700f3152819d6bc.shtml" target="_blank" title='山东省枣庄市山亭区档案馆：平台跨越时域 打造群众家门口的档案馆'  >山东省枣庄市山亭区档案馆：平台跨越时域 打造群众家门口的档案馆</a></li>
+				</ul>
+				<ul class="lmlist">
+					
+		
+					<li><span class="fr">[2026-11-16]</span>· <a href="/daj/yaow/202611/96c6ac7963b74a328355973f8966b20f.shtml" target="_blank" title='国家档案局世界记忆项目负责人就3项档案文献入选《世界记忆亚太地区名录》答记者问'  >国家档案局世界记忆项目负责人就3项档案文献入选《世界记忆亚太地区名录》...</a></li>
+		
+					<li><span class="fr">[2026-11-12]</span>· <a href="/daj/yaow/202611/ee70bdfb0fca49d99d11eb7894cfef3f.shtml" target="_blank" title='国际档案理事会东亚地区分会2026年研讨会在昆明举行'  >国际档案理事会东亚地区分会2026年研讨会在昆明举行</a></li>
+		
+					<li><span class="fr">[2026-11-06]</span>· <a href="/daj/yaow/202611/a2e309b4391a4828bbde69e0f4a3784b.shtml" target="_blank" title='我国3项档案文献遗产入选《世界记忆亚太地区名录》'  >我国3项档案文献遗产入选《世界记忆亚太地区名录》</a></li>
+		
+					<li><span class="fr">[2026-11-05]</span>· <a href="/daj/yaow/202611/3359818967364e3083626cb572e245ef.shtml" target="_blank" title='国家档案局接待南非国家档案和文件管理局局长凯卡纳一行并签署谅解备忘录'  >国家档案局接待南非国家档案和文件管理局局长凯卡纳一行并签署谅解备忘录</a></li>
+		
+					<li><span class="fr">[2026-09-22]</span>· <a href="/daj/yaow/202609/f18b3a726bef4ad0aa7293658af9ca92.shtml" target="_blank" title='新加坡国家图书馆管理局局长一行到访国家档案局'  >新加坡国家图书馆管理局局长一行到访国家档案局</a></li>
+		
+					<li><span class="fr">[2026-09-18]</span>· <a href="/daj/yaow/202609/dc1cf56deb72439bbbee8f0d53dadc9f.shtml" target="_blank" title='中俄人文合作委员会档案合作分委会第十次会议在山东召开'  >中俄人文合作委员会档案合作分委会第十次会议在山东召开</a></li>
+				</ul>
+
+		</div>
+        <script type="text/javascript">jQuery(".slideTxtBox").slide();</script>
+    </div>
+    <div class="fr w376 bgfff mt25">
+    	<div class="lmtit"><a href="/daj/dfdt/dfdt.shtml">地方动态</a></div>
+        <ul class="lmlist">
+			 
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100235/202611/28fbff7f046c4b80a605f277a3112d4e.shtml" target="_blank" title='48件档案集中亮相 “东深奔涌 时代强音”东深供水工程档案集中开放活动举行'  >48件档案集中亮相 “东深奔涌 时代强音...</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100179/202611/c454c55b45c1476e8549666799196f4c.shtml" target="_blank" title='退休职工走进呼和浩特市档案史志馆'  >退休职工走进呼和浩特市档案史志馆</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100279/202611/54e9cb3268634440b026d85456c012e4.shtml" target="_blank" title='宁夏银川 以测促建筑牢安全防线'  >宁夏银川 以测促建筑牢安全防线</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100223/202611/dfb0bb07668a4113855c7d42b72f4344.shtml" target="_blank" title='河南长垣 打造“长垣记忆”宣传品牌'  >河南长垣 打造“长垣记忆”宣传品牌</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100167/202611/60d0bf69805e4044877bfea38189e89a.shtml" target="_blank" title='天津经开区 “三送”服务赋能金融租赁企业发展'  >天津经开区 “三送”服务赋能金融租赁...</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100175/202611/fe665003a5864dc4bc504d3148daec26.shtml" target="_blank" title='山西左权 精准推动村级示范档案室建设'  >山西左权 精准推动村级示范档案室建设</a></li>
+		
+            <li><span class="fr">[2026-11-20]</span>· <a href="/daj/c100211/202611/779b5212a2ff41ee8d6145c5e19c7e6f.shtml" target="_blank" title='福建寿宁 县公安局获评国家级高水平数字档案室'  >福建寿宁 县公安局获评国家级高水平数...</a></li>
+		
+            <li><span class="fr">[2026-11-19]</span>· <a href="/daj/c100218/202611/fcd5701e6cf046668e4ac9bdfaf75a59.shtml" target="_blank" title='《江西省贯彻落实〈全国档案事业发展“十五五”规划〉实施方案》印发'  >《江西省贯彻落实〈全国档案事业发展“...</a></li>
+
+        </ul>
+    </div>
+</div>
+<div class="clear"></div>
+<div class=" bgfff picScroll1 mt25">
+	<ul>
+	 
+		<li>
+			<a href="/daj/cghb/index.html" target="_blank"> <img src='/daj/ztrd/201909/d917d5c599194dcb96de1bd87559efc3/images/30d10c642e8d4224951c212dc4b6627e.jpg' width="248" height="74" />
+
+			</a>
+		</li>
+		<li>
+			<a href="/daj/zhdt/lmlist.shtml" target="_blank"> <img src='/daj/ztrd/201805/5f99577be38e421393b6e7d66d5bd3a8/images/135cff9bd78c483c98c20de83ac59a71.jpg' width="248" height="74" />
+
+			</a>
+		</li>
+		<li>
+			<a href="/daj/cxlyfwptfwsjal/cxlyfwptfwsjal.shtml" target="_blank"> <img src='/daj/ztrd/202606/7f8ef3a135d64667a290787ed10a1c34/images/f39a334254414352897e314bace7a9b0.jpg' width="248" height="74" />
+
+			</a>
+		</li>
+		<li>
+			<a href="/daj/wmd145gs/ztmb.shtml" target="_blank"> <img src='/daj/ztrd/202512/e215a93b631646479acd25a962f357f1/images/b6357a08512746af92d6db11ec87044b.png' width="248" height="74" />
+
+			</a>
+		</li>
+		<li>
+			<a href="/daj/qgdacxlyfwptapp/dacxfwptapp.shtml" target="_blank"> <img src='/daj/ztrd/202507/57d791968ef44f418f6d53cc1677f4a8/images/597733814d00490eb2ade6764e72b344.jpg' width="248" height="74" />
+
+			</a>
+		</li>
+		<li>
+			<a href="/daj/2025gjdar/index_2025gjdar.shtml" target="_blank"> <img src='/daj/ztrd/202506/a34ffd3bc143474790b0bf9e98161b79/images/c866b53068f2481baf91d41f5162a3ce.png' width="248" height="74" />
+
+			</a>
+		</li>
+
+	</ul>
+	<a class="prev"></a>
+	<a class="next"></a>
+</div>
+<script type="text/javascript">
+	jQuery(".picScroll1").slide({
+		mainCell: "ul",
+		autoPlay: false,
+		effect: "left",
+		vis: 4	,
+		scroll: 1,
+		autoPage: true,
+		pnLoop: false
+	});
+	</script>
+
+<div class="w1100">
+	<div class="fl">
+	<ul class="tpsp mb20 bgfff">
+        	<li><a href="https://cxly.saac.gov.cn/" target="_blank"><img src="/daj/xhtml/images/cxly.jpg"  /></a><!--<a href="/daj/tpsp/lmlist_pic.shtml"><span>图片视频</span></a>--></li>
+            <!--<li class="fr"><a href="/daj/dazl/lmlist.shtml"><img src="/daj/dazl/images/5d698c2eac36470d823888a6d52045a2.jpg"/><!--<span>档案展览</span>--><!--</a></li>-->
+    </ul>
+    <div class="bgfff w624 mb25">
+        <div class="lmtit"><a href="/daj/fgbzk/fgbzk.shtml">法规标准库</a></div>
+        <form method="post" action="/search-webapp/manuscript/list.htm" name="queryForm" id="queryForm" target="_blank" >
+		<select class="fenlei fl" name="channelName" id="channelName" >
+        	 <option value="法规标准库" >法规标准库</option>
+			 <option value="档案政策法规库">　档案政策法规库</option>
+			 <option value="法律">　　➡法律</option>
+			 <option value="行政法规">　　➡行政法规</option>
+			 <option value="部门规章">　　➡部门规章</option>
+			 <option value="规范性文件">　　➡规范性文件</option>
+			 <option value="地方性法规">　　➡地方性法规</option>
+			 <option value="作废政策法规">　　➡作废政策法规</option>
+			 <option value="档案标准库">　档案标准库</option>
+			 <option value="国家标准">　　➡国家标准</option>
+			 <option value="行业标准">　　➡行业标准</option>
+			 <option value="失效标准">　　➡失效标准</option>
+			 <!--
+			 <option value="相关政策法规">　相关政策法规</option>
+			 <option value="国务院文件">　　➡国务院文件</option>
+			 <option value="行政审批">　　➡行政审批</option>
+			 <option value="政府内部审批">　　➡政府内部审批</option>
+			 -->
+        </select>
+        <div class="fg_search fl">
+        	<input type="text" value="" title="关键字" class="fg_text" name="keyword" id="keyword" />
+            <input type="button" value="" class="fg_sub fr" onclick="doSubmit();" />
+        </div>
+		</form>
+        <div class="clear"></div>
+        <ul class="lmlist">
+			 
+		
+            <li><!--<span class="fr">[2026-08-03]</span>-->· <a href="/daj/hybz/202608/542984c1329e479d8470a7c110ae47c5.shtml" target="_blank" title='DA/T 111—2026国家重大科技基础设施档案管理规范'  >DA/T 111—2026国家重大科技基础设施档案管理规范</a></li>
+		
+            <li><!--<span class="fr">[2026-08-03]</span>-->· <a href="/daj/hybz/202608/aa66694db2c24938bc01f23736546b92.shtml" target="_blank" title='DA/T 110—2026录音录像档案语音识别转写工作规范'  >DA/T 110—2026录音录像档案语音识别转写工作规范</a></li>
+		
+            <li><!--<span class="fr">[2026-08-03]</span>-->· <a href="/daj/hybz/202608/244d17169eca4dc0a391ed203fd13f60.shtml" target="_blank" title='DA/T 109—2026档案专题数据库建设工作规范'  >DA/T 109—2026档案专题数据库建设工作规范</a></li>
+		
+            <li><!--<span class="fr">[2026-08-03]</span>-->· <a href="/daj/hybz/202608/00cd6cb3f10f44dd80f4c4a334efae0f.shtml" target="_blank" title='DA/T 108—2026档案编研工作规范'  >DA/T 108—2026档案编研工作规范</a></li>
+
+        </ul>
+    </div>
+	</div>
+    <div class="fr w376 bgfff mb25">
+        
+            <div class="lmtit"><a href="/daj/xxgk/list.shtml">政府信息公开</a></div>
+            <ul class="lmlist">
+				 
+		
+				<li><span class="fr">[2026-11-19]</span>· <a href="/daj/xxgk/202611/a611c2fb4ba84c54b10dd41d2a4257ad.shtml" target="_blank" title='中央档案馆国家档案局新闻发言人名单及新闻发布工作机构电话'  >中央档案馆国家档案局新闻发言人名单及...</a></li>
+		
+				<li><span class="fr">[2026-08-27]</span>· <a href="/daj/xxgk/202608/3df0ef03905548808528665b95313fcc.shtml" target="_blank" title='国家档案局政府信息公开实施办法'  >国家档案局政府信息公开实施办法</a></li>
+		
+				<li><span class="fr">[2026-08-27]</span>· <a href="/daj/xxgk/202608/15977d74cd3e48fea1e5af68227ba0b4.shtml" target="_blank" title='国家档案局政府信息公开指南'  >国家档案局政府信息公开指南</a></li>
+		
+				<li><span class="fr">[2026-08-18]</span>· <a href="/daj/xxgk/202608/e23eb1db09414903bf42045e3b1fc322.shtml" target="_blank" title='国家档案局本级2025年度决算'  >国家档案局本级2025年度决算</a></li>
+		
+				<li><span class="fr">[2026-07-23]</span>· <a href="/daj/xxgk/202607/912bb918eef34eeaadec599dbf62700d.shtml" target="_blank" title='国家档案局2025年度部门决算'  >国家档案局2025年度部门决算</a></li>
+		
+				<li><span class="fr">[2026-04-24]</span>· <a href="/daj/xxgk/202604/ed02783a8ccc4588b4777fb6a9fc0c30.shtml" target="_blank" title='国家档案局本级2026年单位预算'  >国家档案局本级2026年单位预算</a></li>
+		
+				<li><span class="fr">[2026-03-26]</span>· <a href="/daj/xxgk/202603/f4b6acb6a2ee475cb2e2848e633cc9ad.shtml" target="_blank" title='国家档案局2026年部门预算'  >国家档案局2026年部门预算</a></li>
+
+            </ul>
+            <div class="cyxx"><a href="/publicInfo/index.html" target="_blank">政府公开信息查阅中心</a></div>
+        
+    </div>
+</div>
+<div class="clear"></div>
+<div class="wlxt w1100">
+   
+
+  	<a class="wlztwz" href="https://www.saac.gov.cn/mowcn/cn" target="_blank"><img src="/daj/xhtml/images/jyxmimg.jpg" /></a>
+
+  	<a class="wlztwz" href="https://cxly.saac.gov.cn/" target="_blank"><img src="/daj/xhtml/images/xt6.jpg" /><span>全国档案查询利用服务平台</span></a>
+  	<a class="wlztwz"><img src="/daj/xhtml/images/xt5.jpg" /><span>全国档案专业人才信息管理系统</span></a><!-- href="javascript:void(0);" onclick="sbxt()"-->
+  	<img src="/daj/xhtml/images/xt3.jpg" />
+  
+  	<a class="wlztwz"><img src="/daj/xhtml/images/xt7.jpg" /><!--<span></span>--></a>
+  
+	 
+
+	<a class="wlztwz" href="https://service1.saac.gov.cn" target="_blank"><img src="/daj/xhtml/images/xt4.jpg" /><span>全国档案科技管理公共服务平台</span></a>
+
+  
+	<img src="/daj/xhtml/images/xt1.jpg" />
+	 
+
+	<a class="wlztwz"><img src="/daj/xhtml/images/xt2.jpg" /><span style="font-size:16px;">档案系列专业技术职务评审申报系统</span></a>
+
+	
+	
+	<!-- 
+
+	<a class="wlztwz" href="https://service1.saac.gov.cn" target="_blank"><img src="/daj/xhtml/images/xt5.jpg" /><span>全国档案科技管理公共服务平台</span></a>
+-->
+	
+	<!-- 
+-->
+	<!--<a class="wlztwz"><img src="/daj/xhtml/images/xt8.jpg" /><span>档案标准申请管理系统</span></a>-->
+	<!--<img src="/daj/xhtml/images/xt8.jpg" />-->
+</div>
+<div class="clear"></div>
+  </div>
+<!--<div class="tk_con">
+	<span class="tk_gb">x</span>
+	<div class="clear"></div>
+	 
+
+	<div class="tk_wzcon">
+		<a href="/daj/dnzg2019/ztmb.shtml" target="_blank"><img src="/daj/xhtml/images/pct.jpg" /></a>
+	</div>
+
+  
+</div>-->
+<script>
+	$(function(){
+		if($.trim($('.tk_wzcon').html())==''){
+			$('.tk_con').hide();
+		}
+		$('.tk_gb').click(function(){
+			$(this).parent('.tk_con').hide();
+		})
+		$('.wlztwz').click(function(){
+			//alert('未到申报时间，系统暂时关闭，敬请期待。');
+		})
+		
+	})
+	function sbxt(){
+		alert('未到申报时间，系统暂时关闭，敬请期待。');
+	}
+</script>
+
+  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    
+<meta name="SiteName" content="中华人民共和国国家档案局"/>
+<meta name="SiteDomain" content="www.saac.gov.cn"/>
+<meta name="SiteIDCode" content="N000007082"/>
+<meta name="ColumnName" content="底部" />
+<meta name="ColumnDescription" content=""/>
+<meta name="ColumnKeywords" content=""/>
+<meta name="ColumnType" content=""/>
+
+<meta name="others" content="页面生成时间 2025-09-30 09:54:02" />
+<title>
+        中华人民共和国国家档案局
+    </title>
+    <link href="/daj/xhtml/css/publicx.css?_t=86i3fupwv2" rel="stylesheet" type="text/css">
+    <link href="/daj/xhtml/css/style.css?_t=qf4vsgyhj8" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <div class="yqlj">
+        <div class="w1100" style="">
+            <select onchange="javascript:window.open(this.options[this.selectedIndex].value);this.selectedIndex=0;this.selectedIndex=0">
+                <option>
+                    中央政府网
+                </option>
+	
+                <option value="http://www.gov.cn/">
+                    中国政府网
+                </option>
+
+            </select>
+            <select onchange="javascript:window.open(this.options[this.selectedIndex].value);this.selectedIndex=0;this.selectedIndex=0">
+                <option>
+                    国内档案网站
+                </option>
+
+                <option value="http://www.bjma.gov.cn/">
+                    北 京
+                </option>
+
+                <option value="https://www.tjdag.cn/">
+                    天 津
+                </option>
+
+                <option value="http://www.hebdag.org.cn">
+                    河 北
+                </option>
+
+                <option value="http://www.sxsdaj.gov.cn">
+                    山 西
+                </option>
+
+                <option value="http://www.archives.nm.cn/">
+                    内蒙古
+                </option>
+
+                <option value="http://www.lnsdag.org.cn">
+                    辽 宁
+                </option>
+
+                <option value="http://www.jlsda.cn">
+                    吉 林
+                </option>
+
+                <option value="http://www.hljsdag.org.cn/">
+                    黑龙江
+                </option>
+
+                <option value="https://www.shda.gov.cn/">
+                    上 海
+                </option>
+
+                <option value="http://www.dajs.gov.cn/">
+                    江 苏
+                </option>
+
+                <option value="http://www.zjda.gov.cn/">
+                    浙 江
+                </option>
+
+                <option value="https://www.ahsdag.org.cn/">
+                    安 徽
+                </option>
+
+                <option value="http://www.fj-archives.org.cn/">
+                    福 建
+                </option>
+
+                <option value="http://www.jxdag.gov.cn/Index.shtml">
+                    江 西
+                </option>
+
+                <option value="http://dag.shandong.gov.cn">
+                    山 东
+                </option>
+
+                <option value="http://www.hada.gov.cn/">
+                    河 南
+                </option>
+
+                <option value="http://www.hbda.gov.cn/">
+                    湖 北
+                </option>
+
+                <option value="http://sdaj.hunan.gov.cn/">
+                    湖 南
+                </option>
+
+                <option value="http://www.da.gd.gov.cn/">
+                    广 东
+                </option>
+
+                <option value="http://www.gxdag.org.cn">
+                    广 西
+                </option>
+
+                <option value="http://archives.hainan.gov.cn/">
+                    海 南
+                </option>
+
+                <option value="https://jda.cq.gov.cn/">
+                    重 庆
+                </option>
+
+                <option value="https://www.scsdag.cn">
+                    四 川
+                </option>
+
+                <option value="http://www.gzdafzxx.cn">
+                    贵  州
+                </option>
+
+                <option value="http://www.ynda.yn.gov.cn/">
+                    云 南
+                </option>
+
+                <option value="http://da.xzdw.gov.cn/">
+                    西 藏
+                </option>
+
+                <option value="http://www.sxdag.cn/">
+                    陕  西
+                </option>
+
+                <option value="http://www.cngsda.net/">
+                    甘  肃
+                </option>
+
+                <option value="http://www.qhda.net/zrzy/web/index.html">
+                    青 海
+                </option>
+
+                <option value="http://www.nxda.org.cn">
+                    宁 夏
+                </option>
+
+                <option value="http://www.xjaa.gov.cn/">
+                    新 疆
+                </option>
+
+            </select>
+            <select onchange="javascript:window.open(this.options[this.selectedIndex].value);this.selectedIndex=0;this.selectedIndex=0">
+                <option>
+                    国际档案网站
+                </option>
+
+                <option value="https://www.ica.org/en">
+                    国际档案理事会
+                </option>
+
+                <option value="https://en.unesco.org/themes/information-preservation">
+                    联合国教科文组织档案门户网站
+                </option>
+
+            </select>
+            <select onchange="javascript:window.open(this.options[this.selectedIndex].value);this.selectedIndex=0;this.selectedIndex=0">
+                <option>
+                    相关链接
+                </option>
+
+                <option value="http://www.gov.cn/">
+                    中国政府网
+                </option>
+
+                <option value="http://www.npc.gov.cn/">
+                    全国人民代表大会
+                </option>
+
+                <option value="http://www.cppcc.gov.cn/">
+                    中国人民政治协商会议全国委员会
+                </option>
+
+                <option value="http://www.court.gov.cn/">
+                    最高人民法院
+                </option>
+
+                <option value="http://www.spp.gov.cn/">
+                    最高人民检察院
+                </option>
+
+                <option value="http://www.people.com.cn/">
+                    人民网
+                </option>
+
+                <option value="http://www.xinhuanet.com/">
+                    新华网
+                </option>
+
+                <option value="http://www.cnr.cn/">
+                    中国广播网
+                </option>
+
+                <option value="http://www.cctv.com/">
+                    中国网络电视台
+                </option>
+
+            </select>
+        </div>
+    </div>
+    <div class="bottom">
+        <div class="w1100 btnwz" style="">
+            <p style="">
+                Copyright © 2007 www.saac.gov.cn 版权所有：国家档案局中央档案馆
+            </p>
+            <p style="">
+              技术维护：国家档案局　经营许可证号：<a href="https://beian.miit.gov.cn" target="_blank">京ICP备05058328号</a>　地址：北京市西城区阜成门外大街29号　邮编：100037
+            </p>
+            <div class="dzjg">
+               
+             <span id="_ideConac"><a href="http://bszs.conac.cn/sitename?method=show&amp;id=06501B0DB02B4CC0E053012819ACDF26" target="_blank"><img id="imgConac" vspace="0" hspace="0" border="0" src="/daj/xhtml/images/dzjg.png" data-bd-imgshare-binded="1"></a></span>
+            </div>
+        </div>
+    </div>
+    <script style="display: none;">
+        $(".fhdb").click(function() { $('body,html').animate({ scrollTop: 0 }, 1000); return false; });
+    </script>
+    <script language="JavaScript" style="display: none;">
+        var _trackDataType = 'web';var _trackData = _trackData || [];
+    </script>
+    <script type="text/javascript" charset="utf-8" id="kpyfx_js_id_10006299" src="//fxsjcj.kaipuyun.cn/count/10006299/10006299.js" style="display: none;">
+    </script>
+    
+    <!-- PHPStat Start -->
+  <script language="javascript">var __$nodeid='';</script>
+    <script language="JavaScript" charset="utf-8" src="//yifenxi.ejectu.com/phpstat/count/10000085/10000085.js" ></script>
+    <!-- /PHPStat End -->
+</body></html>
+<!--<div class="tk_con">
+	<span class="tk_gb">x</span>
+	<div class="clear"></div>
+	<div class="tk_wzcon">
+	<div class="tk_tit">公告</div>
+		<p>“中华人民共和国国家档案局”官方网站改版工作已完成，现开通运行，部分网站栏目及信息正在完善，我们热忱地欢迎社会各界人士对新版网站提出宝贵意见和建议。<br>
+　　感谢大家的支持！<br>
+　　电子信箱：zwc@saac.gov.cn
+</p>
+
+
+	</div>
+</div>-->
+<!-- 右侧浮窗
+<div class="fcRight">
+    <div class="fcGb">X</div>
+    <div class="fcImg"><a href="https://www.saac.gov.cn/daj/tzgg/202110/3c618f4ef1714d1f924299a1c21f4f1d.shtml" target="_blank"><img src="/daj/xhtml/images/wwdakjgzjyxc.jpg" ></a></div>
+</div>
+<style type="text/css">
+    .fcRight{position: fixed;right:10px;top:30%;}
+    .fcGb{text-align: right;font-size:20px;color:#999;cursor: pointer;}
+</style>
+<script>
+	$(function(){
+		if($.trim($('.fcImg').html())==''){
+			$('.fcRight').hide();
+		}
+		$('.fcGb').click(function(){
+			$(this).parent('.fcRight').hide();
+		})
+	})
+</script> -->
+<!-- 右侧浮窗 结束 -->
+  
+</body>
+</html>

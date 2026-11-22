@@ -1,0 +1,1900 @@
+<!doctype html>
+<html class="">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>中国国家博物馆官方网站</title>
+    <meta  name="SiteName" content="中国国家博物馆官方网站">
+    <meta  name="SiteDomain" content="www.chnmuseum.cn">
+    <meta id="MetaDescription" name="DESCRIPTION" content="中国国家博物馆网站全面及时介绍中国国家博物馆概况,藏品,展览,活动,学术研究,国际交流等各项内容，提供参观导览,门票预约,留言问答等多类服务，努力为公众了解国家博物馆,参观国家博物馆和享受国家博物馆提供的各类文化休闲服务提供支持">
+    <meta id="MetaKeywords" name="KEYWORDS" content="中国国家博物馆,国家博物馆,国博,北京国家博物馆,国家博物馆官网,中国历史博物馆,革命博物馆,革命历史博物馆,国家博物馆预约,国家博物馆复兴之路,国博官网,古代中国,复兴之路,复兴之路新时代部分,参观预约,导览,展览,藏品,学术,后母戊方鼎,四羊方尊">
+    <meta id="MetaCopyright" name="COPYRIGHT" content="Copyright 2025 by national museum of China">
+    <script type="text/javascript" src="./images/pc_mobile.js"></script>
+    <script type="text/javascript" src="./images/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="./images/swiper-4.5.3.min.js"></script>
+    <script src="./images/gb2509_slick.js"></script>
+    <link rel="stylesheet" href="./images/swiper-4.5.3.min.css" />
+    <link rel="stylesheet" href="./images/gb2509_slick.min.css">
+
+    <script type="text/javascript" src="./images/guobo202509.js"></script>
+    <script type="text/javascript" src="./images/guobo202509_base_mobile.js"></script>
+    <script src="./images/jquery.mousewheel.min.js"></script>
+    <script src="./images/gb2025009_mobile.js"></script>
+
+    <link rel="stylesheet" href="./images/animation_20260312.css">
+    <link href="./images/guobo202509_base.css" rel="stylesheet" type="text/css">
+    <link href="./images/guobo20260713_index.css" rel="stylesheet" type="text/css">
+<style>
+@media (max-width: 768px) {
+    .focus_ul .mobile_none {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="header">
+    <div class="top clearfix">
+        <div class="logo">
+            <a href="/"><img class="mobile_none" src="/images/guobo202509_logo.png" alt="" /></a>
+            <a href="/"><img class="pc_none" src="/images/guobo202509_logo_m.png" alt="" /></a>
+        </div>
+        <div class="menu_l">
+            <ul class="menu">
+                <li><a href="/zp/">藏品</a></li>
+                <li><a href="/wb/">文保</a></li>
+                <li><a href="/yj/">研究</a></li>
+                <li><a href="/zl/">展览</a></li>
+            </ul>
+        </div>
+        <div class="menu_r">
+            <ul class="menu">
+                <li><a href="/fw/">社教</a></li>
+                <li><a href="/wc/">文创</a></li>
+                <li><a href="/cg/">服务</a></li>
+                <li><a href="/sp/">视频</a></li>
+            </ul>
+            <div class="english">
+                <span class="current-language"><a href="https://en.chnmuseum.cn/" target="_blank">English</a></span>
+            </div>
+            <div class="search_pc ">
+                <div class="search search-btn-pc"></div>
+                <div class="sobox_pc">
+                    <div class="inp_w">
+                        <div class="so_close_pc icon_close"></div>
+                        <input class="inputs" onkeydown="keyup_submit(event);" id="searchword" type="text" name="" value="请输入关键词" onfocus="if (value =='请输入关键词'){value =''; $(this).addClass('dark');}" onblur="if (value ==''){value='请输入关键词'; $(this).removeClass('dark');}" />
+                        <button class="but_so" onclick="search()" type="submit"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="search search_m"></div><!--移动端检索按钮-->
+        <div class="but" id="but2"><i></i></div><!--移动端导航按钮-->
+    </div>
+</div>
+
+<script>
+function search(){
+    var searchword=$("#searchword").val().trim();
+    if(searchword===""||searchword=="请输入关键词"){
+      alert("请输入关键词");
+      return false;
+    }
+   // 检索特殊字符校验
+        var specialCharsRegex = /(['";#%_\.*+?|{}[\]()\^$&<>`!=@])/;
+        function hasSpecialChars(str) {
+            return specialCharsRegex.test(str);
+        }
+ if(hasSpecialChars($("#searchword").val().trim()) ){
+                alert("检索词不能包含特殊字符，如： ' \" ; # % _ . * + ? | { } [ ] ( ) ^ $ & < > ` ! = @");
+                return;
+            }
+    window.open("/qwjs/?searchword="+searchword);
+}
+function keyup_submit(e){ 
+    var evt = window.event || e; 
+    if (evt.keyCode == 13){
+        //回车事件
+        search()
+    }
+}
+</script>
+<!--移动端头部 弹窗-->
+<div class="clearfix">
+    <div class="menu_mobile">
+        <ul>
+            <li>
+                <div class="clear title1">
+                    <a href="/" class="ts">首页</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/zp/" class="ts">藏品</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/wb/" class="ts">文保</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/yj/" class="ts">研究</a>
+                    <!--<i class="icos"></i>-->
+                </div>
+<!--
+                <div class="sonul">
+                    <a href="#" class="tas">研究1</a>
+                    <a href="#" class="tas">研究2</a>
+                    <a href="#" class="tas">研究3</a>
+                </div>
+-->
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/zl/" class="ts">展览</a>
+                    <!--<i class="icos"></i>-->
+                </div>
+<!--
+                <div class="sonul">
+                    <a href="#" class="tas">展览1</a>
+                    <a href="#" class="tas">展览2</a>
+                    <a href="#" class="tas">展览3</a>
+                </div>
+-->
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/fw/" class="ts">社教</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/wc/" class="ts">文创</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/cg/" class="ts">服务</a>
+                </div>
+            </li>
+
+            <li>
+                <div class="clear title1">
+                    <a href="/sp/" class="ts">视频</a>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+    <div class="search_box">
+        <div class="inp_w">
+            <input class="inputs" type="text" name="" id="searchword_m" onkeydown="keyup_submit_m(event);" value="请输入关键词" onfocus="if (value =='请输入关键词'){value =''; $(this).addClass('dark');}" onblur="if (value ==''){value='请输入关键词'; $(this).removeClass('dark');}" />
+            <button class="but_so" type="submit" onclick="search_m()"></button>
+        </div>
+        <div class="so_close icon_close mobile_search_close"></div>
+    </div>
+</div>
+<script>
+function search_m(){
+    var searchword_m=$("#searchword_m").val().trim();
+    if(searchword_m===""||searchword_m=="请输入关键字"){
+      alert("请输入检索词");
+      return false;
+    }
+    window.open("/qwjs/?searchword="+searchword_m);
+}
+function keyup_submit_m(e){ 
+    var evt = window.event || e; 
+    if (evt.keyCode == 13){
+        //回车事件
+        search_m()
+    }
+}
+</script>
+<!--移动端头部 弹窗结束-->
+
+<script>
+    $(document).ready(function(){
+        var nvdqlujing=window.location.pathname;
+        var nvdqstrs=new Array();
+        nvdqstrs=nvdqlujing.split("/");
+        var navnubtwo=nvdqstrs[1];
+        switch (navnubtwo)
+        {
+            case "zp":
+                $(".menu_l ul li").eq(0).addClass("active");
+                break;
+            case "wb":
+                $(".menu_l ul li").eq(1).addClass("active");
+                break;
+            case "yj":
+                $(".menu_l ul li").eq(2).addClass("active");
+                break;
+            case "zl":
+                $(".menu_l ul li").eq(3).addClass("active");
+                break;
+            case "fw":
+                $(".menu_r ul li").eq(0).addClass("active");
+                break;
+            case "wc":
+                $(".menu_r ul li").eq(1).addClass("active");
+                break;
+            case "cg":
+                $(".menu_r ul li").eq(2).addClass("active");
+                break;
+            case "sp":
+                $(".menu_r ul li").eq(3).addClass("active");
+                break;
+        }
+    });
+</script>
+<!--<div class="init-screen "></div>-->
+<div class="body_wrap">
+    <!-- banner开始-->
+    <div class="page01 home2">
+        <div class="banner banner_js" style="display: none;">
+            <div class="swiper-container">
+                <ul class="swiper-wrapper">
+                    
+                        <li class="swiper-slide">
+                            <a target="_blank" href="/zl/" class="banner_link">
+                                <div class="img-box">
+                                    <div class="img" style="background-image:url(./shxg/topfocus/202412/W020261102435083324540.jpg);background-size: cover;"></div>
+                                </div>
+                            </a>
+                        </li>
+                    
+                        <li class="swiper-slide">
+                            <a target="_blank" href="/portals/0/web/zt/gudai/default.html" class="banner_link">
+                                <div class="img-box">
+                                    <div class="img" style="background-image:url(./shxg/topfocus/202411/W020260410489135810984.jpg);background-size: cover;"></div>
+                                </div>
+                            </a>
+                        </li>
+                    
+                        <li class="swiper-slide">
+                            <a target="_blank" href="/zl/ztcl/202610/t20261030_283260.shtml" class="banner_link">
+                                <div class="img-box">
+                                    <div class="img" style="background-image:url(./shxg/topfocus/202611/W020261104385826208119.jpg);background-size: cover;"></div>
+                                </div>
+                            </a>
+                        </li>
+                    
+                        <li class="swiper-slide">
+                            <a target="_blank" href="/zl/lszl/zdzt/202610/t20261028_283240.shtml" class="banner_link">
+                                <div class="img-box">
+                                    <div class="img" style="background-image:url(./shxg/topfocus/202610/W020261029297722243294.jpg);background-size: cover;"></div>
+                                </div>
+                            </a>
+                        </li>
+                    
+                        <li class="swiper-slide">
+                            <a target="_blank" href="/zl/ztcl/202609/t20260904_282499.shtml" class="banner_link">
+                                <div class="img-box">
+                                    <div class="img" style="background-image:url(./shxg/topfocus/202607/W020260907315376116609.jpg);background-size: cover;"></div>
+                                </div>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </div>
+            <div class="banner_pagination">
+                <div class="prev"></div>
+                <div class="pageState"></div>
+                <div class="next"></div>
+            </div>
+        </div>
+
+        <div class="slideshow" style="display: none;">
+            <div class="slider">
+                
+                    <div class="li" style="width: 100%; vertical-align: middle;">
+                        <div class="box">
+                            <a href="/zl/" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202412/W020261102435083324540.jpg);background-size: cover;"></a>
+                        </div>
+                    </div>
+                
+                    <div class="li" style="width: 100%; vertical-align: middle;">
+                        <div class="box">
+                            <a href="/portals/0/web/zt/gudai/default.html" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202411/W020260410489135810984.jpg);background-size: cover;"></a>
+                        </div>
+                    </div>
+                
+                    <div class="li" style="width: 100%; vertical-align: middle;">
+                        <div class="box">
+                            <a href="/zl/ztcl/202610/t20261030_283260.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202611/W020261104385826208119.jpg);background-size: cover;"></a>
+                        </div>
+                    </div>
+                
+                    <div class="li" style="width: 100%; vertical-align: middle;">
+                        <div class="box">
+                            <a href="/zl/lszl/zdzt/202610/t20261028_283240.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202610/W020261029297722243294.jpg);background-size: cover;"></a>
+                        </div>
+                    </div>
+                
+                    <div class="li" style="width: 100%; vertical-align: middle;">
+                        <div class="box">
+                            <a href="/zl/ztcl/202609/t20260904_282499.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202607/W020260907315376116609.jpg);background-size: cover;"></a>
+                        </div>
+                    </div>
+                
+            </div>
+            <div class="banner-button">
+                <div class="banner-pagi"></div>
+            </div>
+        </div>
+        <div class="banner slick-banner">
+            <div class="focus">
+                <div class="ul">
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/zl/" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202412/W020261102435083324540.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/portals/0/web/zt/gudai/default.html" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202411/W020260410489135810984.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/zl/ztcl/202610/t20261030_283260.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202611/W020261104385826208119.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/zl/lszl/zdzt/202610/t20261028_283240.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202610/W020261029297722243294.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/zl/ztcl/202609/t20260904_282499.shtml" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202607/W020260907315376116609.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                        <div class="li">
+                            <div class="box">
+                                <a href="/Portals/0/web/vr/" target="_blank" class="a p-show" style="background-image:url(./shxg/topfocus/202610/W020261106585147776908.jpg);background-size: cover;"></a>
+                            </div>
+                        </div>
+                    
+                </div>
+            </div>
+            <div class="banner-button">
+                <div class="banner-pagi"></div>
+            </div>
+        </div>
+
+    </div>
+    <!-- banner 结束-->
+    <!-- 通知 开始-->
+    <div class="tongzhi" id="tz_box">
+        <div class="wrap clearfix">
+            <div class="scroll_tz_list">
+                <ul class="clearfix focus_ul">
+                        <li class="mobile_none">　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　</li>
+                    
+                        <li><a target="_blank" href="./gbgg/202609/t20260918_282606.shtml" rel="noopener noreferrer">温馨提示</a><span class="time">2026.09.18</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202608/t20260826_282444.shtml" rel="noopener noreferrer">中国国家博物馆2026年度社会招聘入围考察人员信息公告</a><span class="time">2026.08.26</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202607/t20260731_281278.shtml" rel="noopener noreferrer">严正声明</a><span class="time">2026.07.31</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202508/t20250825_272523.shtml" rel="noopener noreferrer">中国国家博物馆关于规范馆内讲解和研学秩序的通知</a><span class="time">2025.08.25</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202507/t20250725_272247.shtml" rel="noopener noreferrer">观众预约须知</a><span class="time">2025.07.25</span></li>
+                    
+                    
+                        <li><a target="_blank" href="./gbgg/202609/t20260918_282606.shtml" rel="noopener noreferrer">温馨提示</a><span class="time">2026.09.18</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202608/t20260826_282444.shtml" rel="noopener noreferrer">中国国家博物馆2026年度社会招聘入围考察人员信息公告</a><span class="time">2026.08.26</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202607/t20260731_281278.shtml" rel="noopener noreferrer">严正声明</a><span class="time">2026.07.31</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202508/t20250825_272523.shtml" rel="noopener noreferrer">中国国家博物馆关于规范馆内讲解和研学秩序的通知</a><span class="time">2025.08.25</span></li>
+                    
+                        <li><a target="_blank" href="./gbgg/202507/t20250725_272247.shtml" rel="noopener noreferrer">观众预约须知</a><span class="time">2025.07.25</span></li>
+                    
+                </ul>
+            </div>
+            <div class="lm_more"><a target="_blank" href="./gbgg/"><span>更多</span></a></div>
+<!--
+            <div class="tz_close" onclick="closeBox()"></div>
+            <script>
+                function closeBox() {
+                    $('#tz_box').hide();
+                }
+            </script>
+-->
+        </div>
+    </div>
+    <!-- 通知 结束--->
+    <div class="page02">
+        <!-- 开放时间-->
+        <div class="wrap">
+            <div class="in_tit page02-tit">开放时间</div>
+            <div class="hours_box clearfix">
+                <div class="hours_l">
+                    <div class="clearfix">
+                        <div class="hours">
+                            <div class="opening">
+                                <p class="t1">开馆时间</p>
+                                <div class="t2">09 : 00</div>
+                            </div>
+                            <i class="hours_line"></i>
+                            <div class="opening">
+                                <p class="t1">停止入馆</p>
+                                <div class="t2">16 : 00</div>
+                            </div>
+                            <i class="hours_line"></i>
+                            <div class="opening">
+                                <p class="t1">闭馆时间</p>
+                                <div class="t2">17 : 00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="opening_tip">每周一例行闭馆，国家法定节假日除外</p>
+                </div>
+                <div class="open_link">
+                    <div class="link">
+                        <div class="li"> <a href="./gbgk/" target="_blank"> <span>全景国博</span> <i class="jt"></i> </a> </div>
+                        <div class="li"> <a href="/cg/#cgyy" target="_blank"> <span>参观预约</span> <i class="jt"></i> </a> </div>
+                        <div class="li"> <a href="/cg/#jtdl" target="_blank"> <span>交通地理</span> <i class="jt"></i> </a> </div>
+                        <div class="li"> <a href="./zl/zzzc/" target="_blank"> <span>正在展出</span> <i class="jt"></i> </a> </div>
+                        <div class="li"> <a href="./cg/" target="_blank"> <span>观众服务</span> <i class="jt"></i> </a> </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 要闻-->
+        <div class="wrap in_newbox">
+
+            <!-- 新闻列表-->
+            <div class="in_news">
+                <div class="in_tit">要闻
+                    <div class="lm_more"><a target="_blank" href="./zx/xingnew/"><span>了解更多</span></a></div>
+                </div>
+                <ul>
+                    
+                        <li><a target="_blank" href="./zx/gbxw/202207/t20220709_256669.shtml" title="习近平给中国国家博物馆的老专家回信强调 推动文物活化利用推进文明交流互鉴 守护好传承好展示好中华文明优秀成果">习近平给中国国家博物馆的老专家回信强调 推动文物活化利用推进文明交流互鉴 守护好传承好展示好中华文明优秀成果</a><span class="time">2022.07.09</span></li>
+                    
+                        <li><a target="_blank" href="./zx/gbxw/202605/t20260525_279072.shtml" title="聆听历史回响 开启时代新章——习近平文化思想引领博物馆事业高质量发展">聆听历史回响 开启时代新章——习近平文化思想引领博物馆事业高质量发展</a><span class="time">2026.05.18</span></li>
+                    
+                        <li><a target="_blank" href="./yj/kydt/202611/t20261118_283648.shtml" title="国博携手人民大学举办“革命文物定级标准、理论与方法”研讨会">国博携手人民大学举办“革命文物定级标准、理论与方法”研讨会</a><span class="time">2026.11.18</span></li>
+                    
+                        <li><a target="_blank" href="./zx/gbxw/202611/t20261117_283641.shtml" title="坦赞铁路实物资料入藏国博">坦赞铁路实物资料入藏国博</a><span class="time">2026.11.17</span></li>
+                    
+                        <li><a target="_blank" href="./zx/gbxw/202611/t20261117_283640.shtml" title="美国博物馆联盟主席兼首席执行官玛丽莲·杰克逊访问国博">美国博物馆联盟主席兼首席执行官玛丽莲·杰克逊访问国博</a><span class="time">2026.11.17</span></li>
+                    
+                        <li><a target="_blank" href="./zx/gbxw/202611/t20261111_283447.shtml" title="国家博物馆十一月观展指南，看这里！">国家博物馆十一月观展指南，看这里！</a><span class="time">2026.11.11</span></li>
+                    
+                        <li><a target="_blank" href="./yj/kydt/202611/t20261111_283446.shtml" title="全国博物馆学名词审定委员会2026年度工作会议在国博召开">全国博物馆学名词审定委员会2026年度工作会议在国博召开</a><span class="time">2026.11.11</span></li>
+                    
+                </ul>
+            </div>
+
+            <!-- 新闻专题图片-->
+            <div class="in_ztimg clearfix">
+                
+                    <div class="img">
+                        <a target="_blank" href="/portals/0/web/zt/110years/"><img src="./shxg/syzt/202511/W020260319361634446473.jpg" alt="" /></a>
+                    </div>
+                
+                    <div class="img">
+                        <a target="_blank" href="https://wenming.chnmuseum.cn/common/index.html"><img src="./shxg/syzt/202604/W020260408559949674197.jpg" alt="" /></a>
+                    </div>
+                
+            </div>
+
+        </div>
+    </div>
+    <!-- page3 -->
+
+    <!-- 藏品-->
+    <div class="page04 fade-loadin">
+        <div class="wrap">
+            <div class="in_baoguan">
+                <div class="in_tit"> 藏品
+                    <div class="link_t link_t2"> <a target="_blank" href="/portals/0/web/zt/cangpin/colletionlist.html"><span>藏品总目</span></a> </div>
+                    <div class="link_t"> <a target="_blank" href="https://donate2.chnmuseum.cn/#/pcRegister" style="color:#7d1e1e;"><span>我要捐赠</span></a> </div>
+                    <div class="lm_more"> <a target="_blank" href="/zp/"><span>了解更多</span></a> </div>
+                </div>
+                <div class="in_tuji">
+                    <div class="tuji_show show_js">
+                        <!--大图show li-->
+                        <div class="show_big on">
+                            
+				<a href="/zp/zpml/kgfjp/202008/t20200824_247248.shtml" class="show_big_href" target="_blank">
+                                <div class="img_b">
+                                    <img class="init" src="./shxg/cplb/202511/W020251109794806451082.png" alt="" />
+                                    <img class="img fadein" src="./shxg/cplb/202511/W020251109794806451082.png" alt="" />
+                                    <img class="prev-one" src="./shxg/cplb/202511/W020251109794806451082.png" alt="" />
+                                </div>
+                                <div class="text">
+                                    <div class="t">鹰形陶鼎</div>
+                                    <div class="p1">新石器时代·仰韶文化</div>
+                                    <div class="p2">
+                                        高35.8厘米，口径23.3厘米<br>
+鹰形陶鼎是原始艺术与实用功能完美结合的典范，是远古时期不可多得的雕塑艺术珍品。
+                                    </div>
+                                </div>
+				</a>
+                            
+                        </div>
+                    </div>
+                    <div class="tuji_x-imgs">
+                        <div class="swiper-container tuji_js">
+                            <ul class="swiper-wrapper">
+                                
+                                    <li class="swiper-slide on" data-href="/zp/zpml/kgfjp/202008/t20200824_247248.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020251109794806451082.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">鹰形陶鼎</div>
+                                            <div class="size">新石器时代·仰韶文化</div>
+                                            <div class="desc">
+                                                高35.8厘米，口径23.3厘米<br>
+鹰形陶鼎是原始艺术与实用功能完美结合的典范，是远古时期不可多得的雕塑艺术珍品。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202107/t20210722_250793.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260410498415153155.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">玉龙</div>
+                                            <div class="size">红山文化（约公元前4700年—前2900年）</div>
+                                            <div class="desc">
+                                                高26厘米<br>
+玉龙躯体卷曲若钩，造型生动，雕琢精美，有“中华第一龙”的美誉。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202107/t20210728_250885.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020251109794034269652.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">“王大令众人曰协田”刻辞卜骨</div>
+                                            <div class="size">商</div>
+                                            <div class="desc">
+                                                高18厘米，宽14厘米<br>
+这块卜骨上面有刻文：“（王）大令众人曰：协田，其受年？十一月。”即商王命令“众人”进行协田活动的记载。协田，一般认为是指在土地上进行集体耕作。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202008/t20200824_247255.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020251109793612947042.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">“后母戊”青铜方鼎</div>
+                                            <div class="size">商王武丁时期</div>
+                                            <div class="desc">
+                                                高133厘米，口长112厘米，口宽79.2厘米<br>
+“后母戊”青铜方鼎（曾称“司母戊鼎”），形制巨大，雄伟庄严，重832.84千克，是目前已知中国古代最重的青铜器。器腹部内壁铸铭“后母戊“，是商王母亲的庙号。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/csp/202008/t20200826_247375.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020260410490887768645.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">“盂”青铜鼎</div>
+                                            <div class="size">周康王时期</div>
+                                            <div class="desc">
+                                                通高101.9厘米，口径77.8厘米，重153.5千克<br />
+内壁铸铭文19行291字，记述了西周康王二十三年九月作器者盂所受之“册命”。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202008/t20200824_247219.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531508801369625.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">青铜冰鉴</div>
+                                            <div class="size">战国</div>
+                                            <div class="desc">
+                                                长宽均为76厘米，高63.2厘米<br>
+这种器物是古人用来冰酒的，尊缶内装酒，鉴、缶壁之间的空间放置冰块，在春夏之季就可以喝到冰爽的酒。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202010/t20201028_247940.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531508911690371.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">琅琊刻石</div>
+                                            <div class="size">秦</div>
+                                            <div class="desc">
+                                                高132.2厘米，宽65.8~71.3厘米，厚36.2厘米<br>
+此刻石本在山崖上，清代被人凿下保存，已成秦刻石存世的稀世珍品，是了解秦代统一事业的重要文献。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202010/t20201013_247856.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531509020157333.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">错金银云纹青铜犀尊</div>
+                                            <div class="size">西汉</div>
+                                            <div class="desc">
+                                                高34.1厘米，长58.1厘米<br>此尊呈犀牛形，犀牛昂首伫立，身体肥硕，四腿短粗，皮厚而多皱，两角尖锐，双眼镶嵌黑色料珠。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202008/t20200824_247253.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531509136569768.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">击鼓说唱俑</div>
+                                            <div class="size">东汉</div>
+                                            <div class="desc">
+                                                高56厘米<br>此俑头上戴帻，额前有花饰，袒胸露腹，两肩高耸，着裤赤足，左臂环抱一扁鼓，右手举槌欲击，张口嘻笑，神态诙谐，动作夸张，活现一俳优正在说唱的形象。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202008/t20200824_247258.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531503663702111.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">青瓷香熏</div>
+                                            <div class="size">西晋</div>
+                                            <div class="desc">
+                                                高19.5厘米，盘径17.7厘米<br>两晋南北朝时期，瓷质薰炉成为日常用品。特别是东晋南朝时期贵族士大夫盛行“熏衣剃面，傅粉施朱”的生活方式，各种小巧精美、玲珑剔透的香熏也应运而生。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202008/t20200824_247230.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531509254053723.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">三彩釉陶载乐骆驼</div>
+                                            <div class="size">唐</div>
+                                            <div class="desc">
+                                                骆驼头高58.4厘米，首尾长43.4厘米，舞俑高25.1厘米<br>骆驼昂首挺立，驮载了5个汉、胡成年男子。中间一个胡人在跳舞，其余4人围坐演奏。他们手中的乐器仅残留下一把琵琶，据夏鼐先生研究，应该是一人拨奏琵琶，一人吹筚篥，二人击鼓，均属胡乐。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/csp/201812/t20181218_26102.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202604/W020260531509382735366.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">哥窑鱼耳瓷炉</div>
+                                            <div class="size">南宋</div>
+                                            <div class="desc">
+                                                高8.8厘米、口径11.9厘米、足径9.2厘米<br>此炉为哥窑仿古器。口微侈，束颈，鱼形耳，鼓腹，圈足，通体米黄色，釉色柔和润泽，上布满开片，金丝铁线。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/kgfjp/202111/t20211126_252409.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202603/W020260410490774845694.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">孝端皇后凤冠</div>
+                                            <div class="size">明 万历（1573年—1620年）</div>
+                                            <div class="desc">
+                                                通高48.5厘米，冠高27厘米，径23.7厘米，重2320克<br>
+这件凤冠是用漆竹扎成帽胎，面料以丝帛制成，前部饰有九条金龙，口衔珠滴，下有八只点翠金凤，后部也有一金凤，共九龙九凤。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/csp/202010/t20201028_247935.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020260410482155772862.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">霁青釉金彩海晏河清尊</div>
+                                            <div class="size">清</div>
+                                            <div class="desc">
+                                                高31.3厘米、口径25.1厘米<br>
+这件瓷尊是景德镇御窑为圆明园海晏堂烧制的陈设品，敞口，短颈，丰肩，鼓腹，腹下部内敛，肩颈之间雕贴一对白色的展翅剪尾燕子作为耳。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/gmww/202008/t20200824_247195.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202605/W020260526290260147117.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">清宣统皇帝溥仪退位诏书</div>
+                                            <div class="size">1912 年</div>
+                                            <div class="desc">
+                                                纵21.5厘米，横53厘米<br>
+武昌起义后，清政府起用袁世凯镇压革命，在帝国主义的支持下，袁世凯逼迫清帝退位，诱迫革命党妥协议和。最终南北双方达成协议：袁世凯宣布赞成“共和”，革命党人同意让出大总统职位，并达成八款优待清室条件。1912年2月12日，清帝颁布退位诏书，中国 2000 多年的封建帝制宣告结束。退位诏书由张謇拟稿，经南京临时参议院讨论后，由袁世凯转交清廷公布。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/gmww/202008/t20200824_247199.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202605/W020260531509656066424.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">中华苏维埃共和国中央执行委员会印章</div>
+                                            <div class="size">1931 年</div>
+                                            <div class="desc">
+                                                直径10.8厘米<br>在各根据地和红军不断发展壮大的形势下，1931年11月，中华苏维埃第一次全国代表大会在江西瑞金召开，选举产生中了华苏维埃共和国中央执行委员会，宣布成立了中华苏维埃共和国临时中央政府，毛泽东当选中央执行委员会主席和中央执行委员会人民委员会主席。这是中国历史上第一个全国性工农民主政权，是中国共产党在局部地区执政的重要尝试。中华苏维埃共和国中央执行委员会印章是工农民主政权的象征。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/gshww/201812/t20181218_28794.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202606/W020260629290308576028.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">中华人民共和国第一面五星红旗</div>
+                                            <div class="size">现当代</div>
+                                            <div class="desc">
+                                                1949年10月1日，中华人民共和国开国大典在北京天安门广场隆重举行，中华人民共和国中央人民政府主席毛泽东在天安门城楼上亲手按动电动装置电钮，象征着中华人民共和国诞生的第一面五星红旗在广场中央的旗杆上冉冉升起。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/gshww/202008/t20200824_247183.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202605/W020260526299860817264.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">新中国第一号博士学位证书</div>
+                                            <div class="size">1982年</div>
+                                            <div class="desc">
+                                                纵23.5厘米，横17厘米<br>1980年2月12日第五届全国人民代表大会常务委员会第十三次会议通过《中华人民共和国学位条例》，自1981年1月1日实施。1983年，经层层筛选，新中国首批18名博士生从1万多名研究生中脱颖而出。5月27日，博士和硕士学位授予大会在人民大会堂召开，马中骐等18位博士生登上主席台领取博士学位证书。马中骐的博士学位证书编号10001。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide" data-href="/zp/zpml/gshww/202209/t20220907_257314.shtml">
+                                        <div class="pic">
+                                            <img class="img" src="./shxg/cplb/202511/W020251109794385653089.png" alt="" />
+                                        </div>
+                                        <div class="txt-con">
+                                            <div class="name">中国探月工程“ 嫦娥五号”任务采集的第001号月球样品</div>
+                                            <div class="size">2020年</div>
+                                            <div class="desc">
+                                                重87.015克<br>
+2020年11月24日，嫦娥五号探测器成功发射。经过地月转移、近月制动、两两分离、平稳落月、钻表取样、月面起飞、交会对接及样品转移、环月等待、月地转移，12月17日，嫦娥五号返回器携带月球样品成功着陆，圆满完成任务。
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        <div class="lubo_jt tu_jt_js">
+                            <div class="prev"></div>
+                            <div class="next"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 研究-->
+    <div class="page05  fade-loadin">
+        <div class="wrap">
+            <div class="in_yanjiu">
+                <div class="in_tit">
+                    研究
+                </div>
+                <div class="in_yanjiu_list">
+                    <div class="list_li">
+                        <a target="_blank" href="./yj/zjxz/">
+                            <div class="pic">
+                                <img class="img" src="./images/guobo202509_inpic3.jpg" alt="" />
+                                <div class="t">专家学者</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="list_li">
+                        <a target="_blank" href="./yj/xscg/">
+                            <div class="pic">
+                                <img class="img" src="./images/guobo202509_inpic4.jpg" alt="" />
+                                <div class="t">研究成果</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="list_li">
+                        <a target="_blank" href="./yj/yjjg/">
+                            <div class="pic">
+                                <img class="img" src="./images/guobo202509_inpic5.jpg" alt="" />
+                                <div class="t">科研平台</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 展览-->
+    <div class="page06  fade-loadin">
+        <div class="wrap">
+            <div class="in_zhanlan">
+                <div class="in_tit">
+                    展览
+                    <div class="link_t">
+                        <a target="_blank" href="./zl/zlsq/"><span>展览申请</span></a>
+                    </div>
+                    <div class="lm_more">
+                        <a target="_blank" href="./zl/"><span>了解更多</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="in_tit2">正在展出</div>
+        </div>
+        <div class="">
+            <div class="img_wfull_lb">
+                <div class="swiper-container lb_js1">
+                    <ul class="swiper-wrapper">
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202610/t20261030_283260.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202610/P020261030625878372810.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/lszl/zdzt/202610/t20261028_283240.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/lszl/zdzt/202610/P020261028412565633680.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/lszl/yscx/202610/t20261008_283014.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/lszl/yscx/202610/P020261008621791310170.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/lszl/lswh/202610/t20261010_283103.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/lszl/lswh/202610/P020261010644046104656.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/lszl/zdzt/202609/t20260924_282670.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/lszl/zdzt/202609/P020261026377964265101.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202609/t20260904_282499.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202609/P020260904335061422734.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/lszl/zdzt/202607/t20260715_280783.shtml" ztzlurl="">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/lszl/zdzt/202607/P020260715343635425412.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202308/t20230818_259222.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202308zggdyq/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202308/P020230818453966648181.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202307/t20230718_258909.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202307gdfzx/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202307/P020230718295777453037.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202301/t20230118_257977.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202304gdcq/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202301/P020240227620516669363.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202112/t20211227_253329.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202112yswhz/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202112/P020211227572989171843.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202109/t20210926_251454.shtml" ztzlurl="//www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202109/P020210926558972608086.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/zzzc/201812/t20181220_32175.shtml" ztzlurl="http://www.chnmuseum.cn/portals/0/web/zt/202102gdqianbi/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/zzzc/201812/P020210208692104563187.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/ztcl/202102/t20210205_248954.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202102gdfsh/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/ztcl/202102/P020240329410558704415.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/zzzc/202011/t20201123_248145.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202011jlqq/">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/zzzc/202011/P020201124441558571434.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                            <li class="swiper-slide">
+                                <a class="recurl" target="_blank" href="./zl/zzzc/201812/t20181220_32172.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/gudai/default.html">
+                                    <div class="pic">
+                                        <img class="img" src="./zl/zzzc/201812/P020230523329673925557.jpg" alt="" />
+                                    </div>
+                                </a>
+                            </li>
+                        
+                        <script type="text/javascript">
+                            $(function(){
+                                $(".lb_js1 li").each(function(){
+                                    var reurl=$(this).find("a.recurl").attr("ztzlurl");
+                                    if(reurl!=""){
+                                        $(this).find("a.recurl").attr("href",reurl);
+                                    }
+                                })
+                            })
+                        </script>
+                    </ul>
+                </div>
+                <div class="lubo_jt jt_js1">
+                    <div class="prev"></div>
+                    <div class="next"></div>
+                </div>
+            </div>
+        </div>
+        <div class="wrap in_zl_tab">
+            <ul class="clearfix zl_tab tab01">
+                <li class="on">基本陈列</li>
+                <li>专题展览</li>
+                <li>临时展览</li>
+            </ul>
+            <div class="zl_mores">
+                <div class="lm_more on">
+                    <!--<a target="_blank" href="./zl/jbcl/"><span>了解更多</span></a>-->
+                </div>
+                <div class="lm_more">
+                    <a target="_blank" href="./zl/ztcl/"><span>了解更多</span></a>
+                </div>
+                <div class="lm_more">
+                    <a target="_blank" href="./zl/lszl/"><span>了解更多</span></a>
+                </div>
+            </div>
+
+            <div class="page06-bottom">
+                <div class="zl_tabnr tab01_nr on">
+                    <div class="clearfix">
+                        <div class="swiper-container lb_js2">
+                            <ul class="swiper-wrapper">
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="/portals/0/web/zt/gudai/default.html">
+                                                    <img src="./zl/jbcl/201812/W020190324793434153186.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="/portals/0/web/zt/gudai/default.html">古代中国</a></h3>
+                                                <div class="t">
+                                                    <p>北20一北25、南15一南20展厅<br />基本陈列（常设）</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="/portals/0/web/zt/fuxing/">
+                                                    <img src="./zl/jbcl/201812/W020210819663545645356.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="/portals/0/web/zt/fuxing/">复兴之路</a></h3>
+                                                <div class="t">
+                                                    <p>北5一北7、北12一北15展厅<br />基本陈列（常设）</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="http://www.chnmuseum.cn/Portals/0/web/zt/2018dlfj/">
+                                                    <img src="./zl/jbcl/201812/W020190324793762828429.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="http://www.chnmuseum.cn/Portals/0/web/zt/2018dlfj/">复兴之路新时代部分</a></h3>
+                                                <div class="t">
+                                                    <p>北20一北25、南15一南20展厅<br />基本陈列（常设）</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        <div class="lubo_jt jt_js2">
+                            <div class="prev"></div>
+                            <div class="next"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zl_tabnr tab01_nr">
+                    <div class="clearfix">
+                        <div class="swiper-container lb_js3">
+                            <ul class="swiper-wrapper">
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202610/t20261030_283260.shtml" ztzlurl="">
+                                                    <img src="./zl/ztcl/202610/P020261030625878372810.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202610/t20261030_283260.shtml" ztzlurl="">明礼华章——万历孝端皇后九龙九凤冠</a></h3>
+                                                <div class="t">
+                                                    <p>2026年11月4日起对公众展出，长期展出</p>
+                                                    <p>北16展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202609/t20260904_282499.shtml" ztzlurl="">
+                                                    <img src="./zl/ztcl/202609/P020260904335061422734.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202609/t20260904_282499.shtml" ztzlurl="">中国古代书画——宋元至明清书画中的诗意栖居</a></h3>
+                                                <div class="t">
+                                                    <p>2026年9月4日开展</p>
+                                                    <p>南12展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202308/t20230818_259222.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202308zggdyq/">
+                                                    <img src="./zl/ztcl/202308/P020230818453966648181.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202308/t20230818_259222.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202308zggdyq/">中国古代玉器</a></h3>
+                                                <div class="t">
+                                                    <p>2023/8/18开展</p>
+                                                    <p>北19展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202307/t20230718_258909.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202307gdfzx/">
+                                                    <img src="./zl/ztcl/202307/P020230718295777453037.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202307/t20230718_258909.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202307gdfzx/">中国古代佛造像</a></h3>
+                                                <div class="t">
+                                                    <p>2023/7/18开展</p>
+                                                    <p>南13展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202301/t20230118_257977.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202304gdcq/">
+                                                    <img src="./zl/ztcl/202301/P020240227620516669363.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202301/t20230118_257977.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202304gdcq/">中国古代瓷器</a></h3>
+                                                <div class="t">
+                                                    <p>2023/1/18开展</p>
+                                                    <p>北17展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202112/t20211227_253329.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202112yswhz/">
+                                                    <img src="./zl/ztcl/202112/P020211227572989171843.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202112/t20211227_253329.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202112yswhz/">中国古代饮食文化展</a></h3>
+                                                <div class="t">
+                                                    <p>2021/12/28开展</p>
+                                                    <p>北11展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202109/t20210926_251454.shtml" ztzlurl="//www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/">
+                                                    <img src="./zl/ztcl/202109/P020210926558972608086.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202109/t20210926_251454.shtml" ztzlurl="//www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/">科技的力量</a></h3>
+                                                <div class="t">
+                                                    <p>2021/9/26开展</p>
+                                                    <p>2号中央大厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/201812/t20181220_32175.shtml" ztzlurl="http://www.chnmuseum.cn/portals/0/web/zt/202102gdqianbi/">
+                                                    <img src="./zl/ztcl/201812/P020210208692104563187.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/201812/t20181220_32175.shtml" ztzlurl="http://www.chnmuseum.cn/portals/0/web/zt/202102gdqianbi/">中国古代钱币展</a></h3>
+                                                <div class="t">
+                                                    <p>2021/2/9开展</p>
+                                                    <p>南11展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202102/t20210205_248954.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202102gdfsh/">
+                                                    <img src="./zl/ztcl/202102/P020240329410558704415.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202102/t20210205_248954.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202102gdfsh/">中国古代服饰文化</a></h3>
+                                                <div class="t">
+                                                    <p>2021/2/6开展</p>
+                                                    <p>北18展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a class="recurl" target="_blank" href="./zl/ztcl/202011/t20201123_248145.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202011jlqq/">
+                                                    <img src="./zl/ztcl/202011/P020201124441558571434.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a class="recurl" target="_blank" href="./zl/ztcl/202011/t20201123_248145.shtml" ztzlurl="https://www.chnmuseum.cn/portals/0/web/zt/202011jlqq/">镜里千秋——中国古代铜镜文化</a></h3>
+                                                <div class="t">
+                                                    <p>2020/11/24开展</p>
+                                                    <p>南14展厅</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                            </ul>
+                            <script type="text/javascript">
+                                $(function(){
+                                    $(".lb_js3 li").each(function(){
+                                        var reurl=$(this).find("a.recurl").attr("ztzlurl");
+                                        if(reurl!=""){
+                                            $(this).find("a.recurl").attr("href",reurl);
+                                        }
+                                    })
+                                })
+                            </script>
+                        </div>
+                        <div class="lubo_jt jt_js3">
+                            <div class="prev"></div>
+                            <div class="next"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zl_tabnr tab01_nr">
+                    <div class="clearfix">
+                        <div class="swiper-container lb_js4">
+                            <ul class="swiper-wrapper">
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="./zl/lszl/lswh/">
+                                                    <img src="./zl/lszl/lswh/202610/P020261010644046104656.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="./zl/lszl/lswh/">历史文化</a></h3>
+                                                <div class="t"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="./zl/lszl/zdzt/">
+                                                    <img src="./zl/lszl/zdzt/202610/P020261028412565633680.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="./zl/lszl/zdzt/">重大主题</a></h3>
+                                                <div class="t"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="./zl/lszl/yscx/">
+                                                    <img src="./zl/lszl/yscx/202610/P020261008621791310170.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="./zl/lszl/yscx/">艺术创新</a></h3>
+                                                <div class="t"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                                    <li class="swiper-slide">
+                                        <div class="zl_tabnr_li clearfix">
+                                            <div class="img">
+                                                <a target="_blank" href="./zl/lszl/gjjl/">
+                                                    <img src="./zl/lszl/gjjl/202606/P020260613346925222820.jpg" alt="" />
+                                                </a>
+                                            </div>
+                                            <div class="text">
+                                                <h3><a target="_blank" href="./zl/lszl/gjjl/">国际交流</a></h3>
+                                                <div class="t"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        <div class="lubo_jt jt_js4">
+                            <div class="prev"></div>
+                            <div class="next"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--社教传播-->
+    <div class="page07  fade-loadin">
+        <div class="wrap">
+            <div class="in_tit">社教传播</div>
+            <div class="list">
+                <div class="h7-li li1">
+                    <div class="pic">
+                        <a href="./fw/wzgbjww/" target="_blank"><img src="./fw/wzgbjww/images/P020251109814060472248.jpg" alt="" class="img-i" /></a>
+                    </div>
+                    <div class="bot">
+                        <div class="t"><a href="./fw/wzgbjww/" target="_blank">讲解导览</a></div>
+                        <div class="h7-p hide">依托中国国家博物馆藏品及展览，为公众及社会机构提供展览讲解、专题讲解及定制讲解等。</div>
+                        <span class="more">
+                            <a href="./fw/wzgbjww/" target="_blank">了解更多<span class="icn"></span></a>
+                        </span>
+                    </div>
+                </div>
+                <div class="h7-li li2">
+                    <div class="pic">
+                        <a href="./fw/shjgxhz/" target="_blank"><img src="./fw/shjgxhz/images/P020251109816413053927.jpg" alt="" class="img-i" /></a>
+                    </div>
+                    <div class="bot">
+                        <div class="t"><a href="./fw/shjgxhz/" target="_blank">馆校合作</a></div>
+                        <div class="h7-p hide">依托中华文明研学系列课程，加强与北京及其周边城市学校，乃至全国范围的中小学合作，积极推动教育资源走进学校、直达基层。</div>
+                        <span class="more"><a href="./fw/shjgxhz/" target="_blank">了解更多<span class="icn"></span></a></span>
+                    </div>
+                </div>
+                <div class="h7-li li3">
+                    <div class="pic">
+                        <a href="./shxg/rwwhql/" target="_blank"><img src="./shxg/rwwhql/images/P020251109818071096513.jpg" alt="" class="img-i" /></a>
+                    </div>
+                    <div class="bot">
+                        <div class="t"><a href="./shxg/rwwhql/" target="_blank">让文物活起来</a></div>
+                        <div class="h7-p hide">在这里，古老与现代交织，历史与未来对话，国博数智人员工“艾雯雯”将带领大家穿越历史的长廊，感受那些沉淀千年的故事。准备好了吗？快来加入这场奇妙之旅吧！</div>
+                        <span class="more"><a href="./shxg/rwwhql/" target="_blank">了解更多<span class="icn"></span></a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--国际联络-->
+    <div class="page08 fade-loadin">
+        <div class="wrap">
+            <div class="in_tit">国际联络</div>
+            <div class="list">
+                <div class="h8-li li1">
+                    <a href="./shxg/gjll/whkt/" target="_blank">
+                        <div class="pic">
+                            <img src="./shxg/gjll/whkt/images/P020220129624755562021.png" alt="" class="img-i" />
+                            <div class="t">文化客厅</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="h8-li li2">
+                    <a href="./shxg/gjll/gjzz/" target="_blank">
+                        <div class="pic">
+                            <img src="./shxg/gjll/gjzz/images/P020220129624632362817.png" alt="" class="img-i" />
+                            <div class="t">多边合作</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="h8-li li3">
+                    <a href="./shxg/gjll/jlzl/" target="_blank">
+                        <div class="pic">
+                            <img src="./shxg/gjll/jlzl/images/P020220129624844150446.png" alt="" class="img-i" />
+                            <div class="t">展览交流</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--文创-->
+    <div class="page09 fade-loadin">
+        <div class="wrap">
+            <div class="in_tit">文创</div>
+            <div class="list">
+                <div class="h9-li li1">
+                    <a href="./wc/wchgbyy/" target="_blank">
+                        <div class="pic">
+                            <img src="./images/guobo202509_inpic20.png" alt="" class="img-i" />
+                            <div class="t">国博衍艺</div>
+                        </div>
+                    </a>                </div>
+                <div class="h9-li li2">
+                    <a href="./wc/wckj/" target="_blank">
+                        <div class="pic">
+                            <img src="./images/guobo202509_inpic22.png" alt="" class="img-i" />
+                            <div class="t">文创空间</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="h9-li li3">
+                    <a href="./wc/wchgbmzh/mzhwch/" target="_blank">
+                        <div class="pic">
+                            <img src="./images/guobo202509_inpic21.png" alt="" class="img-i" />
+                            <div class="t">国博美馔</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="h9-li li4">
+                    <a href="./wc/wchgbmzh/cydsh/" target="_blank">
+                        <div class="pic">
+                            <img src="./images/guobo202509_inpic19.png" alt="" class="img-i" />
+                            <div class="t">餐饮导视</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--foot-->
+    <div class="footer">
+    <div class="wrap">
+        <div class="logo"><img src="/images/guobo202509_logoGold.png" alt="" /></div>
+        <div class="t_linker clearfix">
+            <div class="bt">友情链接：</div>
+            <div class="friend">
+                <a target="_blank" href="https://www.mct.gov.cn/">文化和旅游部</a>
+                <a target="_blank" href="http://www.ncha.gov.cn/">国家文物局</a>
+                <a target="_blank" href="https://www.dpm.org.cn/">故宫博物院</a>
+                <a target="_blank" href="http://www.shanghaimuseum.net/">上海博物馆</a>
+                <a target="_blank" href="http://www.njmuseum.com/">南京博物院</a>
+                <a target="_blank" href="http://www.hnmuseum.com/">湖南省博物馆</a>
+                <a target="_blank" href="https://www.sxhm.com/">陕西历史博物馆</a>
+            </div>
+            <div class="lm_more"><a target="_blank" href="/shxg/yqlj/"><span>更多</span></a></div>
+        </div>
+        <div class="list">
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon1.png" alt="" class="img-i" /></div>
+                    <div class="txt">APP下载</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110470817932689.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li weixin">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon2.png" alt="" class="img-i" /></div>
+                    <div class="txt">微信公众号</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110470983428407.jpg" alt="" /></div>
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110470983672408.jpg" alt="" /></div>
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110470984037217.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon3.png" alt="" class="img-i" /></div>
+                    <div class="txt">微信小程序</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471138404499.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon4.png" alt="" class="img-i" /></div>
+                    <div class="txt">强国号</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471226304753.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon5.png" alt="" class="img-i" /></div>
+                    <div class="txt">小红书</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471333180376.png" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon6.png" alt="" class="img-i" /></div>
+                    <div class="txt">抖音</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471439474918.png" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon7.png" alt="" class="img-i" /></div>
+                    <div class="txt">B站</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471523465396.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon8.png" alt="" class="img-i" /></div>
+                    <div class="txt">视频号</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202604/W020260413570595050134.jpg" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="qr-li">
+                <div class="suds-mod">
+                    <div class="icon"><img src="/images/guobo202509-foot_icon9.png" alt="" class="img-i" /></div>
+                    <div class="txt">微博</div>
+                    <a href="/shxg/wbwx/" class="mask" target="_blank"></a>
+                    <div class="suds-pop at-t">
+                        
+                        <div class="img"><img src="https://www.chnmuseum.cn/shxg/wbwx/202511/W020251110471613990046.png" alt="" /></div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d_box">
+            <div class="b_linker">
+                <a target="_blank" href="/shxg/sitemap/">网站地图</a>
+                <a target="_blank" href="/shxg/gbzp/">国博招聘</a>
+                <a target="_blank" href="/cg/lybd/">留言板</a>
+                <a target="_blank" href="/shxg/zlxz/">资料下载</a>
+                <a target="_blank" href="/shxg/lxwm/">联系我们</a>
+                <a target="_blank" href="/shxg/bqsm/">版权声明</a>
+                <a target="_blank" href="/shxg/yszc/">隐私安全声明</a>
+            </div>
+            <div class="d_box_b_left">
+                <a href="https://www.boc.cn/" target="_blank">
+                    <img alt="" src="/images/guobo202509_foot_zlhzhbB.png" />
+                </a>
+            </div>
+            <div class="d_box_b_right">
+                <div class="p">
+                    <span class="ln">中国国家博物馆版权所有</span>
+                    <a class="ln" target="_blank" href="https://beian.miit.gov.cn/">京ICP备05008885号</a>
+                    <a class="ln" target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010102003012">京公网安备11010102003012号</a>
+                    <span class="ln">EMAIL：service@chnmuseum.cn</span>
+                </div>
+                <div class="p p2">
+                    <span class="ln">内容运维：新闻传播处</span>
+                    <span class="ln">技术支持：<i>信息技术部　易宝电脑系统（北京）有限公司</i></span>
+                </div>
+                <div class="icon_lan"><a target="_blank" href="//bszs.conac.cn/sitename?method=show&amp;id=30E0CF203BE827D8E053022819AC57DB"><img src="/images/guobo202509_logo_lan.png" alt="" /></a></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--百度-->
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?d8512e191052092ef1dd135588660448";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+</div>
+<script>
+    // 判断是否支持触屏
+    var isTouchDevice = 'ontouchstart' in document.documentElement;
+    // var isTouchDevice=!!(window.MSPointerEvent || window.PointerEvent)||'ontouchstart' in window || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0
+    console.log(isTouchDevice)
+    // alert($(window).width())
+    var mobileTouchStartY = 0;
+    var mobileTouchEndY = 0;
+    var mobileTouchMoveY = 0;
+    if (isTouchDevice) {
+        $('.home').on('touchstart', function (e) {
+            var touch = e.originalEvent.targetTouches[0];
+            var y = touch.pageY;
+            mobileTouchStartY = y;
+            // alert('touchstart',y);
+        });
+        $('.home').on('touchend', function (e) {
+            var touch = e.originalEvent.changedTouches[0];
+            var y = touch.pageY;
+            mobileTouchEndY = y;
+            // alert(y);
+            mobileTouchMoveY = mobileTouchEndY - mobileTouchStartY
+            console.log('mobileTouchMoveY', mobileTouchMoveY);
+            // alert('mobileTouchMoveY: '+mobileTouchMoveY);
+
+            if (mobileTouchMoveY < 0 && $(window).scrollTop() == 0) {
+                setTimeout(function () {
+                    $('html').removeClass("home");
+                    $('.init-screen').addClass('height0')
+                    if ($(window).width() <= 1024) {
+                        // $('.init-screen').addClass('height0')
+                    }
+
+                }, 500);
+            }
+            if (mobileTouchMoveY > 0 && $(window).scrollTop() == 0) {
+                setTimeout(function () {
+                    // $('html').addClass("home");
+                }, 500);
+            }
+        });
+    }
+
+    $('.home').mousewheel(function (event, delta, deltaX, deltaY) {
+        if (window.console && console.log) {
+            // console.log(delta, deltaX, deltaY);
+        }
+        if ($(window).width() >= 1025) {
+            if (delta > 0 && $(window).scrollTop() == 0) {
+                setTimeout(function () {
+                    // $('html').addClass("home");
+                }, 500);
+            } else if (delta < 0 && $(window).scrollTop() == 0) {
+                if ($('.home').hasClass('home')) {
+                    setTimeout(function () {
+                        $('.home').removeClass("home");
+                        $('.init-screen').addClass('height0')
+
+                        $(window).scrollTop(0)
+                        //   $(".banner .focus .ul").slick("resize");
+                    }, 500);
+                }
+            }
+        }
+    });
+
+    // setTimeout(function () {
+    //     $('.init-screen').addClass('height0')
+    //     $('.home').removeClass("home");
+    //     $('body').removeClass("noScroll");
+    // }, 3000);
+
+    // if ($(window).width() < 1025) {
+    // 	$('.home').removeClass("home");
+    // }
+
+    $(window).resize(function () {
+        if ($(window).width() < 1025) {
+            $('.home').removeClass("home");
+            $('.init-screen').addClass('height0')
+        }
+    });
+
+    initPageFadein()
+
+    // 监听页面变化
+    window.addEventListener('resize', debounce(function (event) {
+        initPageFadein()
+    }, 300));
+
+    function initPageFadein() {
+        var windowHeight = $(window).height();
+        var fadeLoadDistances = []
+        if ($(window).width() >= 1025) {
+            setTimeout(function () {
+                $('.fade-loadin').each(function () {
+                    var thisPos = $(this).offset().top - windowHeight;
+                    // console.log( $(this).offset().top);
+
+                    fadeLoadDistances.push(thisPos);
+
+                    //   if ($(window).scrollTop() + windowHeight - 100 > thisPos) {
+                    // 	$(this).addClass('loadin');
+                    //   }
+                });
+
+                for (var i = 0; i < fadeLoadDistances.length; i++) {
+                    if (windowHeight >= fadeLoadDistances[i]) {
+                        $('.fade-loadin').eq(i).addClass('showed');
+                    }
+                }
+
+                console.log(fadeLoadDistances);
+                $(window).scroll(function () {
+                    var scrollTop = $(window).scrollTop();
+                    for (var i = 0; i < fadeLoadDistances.length; i++) {
+                        if (scrollTop + windowHeight > fadeLoadDistances[i]) {
+                            $('.fade-loadin').eq(i).addClass('showed');
+                        }
+                    }
+                    if ($("html").hasClass('home')) {
+
+                    }
+                });
+            }, 1000);
+        }
+    }
+
+    function debounce(fn, delay) {
+        var time = null;
+        var timer = null;
+        var newTime = null;
+
+        function task() {
+            newTime = +new Date();
+            if (newTime - time < delay) {
+                timer = setTimeout(task, delay);
+            } else {
+                fn();
+                timer = null;
+            }
+            time = newTime;
+        }
+
+        return function () {
+            // 更新时间戳
+            time = +new Date();
+            if (!timer) {
+                timer = setTimeout(task, delay);
+            }
+        };
+    }
+
+
+    //banner 轮播js
+    // $('.slider').slick({
+    // 	accessibility: true,
+    // 	autoplay: true,
+    // 	autoplaySpeed: 6200,
+    // 	draggable: true,
+    // 	arrows: true,
+    // 	dots: true,
+    // 	fade: true,
+    // 	speed: 1800, // 1800
+    // 	infinite: true,
+    // 	pauseOnHover: false,
+    // 	pauseOnFocus: false,
+    // 	appendArrows: $(".page01 .banner-button"),
+    // 	appendDots: $(".page01 .banner-pagi"),
+    // })
+
+    // $(".slick-slide").eq(0).removeClass("slick-current slick-active").addClass('inout');
+    // 	setTimeout(function(){
+    // 		$(".slick-slide").eq(0).removeClass('inout').addClass("slick-current slick-active")
+    // 	},300)
+
+    // 	$(".slider").on("init reInit afterChange", function(event, slick, currentSlide, nextSlide) {
+
+    // 		$(".slick-slide").removeClass("scaleOut");
+    // 		$(".slick-slide").addClass("scaleIn");
+    // 	});
+
+    // 	$(".slider").on("beforeChange", function(event, slick, currentSlide, nextSlide) {
+    // 		// console.log('kdjfkdjkajfkdjka',nextSlide)
+
+    // 		$(".slick-slide").eq(currentSlide).addClass("scaleOut");
+    // 		setTimeout(function() {
+    // 			// $(".slick-slide").eq(currentSlide).removeClass("scaleOut");
+    // 		},3000)
+    // 	})
+
+//    setTimeout(function () {
+        $(".slick-banner .focus .ul").on("init", function (e, t) {
+            0 < $(".slick-banner .focus .ul .slick-current").find("video").length ? ($.utils.is_wechat || ($(".banner .focus .ul .slick-current").find("video")[o].play(),
+                $(".slick-banner .focus .ul .slick-current .icon").addClass("icon_play")),
+                $(".slick-banner .focus .ul .slick-current").find("video").bind("ended", function () {
+                    $(".slick-banner .focus .ul").slick("slickPlay"),
+                        setTimeout(function () {
+                            $(".slick-banner .focus .ul").slick("slickNext")
+                        }, 100)
+                })) : setTimeout(function () {
+                $(".slick-banner .focus .slick-current .box").addClass("box2"),
+                    $(".slick-banner .focus .ul").slick("slickPlay")
+            }, 100)
+        }),
+            $(".slick-banner .focus .ul").slick({
+                // $(".slider").slick({
+                autoplay: true,
+                autoplaySpeed: 7000,
+                speed: 800,
+                dots: true,
+                arrows: true,
+                fade: true,
+                cssEase: "cubic-bezier(0.5,0,0.3,1)",
+                // appendArrows: $(".banner .slick-bot"),
+                // appendDots: $(".banner .slick-nav"),
+                appendArrows: $(".page01 .slick-banner .banner-button"),
+                appendDots: $(".page01 .slick-banner .banner-pagi"),
+                pauseOnHover: false,
+                responsive: [{
+                    breakpoint: 769
+                }]
+            })
+        $(".slick-banner .focus .ul").on("beforeChange", function (e, t, i) {
+            console.log('beforeChange');
+            $(".page01 .li .box").removeClass("box2"),
+                $(".page01 .li .box").removeClass("box0"),
+                $(".page01 .slick-current .li .box").addClass("box1")
+        }),
+            $(".slick-banner .focus .ul").on("afterChange", function (e, t, i) {
+                $(".page01 .li .box").removeClass("box1"),
+                    $(".page01 .slick-current .li .box").addClass("box0"),
+                    0 < $(".page01 .slick-current .li").find("video").length ? ($.utils.is_wechat || ($(".page01 .slick-current .li").find("video")[o].play(),
+                        $(".page01.slick-current .li .icon").addClass("icon_play")),
+                        $(".slick-banner .focus .ul").slick("slickPause"),
+                        $(".page01 .slick-current .li").find("video").bind("ended", function () {
+                            $(".slick-banner .focus .ul").slick("slickPlay"),
+                                $(".banner .focus .icon").removeClass("icon_play"),
+                                setTimeout(function () {
+                                    $(".slick-banner .focus .ul").slick("slickNext")
+                                }, 100)
+                        })) : $(".slick-banner .focus .ul video").each(function () {
+                        $(this).get(0).pause(),
+                            $(".banner .focus .icon").removeClass("icon_play"),
+                            $(".slick-banner .focus .ul").slick("slickPlay")
+                    })
+            })
+//    }, 3000)
+</script>
+<div style="width:-100px; height:-100px; display:none;"><a href="/ics/cpf/hlink119290"></a></div></body>
+</html>

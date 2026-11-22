@@ -19,8 +19,8 @@
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="shortcut icon" href="../../favicon.ico">
     <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/international/international-atlas.css?v=20261115g">
-    <link rel="stylesheet" href="../../css/international/international-canvas.css?v=20261115g">
+    <link rel="stylesheet" href="../../css/international/international-atlas.css?v=20261116h">
+    <link rel="stylesheet" href="../../css/international/international-canvas.css?v=20261116h">
 </head>
 <body data-module="international">
     <div id="nav-placeholder"></div>
@@ -74,8 +74,8 @@
         <!-- ============ 四张内容站牌（头部可拖动；go 开抽屉） ============ -->
         <div class="cv-station" id="st-cal" data-key="cal" data-side="left" style="--st:#e8c36a;top:calc(var(--masthead-h,0px) + 58px);left:16px">
             <div class="head"><i class="dot"></i><span class="tt"><b>历史日历</b><small>CALENDAR · 时间轴读法</small></span><span class="fold">—</span></div>
-            <div class="body"><span class="badge">641 条</span>
-                <p>历史上的今天：641 条史实按月历铺开，附"想一想"与文献串联。</p>
+            <div class="body"><span class="badge">822 条</span>
+                <p>历史上的今天：822 条史实按月历铺开，附"想一想"与文献串联。</p>
                 <span class="go">打开日历室 <i>→</i></span>
             </div>
         </div>
@@ -88,16 +88,25 @@
         </div>
         <div class="cv-station" id="st-mem" data-key="mem" data-side="left" style="--st:#596d60;bottom:132px;left:16px">
             <div class="head"><i class="dot"></i><span class="tt"><b>为了忘却的纪念</b><small>MEMORIAL · 纪念读法</small></span><span class="fold">—</span></div>
-            <div class="body"><span class="badge">4 人</span>
+            <div class="body"><span class="badge">15 人</span>
                 <p>被记住的名字与名言，每条附文献出处。</p>
                 <span class="go">打开纪念室 <i>→</i></span>
             </div>
         </div>
         <div class="cv-station" id="st-cur" data-key="cur" style="--st:#9d4039;bottom:132px;right:16px">
             <div class="head"><i class="dot"></i><span class="tt"><b>时事档案</b><small>ARCHIVE · 时事读法</small></span><span class="fold">—</span></div>
-            <div class="body"><span class="badge">4 则</span>
+            <div class="body"><span class="badge">16 则</span>
                 <p>按档案口径收录的工人运动与左翼动向，每条注明出处。</p>
                 <span class="go">打开时事室 <i>→</i></span>
+            </div>
+        </div>
+
+        <!-- ============ 第五张站牌：年代剪影（无独立页；褐色 #8a6d5c；箭头钉芝加哥；与时间轴双向联动） ============ -->
+        <div class="cv-station" id="st-sil" data-key="sil" style="--st:#8a6d5c;top:calc(var(--masthead-h,0px) + 320px);right:16px">
+            <div class="head"><i class="dot"></i><span class="tt"><b>年代剪影</b><small>SILHOUETTES · 剪影读法</small></span><span class="fold">—</span></div>
+            <div class="body"><span class="badge">12 则</span>
+                <p>定格的时间切面：一年、一场运动、一种气氛。与时间轴双向联动。</p>
+                <span class="go">打开剪影集 <i>→</i></span>
             </div>
         </div>
 
@@ -122,6 +131,8 @@
             <ul id="atlasCampLegend" class="atlas-legend atlas-camp-legend" aria-label="国家阵营底色图例"></ul>
             <h4>KIND · 条目类别</h4>
             <ul id="atlasLegend" class="atlas-legend" aria-label="条目类别图例"></ul>
+            <h4>MARKERS · 国家标点</h4>
+            <p class="legend-note">数字（0-10）= <b>运动烈度</b>：该国当前时代最强运动的强度——巴黎公社、五月风暴、大清洗、芝加哥罢工型的抗争与剧变给高分；颜色（灰→红 0-4）= <b>思想觉悟与组织程度</b>：纲领与组织建设越成熟越深——整风型"纲领深而烈度低"、自发罢工型"烈度高而组织浅"都合法。<b>点标点看该国本时代运动，点陆地看国家总览</b>。</p>
             <h4>VIEW · 地图底色</h4>
             <select id="atlasColorLayer" class="cv-select" aria-label="地图国家底色">
                 <option value="nature">制度与路线分期</option>
@@ -135,6 +146,7 @@
                 </select>
             </label>
             <div id="atlasArmedNotes" hidden></div>
+            <p class="legend-ver" id="cvLegendVer"></p>
             <details style="margin-top:8px">
                 <summary style="cursor:pointer;font-size:11.5px;color:var(--cv-hud-muted)">本阶段国家清单与着色依据</summary>
                 <div id="atlasCampDirectory"></div>
@@ -213,6 +225,12 @@
             </div>
         </aside>
 
+        <!-- ============ 时间之窗抽屉（右抽屉=时间专属：剪影集 / 时期专题 / 年份专题 / 条目内嵌） ============ -->
+        <aside class="cv-drawer" id="drawerSil" aria-hidden="true">
+            <header><div><span class="kicker">TIME</span><h2>时间之窗</h2></div><button class="x" title="关闭">×</button></header>
+            <div class="body"></div>
+        </aside>
+
         <!-- 左侧地图详情面板（atlas 原生 detail；关闭钮清空选中并同步 URL） -->
         <div class="cv-mapdetail glass" id="cvMapDetailWrap">
             <button class="cv-detail-x" id="cvDetailClose" title="收起详情（清空选中）">×</button>
@@ -247,7 +265,7 @@
                 <div class="sub">整张世界地图就是展厅的地面</div>
                 <p class="desc">没有边框，没有分栏——铺满视口的地图就是画布本身，像一间随历史年份变换陈列的图房。底缘的时间之轴是全站唯一的时钟：六个时代分段、廿四个截面、一条 641 条史实的密度曲线；按住它左右横扫，世界就在你眼前换装。四间档案室以引导线钉在地图坐标上，站牌头部可以拖动停靠。</p>
                 <div class="chips" id="cvCoverChips">
-                    <span><b>44</b> 历史节点</span><span><b>12</b> 组织资料</span><span><b>24</b> 地图截面</span><span><b>641</b> 日历史实</span><span><b>212</b> 国家参考面</span>
+                    <span><b>76</b> 历史节点</span><span><b>24</b> 组织资料</span><span><b>48</b> 地图截面</span><span><b>822</b> 日历史实</span><span><b>212</b> 国家参考面</span>
                 </div>
                 <div class="cta">
                     <button class="primary" id="cvCoverEnter">进 入 图 房</button>
@@ -262,10 +280,10 @@
 
     <script src="../../js/site-data.js"></script>
     <script src="../../js/main.js"></script>
-    <script src="../../data/history-events.js?v=20261115g"></script>
-    <script defer src="../../js/international/international-atlas.js?v=20261115g"></script>
-    <script defer src="../../js/international/international-canvas.js?v=20261115g"></script>
-    <script src="../../js/darkmode.js"></script>
+    <script src="../../data/history-events.js?v=20261116h"></script>
+    <script defer src="../../js/international/international-atlas.js?v=20261116h"></script>
+    <script defer src="../../js/international/international-canvas.js?v=20261116h"></script>
     <script src="../../js/cursor.js"></script>
+    <script src="../../js/darkmode.js"></script>
 </body>
 </html>

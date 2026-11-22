@@ -221,3 +221,4 @@ js/mentor/stalin/stellar-boot.js      # 关系展板启动胶水
 **改动前置条件**：
 - 注记：原孤儿目录 `css/mentor/` 已于 2026-11-07 删除（PLAN D1 完成）；五导师页的行内样式已转类至 `css/masters/mentor-inline.css`（PLAN C6）
 - 调整导师主题色时改 `css/master-colors.css` 的变量族，不硬编码进页面
+- 人物星图的实体/关系数据要补外部出处时，按 [materials/people.md](../../materials/people.md)：人物长廊/政要库/党史资料库/RGASPI 全宗为 A 档可直连，marxists 传记与 Wikidata 为 B 档（代理窗口期）；关系方向必须有文献明确表述，不能只凭同框

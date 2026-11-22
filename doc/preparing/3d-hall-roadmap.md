@@ -1,5 +1,10 @@
 # 桌面版 3D 展厅路线图
 
+> **2026-11-19 更新（必读）**：本文档的 **3D/Blender 路线（D2）已作废**，现行方案是"矢量骨架 + 栅格内容窗口"的正立面展厅。
+> §4.1 的 8 热区映射已有 **5 处内容错误**（报刊≠语录、公告栏≠更新日志、纸箱≠实验性玩法、乐器≠单一文艺、书架≠单一文章库），
+> 现行映射与本轮待办以 **[home-hall-content-map.md](home-hall-content-map.md)** 为准；本文件只保留可继承的规范（§3.4 / §6.4 / §6.10 / §6.12）。
+> 试点实现见仓库外 `D:\AI Pj\myProject\hall-pilot\`。
+
 > 状态：讨论定稿，待执行  
 > 对应源码（规划）：`html/hall/`、`doc/pages/home/README.md`  
 > 本文是这条线的**唯一决策依据**；与本文冲突的旧讨论以本文为准。  
@@ -221,21 +226,24 @@ if (ok) location.replace('hall/hall.html');
 
 | # | 场景物件 | 标签（hover 文案） | 去向（相对 `html/hall/`） | 动态 | 优先级 |
 |---|---|---|---|---|---|
-| H1 | 五幅导师画像墙 | 革命导师 · 五位导师的著作 | `../masters/masters.html` | — | P0 |
+| H1 | 五幅导师画像墙（2 列错落，竖幅 0.702） | 革命导师 · 五位导师的著作 | `../masters/masters.html` | — | P0 |
 | H2 | 世界地图 | 国际共运 · 从 1848 到今天 | `../international/international.html` | — | P0 |
 | H3 | 桌面台历 | 历史上的今天 · {今日} | `../international/international-calendar.html` | 今日日期 + 1 条事件 | P0 |
-| H4 | 《真理报》 | 今日语录 · 报刊书架 | `../gallery/quotes.html` | 头条 1 条语录 | P0 |
-| H5 | 书架 | 文章库 · 五星必读 | `../articles/articles.html` | — | P0 |
-| H6 | 乐器角（留声机/手风琴/小号/开盘机） | 有趣的文艺 · 歌、影、画 | `../gallery/gallery.html` | — | P0 |
-| H7 | 公告栏 | 更新日志 | `../about/changelog-archive.html` | 最近 1 条 | P1 |
-| H8 | 档案箱（СЕКРЕТНЫЕ ДОКУМЕНТЫ） | 实验性玩法 · 武器库 | `../experimental/experimental.html` | — | P1 |
+| H4 | 左区报刊架（**时事期刊**，v2 纠正；原误作《真理报》/语录） | 时事期刊 · 国际共运时事 | `../international/international-current.html` | — | P0 |
+| H5 | 书架 **三层三个去向**（v2 纠正） | 深度专栏 / 经典文章库 / 更新日志 | 一 `../international/international-column.html`；二 `../articles/articles.html`；三 `../about/changelog-archive.html` | — | P0 |
+| H6 | 乐器角（**手风琴 / 游戏机 / 小号 三件三义**，v2 纠正） | 文艺·浪漫 / 实验性玩法 / 待定·激昂 | 手风琴 `../gallery/gallery.html`；游戏机 `../experimental/experimental.html`；小号未定 | — | P0 |
+| H7 | 情报墙（**理论拼图**，v2 纠正；原误作公告栏/更新日志） | 理论拼图 · 线索串联（含"资本主义与社会主义展览"） | `../puzzle/puzzle.html` | — | P1 |
+| H8 | 桌旁纸箱（**下载中心**，v2 纠正；原误作实验性玩法） | 下载中心 · 纸箱里的资料 | `../downloads/downloads.html` | — | P1 |
 
-补充两个"非导航"交互（P2，可选）：
+补充的交互（v2 已定案）：
 
 | # | 物件 | 行为 |
 |---|---|---|
-| X1 | 放大镜（桌面） | 打开展签条 / 站内索引面板 |
-| X2 | 台灯 | 切换夜景光照版本（若做，见 §11） |
+| X1 | 台灯（桌面右侧） | **切换夜间模式**（按下台灯即切夜景） |
+| X2 | 书卷（桌面左侧） | 个人偏好 → `../preferences/preferences.html` |
+| X3 | 条幅（中央） | 趣闻 · 笑话 · 语录合并入口（**待合并**，见 home-hall-content-map.md T1） |
+
+> v2.1 实际是 **15 个可点物件**（13 链接 / 13 页面 + 夜间开关 + 1 待定），"≤8"约束已作废，理由见 [home-hall-content-map.md](home-hall-content-map.md) §2.3。右墙不再单列"语录"——条幅即语录入口。
 
 ### 4.2 归口：被"移除"的入口去哪
 

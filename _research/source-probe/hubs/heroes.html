@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script src="/img/MAIN/2018/04/118230/js/flexible.js" charset="utf-8"></script>
+  <meta name="viewport" content="width=device-width,height=device-height,inital-scale=1.0,maximum-scale=1.0,user-scalable=no;">
+<meta http-equiv="content-type" content="text/html;charset=GB2312"/>
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>为了民族复兴·英雄烈士谱--党史频道--人民网</title>
+  <meta name="description" content="" />
+  <meta name="keywords" content="" />
+  <meta name="filetype" content="1" />
+  <meta name="publishedtype" content="1" />
+  <meta name="pagetype" content="2" />
+  <meta name="catalogs" content="418841" />
+  <meta name="screen-orientation" content="portrait">
+  <meta name="x5-orientation" content="portrait">
+  <link rel="stylesheet" href="http://tools.people.com.cn/libs/swiper/3.3.1/swiper-3.3.1.min.css">
+  <link rel="stylesheet" href="/img/MAIN/2018/04/118230/css/style.css">
+  <script charset="utf-8" src="http://tools.people.com.cn/libs/zepto/1.1.6/zepto.min.js"></script>
+  <script src="http://tools.people.com.cn/libs/swiper/3.3.1/swiper-3.3.1.jquery.min.js"></script>
+
+</head>
+
+
+<body class="noselect">
+  <script charset="utf-8">
+
+
+    function setCookie1(objName) {
+      var bn = '95953';
+      document.cookie = objName + "=" + bn;
+    }
+    function setCookie(objName) {
+      var exdate = new Date();
+      var t = exdate.getTime();
+      exdate.setTime(exdate.getTime() + 24000);//投票间隔时间，可改
+      var bn = exdate.getTime() + 24000;
+      document.cookie = objName + "=" + bn + ";expires=" + exdate.toGMTString();
+    }
+    function getCookie(objName) {
+      var arrStr = document.cookie.split("; ");
+      for (var i = 0; i < arrStr.length; i++) {
+        var temp = arrStr[i].split("=");
+        if (temp[0] == objName)
+          return unescape(temp[1]);
+      }
+    }
+    $(document).ready(function () {
+      $.getJSON("http://gp.people.com.cn/yangshuo/20120224button/json.php?type=459&callback=?", function (data) {//每一个投票对应一个type的
+        for (var i = 0; i < data.length; i++) {
+
+          $("#" + data[i].vid).html(data[i].bnum);
+        }
+      });
+      $(".button1").click(function () {
+        var $$this = $(this)
+        $('.button1').removeClass('active')
+        setTimeout(function () {
+          $$this.addClass('active')
+          console.log(0)
+        }, 20);
+        var voteId = $(this).attr("voteId");
+        if (getCookie("bt" + voteId) == null || getCookie("bt" + voteId) == '95953') {
+          setCookie1("bt" + voteId);
+          var a = parseInt($("#" + voteId).text()), b = 1;
+          var num = a + b;
+          $("#" + voteId).text(num);
+          var t = getCookie("bt" + voteId);
+          $.ajax({
+            type: "get",
+            url: "http://littlepoll.people.com.cn/2012ys/20120224button/tp.php?id=" + voteId + "&t=" + t + "&type=459",//每一个投票对应一个type的值
+            dataType: "jsonp",
+            cache: false,
+            success: function (data) {
+              //		if(data.b==1)
+              //	{alert("投票成功，感谢您的支持！");
+              //$("#"+voteId).text(num);
+              //}
+              //else if(data.b==7)
+              //{alert("一个IP一天只能投10票");
+              //	}
+              //else if(data.b==9)
+              //{alert("投票已结束！");}
+            }
+          });
+
+
+          setCookie("bt" + voteId);
+        }
+        else { alert('您太快了，请休息一下！！'); }
+      });
+    });
+
+
+
+    function postMsg() {
+      if (document.form.comment.value == null || document.form.comment.value == "") {
+        alert("请填写留言。");
+        return;
+      } else {
+        document.form.submit();
+      }
+    }
+  </script>
+  <div class="main">
+    <div class="cover-wrap">
+      <img src="/img/MAIN/2018/04/118230/images/title1.png" alt="">
+      <img src="/img/MAIN/2018/04/118230/images/title2.png" alt="">
+      <img src="/img/MAIN/2018/04/118230/images/title3.png" alt="">
+    </div>
+    <div class="dao-wrap">
+      <p><font size="3">&nbsp; &nbsp;&nbsp; &nbsp;<a href="http://theory.people.com.cn/n1/2018/0405/c40531-29908809.html" target="_blank">岁月的长河里，无数英烈前仆后继，为争取民族独立、实现国家富强、促进世界和平而英勇献身，他们以鲜血浇灌理想，用生命捍卫信仰，构筑起一座座不朽的精神丰碑。我们推出《为了民族复兴·英雄烈士谱》专题，充分报道英烈人物英勇献身光辉事迹和毕生奋斗崇高精神，充分报道妥善保护英烈纪念设施感人故事，充分报道英烈后人良好家风和英烈家乡发展变化。</a></font>
+</p>
+    </div>
+    <div class="hero-wrap">
+      <div class="swiper-container">
+        <div class="swiper-wrapper"><div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0705/c85037-31215145.html" target=_blank><img src="/NMediaFile/2019/0708/MAIN201907081423595081732483808.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>邓惠中：双枪震敌胆 铁血铸英魂</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;邓惠中，1904年出生在四川岳池，原名张惠中、张若兰。16岁时，邓惠中与邓福谦（中共早期党员）结了婚。出于对丈夫邓福谦的敬仰和深情，她改名为邓惠中。1930年，作为两个孩子的母亲，她考入了岳池女子师范学校。1938年丈夫邓福谦去延安后，她孤身一人带着三个孩子白天教书，晚上办农村夜校。她经常利用教师和校长的身份，在走家串户时进行抗日宣传，她还组织了妇女抗敌后援会，团结进步群众一起投身到抗日救亡运动中去。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0705/c85037-31215146.html" target=_blank><img src="/NMediaFile/2019/0708/MAIN201907081420107232848849349.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>刘国鋕：赤子之心 死而无愧</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;　刘国鋕，四川泸州人，1921年出生于当地名门望族，1939年高中毕业后就读西南联合大学经济系，1940年在学校加入中国共产党。1942年，刘国鋕从昆明到重庆找党组织，被介绍给中共南方局青年组的刘光，从此他就在中共南方局的领导下，以四川省银行经济研究所资料室工作人员的公开职业作掩护开展工作。1945年加入民盟后，他积极参加并组织青年抗日民主活动。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0705/c85037-31215147.html" target=_blank><img src="/NMediaFile/2019/0708/MAIN201907081415283558971715553.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>林杰：克尽厥职 血染湘西</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;　林杰，又名林学田，1918年出生于山东黄县（现龙口市）欧头于家村一户农民家庭。1941年，日本侵略者加紧在中国搜刮掠夺，1942年，他说服双亲，辞别妻儿，投身抗日战争。林杰参加革命后，先后在北海独立团、黄县公安局、黄县武装部等处工作。1944年，林杰加入了中国共产党。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0705/c85037-31215148.html" target=_blank><img src="/NMediaFile/2019/0708/MAIN201907081412491143002118235.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>杨伯恺：以笔为刀 传播革命</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;杨伯恺，1894年出生于四川省营山县骆市乡杨家坝。1919年，通过吴玉章同志联系，杨伯恺以勤工俭学赴法国留学。1922年，杨伯恺加入旅欧共青团组织，1923年加入中国共产党。1925年3月，杨伯恺回到上海，积极向群众作反帝爱国宣传，后党中央调派杨伯恺到四川协助吴玉章等在重庆创办中法大学，任教务长。1926年2月中共重庆地委成立，杨伯恺任教育委员会委员。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0705/c85037-31215149.html" target=_blank><img src="/NMediaFile/2019/0708/MAIN201907081410446837369825101.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>于渊：热血忠魂 浩气长存</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;于渊，1893年出生于四川遂宁射洪县于家坝村，他骁勇善战，谋略过人。在川军杨森部时，以“战将”闻名。北伐战争开始，于渊拥护国共合作，并在杨闇公、吴玉章等人影响下，开始接受马列主义思想。1926年8月，朱德到杨森部开展工作，其间二人交往密切，于渊随后加入中国共产党。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0417/c85037-31033988.html" target=_blank><img src="/NMediaFile/2019/0417/MAIN201904171023342108519125293.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>彭雪枫：文武兼备的虎胆将军</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;彭雪枫，1907年生于河南省镇平县。大革命时期，彭雪枫在党的影响教育下，接受了马列主义，开始了“出生入死，致力革命二十年”的光辉斗争历程。1932年9月上旬，红三军团师长郭炳生企图挟所属第五团叛变投敌。时任师政委的彭雪枫仅带随行武装潜行北上追了5天，将全体指战员带回来与主力会合，因此荣获“红星奖章”。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0417/c85037-31033991.html" target=_blank><img src="/NMediaFile/2019/0417/MAIN201904171019066241317879482.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>王甲本：铁骨铮铮 善打硬仗</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;王甲本，字立基，1901年8月出生于云南平彝（今富源县）。1918年考入云南陆军讲武堂炮兵科，历任排长、营长。1929年任国民革命军陆军第51师151旅旅长。1937年任国民革命军陆军第18军98师副师长。先后参加了鄂西会战，第一、二、三次长沙会战，常德会战，衡阳战役，屡立战功。后升任第79军军长。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0416/c85037-31031864.html" target=_blank><img src="/NMediaFile/2019/0417/MAIN201904171039047358006801578.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>黄魂：热血忠魂 浩气长存</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;黄魂原名符权重，1903年出生于琼山石桥乡，家中排行老二。在符方标家里，记者看到黄魂唯一的一张“遗照”。照片中的黄魂仪表堂堂、浓眉大眼、鼻梁笔挺，相当威武。其实这并不是他本人的遗像，而是依照他弟弟符权贵的照片临摹的。符方标介绍，1922年黄魂考进琼山中学读书后，受革命思想熏陶，更加活跃，是学生领袖之一，经常组织学生走上街头贴标语、发传单和演讲，大力宣传革命，揭露反动军阀互相勾结、瓜分琼崖的阴谋和罪行。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0326/c85037-30996201.html" target=_blank><img src="/NMediaFile/2019/0326/MAIN201903261615128824051446949.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>林基路：烈士丹心耀天山</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;林基路，原名林为梁，1916年出生于广东省台山县都斛圩大纲村。1928年，考入新创办的任远中学。在任远中学求学期间，林基路勤奋好学，因品学兼优被选为全校学生会主席，并担任校刊《骆驼》主编，经常针对时弊发表有独特见解的政论文章。1934年，林基路赴日本东京，进入明治大学攻读政治经济学。1935年加入中国共产党。【详细】</p></a></div>
+          </div>
+<div class="swiper-slide">
+            <div class="img-wrap"><a href="http://dangshi.people.com.cn/n1/2019/0326/c85037-30996200.html" target=_blank><img src="/NMediaFile/2019/0326/MAIN201903261613214319897281801.jpg" width="157" height="229" border="0"/></div>
+            <div class="content-wrap"><b>朱程：红色征程一将才</b>
+<p>&nbsp; &nbsp;&nbsp; &nbsp;朱程，1910年生，1929年毕业于黄埔军校第6期，1930年在国民党军德州教导队任见习教官时，因参与反对蒋介石的活动被捕入狱。1931年出狱后，朱程回平阳，受共产党人影响，接受革命思想。后在津浦铁路警察行政督察总署和护路大队任中队长时，曾秘密协助浙南中共组织和红军游击队建立联络点，筹措枪支弹药。1934年，朱程赴日本入东京铁道学院学习。1937年5月，离毕业还有两个月，为参加抗日救亡工作，他毅然回国，到山西国民兵军官教导团任教官。【详细】</p></a></div>
+          </div>
+</div>
+        <img src="/img/MAIN/2018/04/118230/images/left.png" alt="" class="arrow arrow-left">
+        <img src="/img/MAIN/2018/04/118230/images/right.png" alt="" class="arrow arrow-right">
+      </div>
+    </div>
+    <div id="msg-wrap">
+      <div class="type-wrap">
+        <dl class="clearfix">
+          <dd class="animated6  flash">
+            <!-- <img src="/img/MAIN/2018/04/118222/images/icon03.png" width="96" height="57" voteId="126993" style="cursor:hand;" class="button1"
+            /> -->
+            <div class="flower flower1 button1  " voteId="126993"></div>
+            <span>
+              <i id="126993"></i>人次</span>
+          </dd>
+          <dd class="animated6  flash">
+            <!-- <img src="/img/MAIN/2018/04/118222/images/icon04.png" width="96" height="57" voteId="126992" style="cursor:hand;" class="button1"
+            /> -->
+            <div class="flower flower2 button1 " voteId="126992"></div>
+            <span>
+              <i id="126992"></i>人次</span>
+          </dd>
+          <dd class="animated6  flash">
+            <div class="flower flower3 button1 " voteId="126991"></div>
+            <!-- <img src="/img/MAIN/2018/04/118222/images/icon05.png" width="96" height="57" voteId="126991" style="cursor:hand;" class="button1"
+            /> -->
+            <span>
+              <i id="126991"></i>人次</span>
+          </dd>
+        </dl>
+      </div>
+      <div class="form-wrap">
+<form action="http://node_comments.people.com.cn/board/index.php/Comment/inserflower" id="form" name="form" method="post" accept-charset="utf-8">
+    <input type="hidden" name="node_id" id="node_id" value="418811">
+	<input type="hidden" name="news_title" id="news_title" value="为了民族复兴·英雄烈士谱">
+	<input type="hidden" name="flower" id="flower" value="41">
+          <ul class="clearfix white">
+            <li class="t01">
+              <input type="text" name="uid" id="uid" />
+            </li>
+            <li class="t02">
+              <textarea  cols="" rows="" name="comment" id="comment"></textarea>
+              <p>
+                <!-- <img src="/img/MAIN/2018/04/118222/images/tj.gif" style="cursor:pointer" onclick="postMsg();return false;" /> -->
+                <div class="tj" onclick="postMsg();return false;"></div>
+                <a href="http://node_comments.people.com.cn/board/index.php/Comment/netuser/418811" target="_blank" id='look'>
+                  <!-- <img src="/img/MAIN/2018/04/118222/images/ck.gif" /> -->
+                </a>
+              </p>
+            </li>
+          </ul>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script charset="utf-8" src="/img/MAIN/2018/04/118230/js/index.bundle.min.js"></script>
+  <script charset="utf-8">
+    var swiper = new Swiper('.swiper-container', {
+      pagination: '.swiper-pagination',
+      paginationClickable: true,
+      nextButton: '.swiper-button-next',
+      prevButton: '.swiper-button-prev'
+    });
+  </script>
+  
+  <!--微信分享-->
+  <script src="http://www.people.com.cn/img/2016wb/jweixin-1.0.0.js" type="text/javascript"></script><script type="text/javascript">      
+  var wxData = {
+    "imgUrl": "http://dangshi.people.com.cn/NMediaFile/2018/0404/MAIN201804041207521481491816508.jpg ",
+    "link": window.location.href,
+    "desc": "铭记历史，纪念先烈。前辈的功勋彪炳史册，英烈的精神永垂不朽！",
+    "title": "为了民族复兴·英雄烈士谱"
+  };
+</script><script src="http://www.people.com.cn/img/2016wb//WeiXinDatatit.js" type="text/javascript"></script>
+  <script src="http://tools.people.com.cn/css/2010tianrun/webdig_test.js" language="javascript" type="text/javascript" async></script>
+</body>
+
+</html>

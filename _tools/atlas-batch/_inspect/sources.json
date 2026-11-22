@@ -1,0 +1,492 @@
+{
+ "sources": {
+  "manifesto": {
+   "title": "马克思、恩格斯：《共产党宣言》及各版序言",
+   "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+   "kind": "历史原文",
+   "date": "1848／后续序言"
+  },
+  "first": {
+   "title": "马克思：国际工人协会成立宣言",
+   "url": "https://www.marxists.org/archive/marx/works/1864/10/27.htm",
+   "kind": "历史原文",
+   "date": "1864"
+  },
+  "commune": {
+   "title": "马克思：《法兰西内战》",
+   "url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/",
+   "kind": "历史原文",
+   "date": "1871"
+  },
+  "foster": {
+   "title": "福斯特：《三个国际的历史》",
+   "url": "https://www.marxists.org/archive/foster/1955/history-3-int.pdf",
+   "kind": "有明确政治立场的历史著作",
+   "date": "1955"
+  },
+  "comintern": {
+   "title": "共产国际第一次代表大会文献目录",
+   "url": "https://www.marxists.org/history/international/comintern/1st-congress/index.htm",
+   "kind": "历史文献档案",
+   "date": "1919"
+  },
+  "dimitrov": {
+   "title": "季米特洛夫：共产国际七大报告",
+   "url": "https://www.marxists.org/reference/archive/dimitrov/works/1935/08_02.htm",
+   "kind": "历史原文",
+   "date": "1935-08-02"
+  },
+  "dissolution": {
+   "title": "共产国际解散声明",
+   "url": "https://www.marxists.org/history/international/comintern/dissolution.htm",
+   "kind": "当事组织文件",
+   "date": "1943-05"
+  },
+  "china": {
+   "title": "中国共产党一百年大事记",
+   "url": "https://www.12371.cn/2021/06/28/ARTI1624828749818652.shtml",
+   "kind": "中国官方党史",
+   "date": "2021-06-28"
+  },
+  "china49": {
+   "title": "美国国务院历史办公室：1949年中国革命",
+   "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+   "kind": "美国官方历史叙述，须与中国文献对读",
+   "date": "历史专题，已停止更新"
+  },
+  "debate": {
+   "title": "中苏论战双方文献与九评目录",
+   "url": "https://www.marxists.org/chinese/reference-books/sino-soviet-debate/index.htm",
+   "kind": "当事方原文汇编",
+   "date": "1956—1964"
+  },
+  "secret": {
+   "title": "赫鲁晓夫：苏共二十大秘密报告",
+   "url": "https://www.marxists.org/espanol/khrushchev/1956/febrero25.htm",
+   "kind": "当事方报告转录，非本站评价",
+   "date": "1956-02-25"
+  },
+  "cuba": {
+   "title": "美国外交文件：1959年古巴局势备忘录",
+   "url": "https://history.state.gov/historicaldocuments/frus1958-60v06/d217",
+   "kind": "当时外交档案",
+   "date": "1959"
+  },
+  "vietnam": {
+   "title": "美国国务院历史办公室：越南外交关系沿革",
+   "url": "https://history.state.gov/countries/vietnam/1000",
+   "kind": "美国官方外交史",
+   "date": "历史专题"
+  },
+  "angola": {
+   "title": "联合国：安哥拉核查团UNAVEM I背景",
+   "url": "https://peacekeeping.un.org/sites/default/files/past/unavem1/UnavemIB.htm",
+   "kind": "联合国任务档案",
+   "date": "1988—1991"
+  },
+  "east89": {
+   "title": "美国国务院历史办公室：1989年东欧变局",
+   "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+   "kind": "美国官方历史叙述，因果解释须对读",
+   "date": "历史专题，已停止更新"
+  },
+  "ussr91": {
+   "title": "美国国务院历史办公室：苏联解体",
+   "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+   "kind": "美国官方历史叙述，非本站立场",
+   "date": "历史专题，已停止更新"
+  },
+  "nepalPeace": {
+   "title": "尼泊尔全面和平协定（联合国文书库）",
+   "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/np061122comprehensive20peace20agreement20between20the20government20and20the20cpn2028maoist29.pdf",
+   "kind": "双方签署的和平文件",
+   "date": "2006-11-21（协定内文）；文库记录为11月22日"
+  },
+  "nepalMerger": {
+   "title": "加德满都邮报：十党宣布组成尼泊尔共产党",
+   "url": "https://kathmandupost.com/politics/2025/11/05/several-communist-parties-announce-unification-under-dahal-s-leadership",
+   "kind": "当地媒体报道",
+   "date": "2025-11-05"
+  },
+  "nepal26": {
+   "title": "加德满都邮报：尼泊尔传统政党重组与议会活动",
+   "url": "https://kathmandupost.com/politics/2026/04/22/weakened-nepal-s-old-guard-turns-inward",
+   "kind": "当地媒体报道",
+   "date": "2026-04-22"
+  },
+  "indiaHistory": {
+   "title": "印度内政部：左翼极端主义部门说明",
+   "url": "https://www.mha.gov.in/en/divisionofmha/left-wing-extremism-division",
+   "kind": "印度政府立场及组织沿革资料",
+   "date": "动态页面；2026-10-25查阅"
+  },
+  "india26": {
+   "title": "美联社：莫迪对毛派冲突形势的讲话与反对党回应",
+   "url": "https://apnews.com/article/2c8a76459e47dacfc5f31fe63d0bd785",
+   "kind": "新闻报道；有关“接近结束”为政府判断",
+   "date": "2026-08-15"
+  },
+  "cppHistory": {
+   "title": "Mapping Militants：菲律宾共产党与新人民军研究档案",
+   "url": "https://mappingmilitants.org/profiles/communist-party-of-the-philippines-new-peoples-army",
+   "kind": "研究资料",
+   "date": "动态研究档案；2026-10-25查阅"
+  },
+  "phPeace": {
+   "title": "挪威外交部：菲律宾政府与民族民主阵线和平进程",
+   "url": "https://www.regjeringen.no/en/whats-new/norway-congratulates-philippines-on-start-of-peace-negotiations/id3016107/",
+   "kind": "和平斡旋方公报",
+   "date": "2023-11-28"
+  },
+  "ph26": {
+   "title": "美联社：菲律宾政府通报与共产主义武装的冲突",
+   "url": "https://apnews.com/article/71d868ad48c27476348ea2ae16ee7b97",
+   "kind": "新闻报道；伤亡与身份为官方通报",
+   "date": "2026-04-26"
+  },
+  "tkp": {
+   "title": "德国巴符州宪法保卫局：TKP-ML及与TKP/ML的分裂",
+   "url": "https://www.verfassungsschutz-bw.de/%2CLde_DE/Startseite/Meldungen%2Bund%2BArchiv/TKP-ML",
+   "kind": "德国安全机构观察报告，政治定性归来源方",
+   "date": "2026年页面，包含2026年1月活动材料"
+  },
+  "mkp": {
+   "title": "黑森州2023年宪法保卫报告：土耳其组织沿革",
+   "url": "https://innen.hessen.de/sites/innen.hessen.de/files/2024-12/lfv_bericht23.pdf",
+   "kind": "德国安全机构报告；不作为2026年组织规模证明",
+   "date": "2023年度／2024年公布"
+  },
+  "vp": {
+   "title": "OCML-VP：2025年组织宣言",
+   "url": "https://ocml-vp.org/article2811.html",
+   "kind": "组织自述，仅据以说明其自身主张",
+   "date": "2025-09-16"
+  },
+  "vp26": {
+   "title": "OCML-VP：2026年2月公开讨论会开场报告",
+   "url": "https://ocml-vp.org/article2916.html",
+   "kind": "组织公开活动自述，非独立报道",
+   "date": "2026-02-15"
+  },
+  "mlpd": {
+   "title": "MLPD党章：马克思列宁主义与毛泽东思想的表述",
+   "url": "https://www.mlpd.de/statut/rechte-und-pflichten-der-mitglieder",
+   "kind": "组织自述",
+   "date": "2024-03-02"
+  },
+  "mlpdElection": {
+   "title": "德国联邦选举官：2025年联邦议院选举结果",
+   "url": "https://bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html?embed=true",
+   "kind": "官方选举记录",
+   "date": "2025"
+  },
+  "liberation": {
+   "title": "印度共产党（马列）解放派：历史与公开资料",
+   "url": "https://cpiml.org/",
+   "kind": "组织自述；主页含2026年出版资料",
+   "date": "2026-03及此前组织资料"
+  },
+  "jcp": {
+   "title": "日本共产党：组织简介",
+   "url": "https://www.jcp.or.jp/english/what-jcp/",
+   "kind": "组织自述",
+   "date": "2026-02-10"
+  },
+  "sacp": {
+   "title": "南非共产党：105周年与2026年地方选举声明",
+   "url": "https://www.sacp.org.za/node/27297",
+   "kind": "组织自述",
+   "date": "2026-08-16"
+  },
+  "peru": {
+   "title": "人权观察：秘鲁真相与和解委员会报告及追责",
+   "url": "https://www.hrw.org/news/2003/08/28/peru-prosecutions-should-follow-truth-commission-report",
+   "kind": "人权组织对官方调查的报道",
+   "date": "2003-08-28"
+  },
+  "peru24": {
+   "title": "人权观察：2024年秘鲁年度报告",
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/peru",
+   "kind": "人权报告，涉及历史冲突与追责",
+   "date": "2024"
+  },
+  "colombia": {
+   "title": "哥伦比亚最终和平协定（联合国文书库）",
+   "url": "https://peacemaker.un.org/en/node/9804",
+   "kind": "和平协定",
+   "date": "2016-11-24"
+  },
+  "fiveYear": {
+   "title": "斯大林：第一个五年计划的总结",
+   "url": "https://www.marxists.org/reference/archive/stalin/works/1933/01/07.htm",
+   "kind": "当事领导人报告；数字和评价归原文",
+   "date": "1933-01-07"
+  },
+  "prague": {
+   "title": "斯大林：关于红军解放布拉格的第368号命令",
+   "url": "https://www.marxists.org/reference/archive/stalin/works/1945/05/09.htm",
+   "kind": "当时历史文献",
+   "date": "1945-05-09"
+  },
+  "vietnam45": {
+   "title": "胡志明：越南独立宣言",
+   "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1945/declaration-independence.htm",
+   "kind": "历史原文",
+   "date": "1945-09-02"
+  },
+  "lenin1905": {
+   "title": "列宁：《俄国革命的开始》（《前进报》第4号）",
+   "url": "https://www.marxists.org/archive/lenin/works/1905/jan/25.htm",
+   "kind": "历史原文",
+   "date": "1905-01-31"
+  },
+  "russia1905": {
+   "title": "俄国1905年革命文献汇编（MIA历史档案）",
+   "url": "https://www.marxists.org/history/ussr/events/1905/index.htm",
+   "kind": "历史文献档案",
+   "date": "1905／汇编"
+  },
+  "cominform": {
+   "title": "共产党情报局成立经过与公报要点（EROL研究资料）",
+   "url": "https://www.marxists.org/history/erol/uk.postww2/bland-cominform.pdf",
+   "kind": "研究资料；政治立场归作者",
+   "date": "1947-09"
+  },
+  "prague68": {
+   "title": "美国国家安全档案馆：布拉格之春1968解密文件集",
+   "url": "https://nsarchive.gwu.edu/prague-spring-68",
+   "kind": "解密档案汇编；美方馆藏视角",
+   "date": "1968"
+  },
+  "guardian74": {
+   "title": "卫报档案专栏：葡萄牙康乃馨革命（1974年4月25日报道）",
+   "url": "https://www.theguardian.com/theguardian/2024/apr/24/portugal-carnation-revolution-archive-1974",
+   "kind": "当时报刊报道（档案专栏）",
+   "date": "1974-04-25"
+  },
+  "ipn80": {
+   "title": "波兰国家纪念研究院：1980年8月协定签署公告",
+   "url": "https://ipn.gov.pl/pl/dla-mediow/komunikaty/169610,31-sierpnia-1980-r-podpisane-zostaly-porozumienia-sierpniowe-miedzy-opozycja-dem.html",
+   "kind": "政府档案机构公告",
+   "date": "1980-08-31"
+  }
+ },
+ "campSources": {
+  "nato": {
+   "title": "北约：成员及加入日期",
+   "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+   "kind": "组织官方成员史",
+   "date": "1949—2024；本次核对2026-10-25"
+  },
+  "warsaw": {
+   "title": "美国国务院历史办公室：华约的建立，1955",
+   "url": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
+   "kind": "外交史资料；西方观察立场",
+   "date": "1955—1991"
+  },
+  "soviet": {
+   "title": "苏联1977年宪法：第71条加盟共和国、第173条首都",
+   "url": "https://www.marxists.org/history/ussr/government/constitution/1977/constitution-ussr-1977.pdf",
+   "kind": "原始制度文献；不是对其自我评价的认可",
+   "date": "1977年通过；1982年英文印本"
+  },
+  "soviet1936": {
+   "title": "苏联1936年宪法及后续修订转录：第13条与各加盟共和国",
+   "url": "https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm",
+   "kind": "制度文献转录；不能将后修订条款倒填1936年",
+   "date": "1936年及后续修订"
+  },
+  "yug": {
+   "title": "联合国国际刑事法庭：前南斯拉夫的六个共和国",
+   "url": "https://www.icty.org/en/about/what-former-yugoslavia",
+   "kind": "联合国机构历史背景",
+   "date": "前南斯拉夫解体背景"
+  },
+  "czech": {
+   "title": "捷克政府：捷克与斯洛伐克联邦解体",
+   "url": "https://vlada.gov.cz/en/media-centrum/aktualne/the-czech-republic-celebrates-30-years-since-its-foundation-201666/",
+   "kind": "政府历史资料",
+   "date": "1993-01-01建国"
+  },
+  "china": {
+   "title": "中国共产党简史：新中国与社会主义建设",
+   "url": "https://www.12371.cn/2021/06/28/ARTI1624828749818652.shtml",
+   "kind": "中共官方历史叙述",
+   "date": "2021"
+  },
+  "debate": {
+   "title": "中苏论战原始文献目录",
+   "url": "https://www.marxists.org/chinese/reference-books/sino-soviet-debate/index.htm",
+   "kind": "当时论争文献；用于区分路线判断与条约阵营",
+   "date": "1956—1964"
+  },
+  "decline": {
+   "title": "美国国务院：1989年东欧剧变",
+   "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+   "kind": "外交史资料；西方观察立场",
+   "date": "1989"
+  },
+  "collapse": {
+   "title": "美国国务院：苏联解体",
+   "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+   "kind": "外交史资料；西方观察立场",
+   "date": "1991"
+  },
+  "vietnam": {
+   "title": "越南政府：1976年国家统一与国名",
+   "url": "https://vietnam.gov.vn/history",
+   "kind": "政府国情资料",
+   "date": "历史沿革"
+  },
+  "india": {
+   "title": "印度内政部：2024年受左翼极端主义影响的地区",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082749",
+   "kind": "政府统计口径；所列受影响地区不等于任何武装控制区",
+   "date": "2024-12-10"
+  },
+  "stateRegistry": {
+   "title": "历史共产党执政及人民民主国家目录（交叉核对入口）",
+   "url": "https://en.wikipedia.org/wiki/List_of_communist_states",
+   "kind": "二级参考目录；不同制度阶段不能仅凭目录名称判断",
+   "date": "核对2026-10-25"
+  },
+  "orientations": {
+   "title": "社会主义取向国家的不同类型（交叉核对入口）",
+   "url": "https://en.wikipedia.org/wiki/List_of_non-communist_socialist_states",
+   "kind": "二级参考目录；不与无产阶级专政国家混算",
+   "date": "核对2026-10-25"
+  },
+  "africa": {
+   "title": "世界银行文献：非洲发展与社会主义取向国家",
+   "url": "https://documents1.worldbank.org/curated/en/308151468742204094/pdf/multi-page.pdf",
+   "kind": "发展研究资料；概念口径与马克思主义国家性质判断不同",
+   "date": "历史研究资料"
+  },
+  "yugDebate": {
+   "title": "1963年《南斯拉夫是社会主义国家吗？》",
+   "url": "https://www.marxists.org/history/international/comintern/sino-soviet-split/cpc/yugoslavia.htm",
+   "kind": "中方当时论争立场；不是无争议的中立分类",
+   "date": "1963-09-26"
+  },
+  "afghanistan": {
+   "title": "美国国会图书馆：阿富汗国家概况",
+   "url": "https://tile.loc.gov/storage-services/master/frd/copr/Afghanistan.pdf",
+   "kind": "政府研究资料；西方观察立场",
+   "date": "1978—1992年背景"
+  },
+  "southYemen": {
+   "title": "也门历史国情档案",
+   "url": "https://2009-2017.state.gov/outofdate/bgn/yemen/5302.htm",
+   "kind": "美国国务院历史档案；西方观察立场",
+   "date": "2003年档案"
+  },
+  "koreaCapital": {
+   "title": "日本外交史料：1972年朝鲜修宪与首都表述",
+   "url": "https://www.mofa.go.jp/policy/other/bluebook/1972/1972-1-6.htm",
+   "kind": "外交记录；首都法定表述与政府实际驻地须分别看",
+   "date": "1972"
+  },
+  "soviet1925": {
+   "title": "斯大林：论苏联宪法草案（从六个到十一个加盟共和国）",
+   "url": "https://www.marxists.org/reference/archive/stalin/works/1936/11/25.htm",
+   "kind": "当时原始文献，用于比较1924—1936年结构",
+   "date": "1936-11-25"
+  },
+  "manifesto": {
+   "title": "马克思、恩格斯：《共产党宣言》及各版序言",
+   "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+   "kind": "历史原文",
+   "date": "1848年2月伦敦出版／后续序言"
+  },
+  "first1864": {
+   "title": "马克思：国际工人协会成立宣言（页面载明1864年9月28日圣马丁堂成立大会）",
+   "url": "https://www.marxists.org/archive/marx/works/1864/10/27.htm",
+   "kind": "历史原文",
+   "date": "1864"
+  },
+  "second1889": {
+   "title": "第二国际成立大会（1889年7月14—20日巴黎）会议记录档案",
+   "url": "https://www.marxists.org/history/international/social-democracy/1889/marxists-congress/index.htm",
+   "kind": "历史文献档案",
+   "date": "1889-07-14／20"
+  },
+  "second1889intro": {
+   "title": "第二国际决议集导言：1889年成立大会与1890年五一节的确立",
+   "url": "https://www.marxists.org/history/international/social-democracy/second-international-resolutions-book/introduction.htm",
+   "kind": "档案整理导言，立场归整理者",
+   "date": "整理本页更新于2025-09-23"
+  },
+  "lenin1905": {
+   "title": "列宁：《俄国革命的开始》（《前进报》第4号，1905年1月31日（18日））",
+   "url": "https://www.marxists.org/archive/lenin/works/1905/jan/25.htm",
+   "kind": "历史原文",
+   "date": "1905-01-31"
+  },
+  "russia1905": {
+   "title": "俄国1905年革命文献汇编（含编年、回忆与评论目录）",
+   "url": "https://www.marxists.org/history/ussr/events/1905/index.htm",
+   "kind": "历史文献档案；概述性文字为档案站整理",
+   "date": "1905／汇编页面持续更新"
+  },
+  "cominternDissolution": {
+   "title": "共产国际解散声明（1943年5月主席团提议，6月10日确认）",
+   "url": "https://www.marxists.org/history/international/comintern/dissolution.htm",
+   "kind": "当事组织文件",
+   "date": "1943-06"
+  },
+  "stalin43": {
+   "title": "斯大林：国防人民委员第95号命令（1943年2月23日，含斯大林格勒战役表述）",
+   "url": "https://www.marxists.org/reference/archive/stalin/works/1943/02/23.htm",
+   "kind": "历史原文",
+   "date": "1943-02-23"
+  },
+  "cominform": {
+   "title": "共产党情报局成立经过与公报要点（反修在线文库研究资料）",
+   "url": "https://www.marxists.org/history/erol/uk.postww2/bland-cominform.pdf",
+   "kind": "研究资料；政治立场归作者",
+   "date": "1947-09成立／PDF为后续研究"
+  },
+  "truman": {
+   "title": "美国国务院历史办公室：杜鲁门主义",
+   "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+   "kind": "美国官方历史叙述，须与当事方文献对读",
+   "date": "1947-03-12"
+  },
+  "marshall": {
+   "title": "美国国务院历史办公室：马歇尔计划",
+   "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+   "kind": "美国官方历史叙述，须与当事方文献对读",
+   "date": "1947-06-05"
+  },
+  "un1514": {
+   "title": "联合国国际法视听图书馆：联大1514(XV)决议《给予殖民地国家和人民独立宣言》程序史",
+   "url": "https://legal.un.org/avl/ha/dicc/dicc.html",
+   "kind": "联合国机构档案",
+   "date": "1960-12-14（947次全会，89票赞成0票反对9票弃权）"
+  },
+  "prague68": {
+   "title": "美国国家安全档案馆：布拉格之春1968解密文件集",
+   "url": "https://nsarchive.gwu.edu/prague-spring-68",
+   "kind": "解密档案汇编；美方馆藏视角",
+   "date": "1968／汇编"
+  },
+  "guardian74": {
+   "title": "卫报档案专栏：葡萄牙康乃馨革命（1974年4月25日当时报刊报道）",
+   "url": "https://www.theguardian.com/theguardian/2024/apr/24/portugal-carnation-revolution-archive-1974",
+   "kind": "当时报刊报道（档案专栏）",
+   "date": "1974-04-25"
+  },
+  "iran79": {
+   "title": "美国国务院历史办公室：美伊外交关系沿革（含1979年11月4日使馆事件与1980年断交）",
+   "url": "https://history.state.gov/countries/iran",
+   "kind": "美国官方历史叙述，须与当事方文献对读",
+   "date": "1979-11-04"
+  },
+  "ipn80": {
+   "title": "波兰国家纪念研究院：1980年8月31日八月协定签署公告（格但斯克协定）",
+   "url": "https://ipn.gov.pl/pl/dla-mediow/komunikaty/169610,31-sierpnia-1980-r-podpisane-zostaly-porozumienia-sierpniowe-miedzy-opozycja-dem.html",
+   "kind": "政府档案机构公告",
+   "date": "1980-08-31"
+  }
+ }
+}

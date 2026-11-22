@@ -91,3 +91,4 @@ html/gallery/videos.html
 **改动前置条件**：
 - 改 `data/gallery.json` 后必须跑 `python _tools/build_data.py --write` 重建 `js/site-data.js`
 - `data/mao-quotes.json`、`data/mao-poetry-data.json` 为子页运行时直接 fetch，不走构建管线；改动后核对 `quotes.html` 与 `mao-poetry-quotes.html` 展示
+- 新增/替换任何图、音、视频前先看 [materials/arts.md](../../materials/arts.md)（来源地图与存量现状）与 [materials/registration.md](../../materials/registration.md) §2–§3（L0/L1/L2 分层、许可四档：官方媒体图、PD-RU 判定、B 站只外链）；861 张海报的逐张登记未完成前不新增同源原图；批次见 [preparing/资料抓取-缺口与批次.md](../../preparing/资料抓取-缺口与批次.md)

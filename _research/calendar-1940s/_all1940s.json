@@ -1,0 +1,3042 @@
+[
+ {
+  "month": 1,
+  "idx": 18,
+  "date": "1月8日",
+  "year": 1942,
+  "title": "斯大林格勒战役激烈",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏德在斯大林格勒展开激烈巷战。"
+ },
+ {
+  "month": 1,
+  "idx": 24,
+  "date": "1月12日",
+  "year": 1949,
+  "title": "淮海战役结束",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军歼灭国民党军55.5万余人。"
+ },
+ {
+  "month": 1,
+  "idx": 29,
+  "date": "1月14日",
+  "year": 1949,
+  "title": "毛泽东发表《关于时局的声明》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "提出‘八项条件’作为国共和谈基础。"
+ },
+ {
+  "month": 1,
+  "idx": 34,
+  "date": "1月16日",
+  "year": 1949,
+  "title": "平津战役进入收尾阶段",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军完成对北平、天津的包围分割。"
+ },
+ {
+  "month": 1,
+  "idx": 36,
+  "date": "1月17日",
+  "year": 1945,
+  "title": "苏军解放华沙",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏联红军解放波兰首都华沙。"
+ },
+ {
+  "month": 1,
+  "idx": 53,
+  "date": "1月25日",
+  "year": 1941,
+  "title": "皖南事变",
+  "category": "war",
+  "nature": "negative",
+  "desc": "国民党军队袭击新四军军部，第二次反共高潮。"
+ },
+ {
+  "month": 1,
+  "idx": 56,
+  "date": "1月26日",
+  "year": 1945,
+  "title": "苏军进攻东普鲁士",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军发起东普鲁士战役，消灭德军。"
+ },
+ {
+  "month": 1,
+  "idx": 59,
+  "date": "1月27日",
+  "year": 1945,
+  "title": "苏军解放奥斯维辛集中营",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军解放波兰奥斯维辛纳粹集中营。揭露纳粹大屠杀罪行，国际反法西斯胜利。"
+ },
+ {
+  "month": 1,
+  "idx": 67,
+  "date": "1月31日",
+  "year": 1949,
+  "title": "北平和平解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "傅作义率部接受和平改编，古都北平完整回到人民手中，平津战役胜利结束。"
+ },
+ {
+  "month": 2,
+  "idx": 0,
+  "date": "2月1日",
+  "year": 1942,
+  "title": "整风运动开始",
+  "category": "political",
+  "nature": "positive",
+  "desc": "毛泽东在延安作《整顿党的作风》报告，全党整风运动开始。"
+ },
+ {
+  "month": 2,
+  "idx": 3,
+  "date": "2月2日",
+  "year": 1949,
+  "title": "中共中央发布《怎样分析农村阶级》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "指导解放区土地改革运动。"
+ },
+ {
+  "month": 2,
+  "idx": 4,
+  "date": "2月2日",
+  "year": 1943,
+  "title": "斯大林格勒战役结束",
+  "category": "war",
+  "nature": "positive",
+  "desc": "德军元帅保卢斯率部投降，苏军取得决定性胜利。"
+ },
+ {
+  "month": 2,
+  "idx": 5,
+  "date": "2月3日",
+  "year": 1945,
+  "title": "雅尔塔会议举行",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "罗斯福、丘吉尔、斯大林在雅尔塔举行首脑会议。"
+ },
+ {
+  "month": 2,
+  "idx": 8,
+  "date": "2月4日",
+  "year": 1945,
+  "title": "雅尔塔会议进行中",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "三大国讨论战后世界秩序安排。"
+ },
+ {
+  "month": 2,
+  "idx": 16,
+  "date": "2月8日",
+  "year": 1945,
+  "title": "雅尔塔会议闭幕",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "罗斯福、丘吉尔、斯大林达成重要协议。"
+ },
+ {
+  "month": 2,
+  "idx": 20,
+  "date": "2月10日",
+  "year": 1945,
+  "title": "苏军进攻布达佩斯",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军开始围攻匈牙利首都布达佩斯。"
+ },
+ {
+  "month": 2,
+  "idx": 21,
+  "date": "2月11日",
+  "year": 1949,
+  "title": "平津战役胜利结束",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华北地区基本解放。"
+ },
+ {
+  "month": 2,
+  "idx": 26,
+  "date": "2月12日",
+  "year": 1945,
+  "title": "丘吉尔雅尔塔返程",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "丘吉尔离开雅尔塔，英国战后政策讨论。"
+ },
+ {
+  "month": 2,
+  "idx": 27,
+  "date": "2月13日",
+  "year": 1945,
+  "title": "苏军攻克布达佩斯",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军解放匈牙利首都布达佩斯。"
+ },
+ {
+  "month": 2,
+  "idx": 32,
+  "date": "2月15日",
+  "year": 1946,
+  "title": "东北民主联军成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "林彪任总司令，统一东北人民武装。"
+ },
+ {
+  "month": 2,
+  "idx": 43,
+  "date": "2月22日",
+  "year": 1944,
+  "title": "匈牙利被德国占领",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军占领匈牙利，匈牙利被绑上战车。"
+ },
+ {
+  "month": 2,
+  "idx": 46,
+  "date": "2月23日",
+  "year": 1945,
+  "title": "苏军进攻匈牙利",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军发动匈牙利春季攻势。"
+ },
+ {
+  "month": 2,
+  "idx": 63,
+  "date": "2月28日",
+  "year": 1947,
+  "title": "台湾二二八起义",
+  "category": "revolution",
+  "nature": "neutral",
+  "desc": "台湾省人民反抗国民党暴政的武装起义。"
+ },
+ {
+  "month": 3,
+  "idx": 8,
+  "date": "3月3日",
+  "year": 1949,
+  "title": "中共七届二中全会继续",
+  "category": "political",
+  "nature": "positive",
+  "desc": "讨论新中国建设大政方针。"
+ },
+ {
+  "month": 3,
+  "idx": 18,
+  "date": "3月6日",
+  "year": 1940,
+  "title": "《新民主主义论》发表",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "毛泽东系统阐述新民主主义革命理论。"
+ },
+ {
+  "month": 3,
+  "idx": 20,
+  "date": "3月7日",
+  "year": 1949,
+  "title": "华北人民政府迁北平",
+  "category": "political",
+  "nature": "positive",
+  "desc": "为中央人民政府成立做准备。"
+ },
+ {
+  "month": 3,
+  "idx": 22,
+  "date": "3月8日",
+  "year": 1944,
+  "title": "八路军南下支队出征",
+  "category": "war",
+  "nature": "positive",
+  "desc": "八路军三五九旅组成南下支队，向华南敌后进军。"
+ },
+ {
+  "month": 3,
+  "idx": 26,
+  "date": "3月9日",
+  "year": 1945,
+  "title": "东京大轰炸",
+  "category": "war",
+  "nature": "positive",
+  "desc": "美军对东京实施大规模燃烧弹轰炸，日本战争机器濒于崩溃。"
+ },
+ {
+  "month": 3,
+  "idx": 31,
+  "date": "3月11日",
+  "year": 1945,
+  "title": "美军登陆冲绳",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "太平洋战争最后一场大规模战役开始。"
+ },
+ {
+  "month": 3,
+  "idx": 34,
+  "date": "3月13日",
+  "year": 1947,
+  "title": "胡宗南进攻延安",
+  "category": "war",
+  "nature": "negative",
+  "desc": "中共中央主动撤离延安，转战陕北。"
+ },
+ {
+  "month": 3,
+  "idx": 43,
+  "date": "3月16日",
+  "year": 1945,
+  "title": "美军攻占硫磺岛",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "太平洋战场重创日军。"
+ },
+ {
+  "month": 3,
+  "idx": 52,
+  "date": "3月20日",
+  "year": 1943,
+  "title": "周恩来发表《论中国的法西斯主义》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "周恩来在重庆发表演讲，批判蒋介石《中国之命运》。"
+ },
+ {
+  "month": 3,
+  "idx": 53,
+  "date": "3月20日",
+  "year": 1945,
+  "title": "苏军包围柏林",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军从东面包围柏林城区。"
+ },
+ {
+  "month": 3,
+  "idx": 57,
+  "date": "3月22日",
+  "year": 1949,
+  "title": "中共七届三中全会召开",
+  "category": "political",
+  "nature": "positive",
+  "desc": "确定解放全国、统一中国的大政方针。"
+ },
+ {
+  "month": 3,
+  "idx": 59,
+  "date": "3月23日",
+  "year": 1949,
+  "title": "中共中央离开西柏坡",
+  "category": "political",
+  "nature": "positive",
+  "desc": "毛泽东率中共中央机关离开西柏坡前往北平，称为‘进京赶考’。"
+ },
+ {
+  "month": 3,
+  "idx": 63,
+  "date": "3月24日",
+  "year": 1949,
+  "title": "华北人民政府结束工作",
+  "category": "political",
+  "nature": "positive",
+  "desc": "向中央人民政府移交职权。"
+ },
+ {
+  "month": 3,
+  "idx": 65,
+  "date": "3月25日",
+  "year": 1949,
+  "title": "中共中央进驻北平",
+  "category": "political",
+  "nature": "positive",
+  "desc": "毛泽东等领导人到达北平，进驻香山。"
+ },
+ {
+  "month": 3,
+  "idx": 69,
+  "date": "3月27日",
+  "year": 1949,
+  "title": "中央人民政府筹备",
+  "category": "political",
+  "nature": "positive",
+  "desc": "周恩来主持起草《共同纲领》。"
+ },
+ {
+  "month": 3,
+  "idx": 71,
+  "date": "3月28日",
+  "year": 1945,
+  "title": "美军占领莱特岛",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "菲律宾战役接近尾声。"
+ },
+ {
+  "month": 3,
+  "idx": 72,
+  "date": "3月29日",
+  "year": 1945,
+  "title": "苏军进攻国会大厦",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军向柏林国会大厦发起进攻。"
+ },
+ {
+  "month": 3,
+  "idx": 73,
+  "date": "3月29日",
+  "year": 1947,
+  "title": "中共中央在陕北",
+  "category": "war",
+  "nature": "positive",
+  "desc": "毛泽东、周恩来等留在陕北指挥全国解放战争。"
+ },
+ {
+  "month": 4,
+  "idx": 0,
+  "date": "4月1日",
+  "year": 1945,
+  "title": "苏军猛攻柏林",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军对柏林发起总攻，战斗激烈。"
+ },
+ {
+  "month": 4,
+  "idx": 6,
+  "date": "4月3日",
+  "year": 1944,
+  "title": "匈牙利犹太人被驱逐",
+  "category": "war",
+  "nature": "negative",
+  "desc": "纳粹开始大规模驱逐匈牙利犹太人。"
+ },
+ {
+  "month": 4,
+  "idx": 8,
+  "date": "4月4日",
+  "year": 1949,
+  "title": "《人民日报》发表社论",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "号召‘将革命进行到底’。"
+ },
+ {
+  "month": 4,
+  "idx": 13,
+  "date": "4月7日",
+  "year": 1945,
+  "title": "墨索里尼被捕",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "意大利法西斯领袖墨索里尼被游击队逮捕。"
+ },
+ {
+  "month": 4,
+  "idx": 14,
+  "date": "4月7日",
+  "year": 1949,
+  "title": "渡江战役总前委成立",
+  "category": "war",
+  "nature": "positive",
+  "desc": "邓小平任书记，统一指挥渡江作战。"
+ },
+ {
+  "month": 4,
+  "idx": 15,
+  "date": "4月8日",
+  "year": 1946,
+  "title": "四八烈士遇难",
+  "category": "person",
+  "nature": "negative",
+  "desc": "叶挺、王若飞、秦邦宪、邓发等乘飞机失事遇难。"
+ },
+ {
+  "month": 4,
+  "idx": 16,
+  "date": "4月8日",
+  "year": 1945,
+  "title": "意大利解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "意大利北部获得解放，墨索里尼被处决。"
+ },
+ {
+  "month": 4,
+  "idx": 17,
+  "date": "4月9日",
+  "year": 1940,
+  "title": "德国入侵丹麦挪威",
+  "category": "war",
+  "nature": "negative",
+  "desc": "纳粹德国发动西线攻势，占领北欧两国。"
+ },
+ {
+  "month": 4,
+  "idx": 19,
+  "date": "4月10日",
+  "year": 1945,
+  "title": "苏军攻克维也纳",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军解放奥地利首都维也纳。"
+ },
+ {
+  "month": 4,
+  "idx": 21,
+  "date": "4月11日",
+  "year": 1945,
+  "title": "布痕瓦尔德集中营解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "美军解放布痕瓦尔德集中营，揭露纳粹暴行。"
+ },
+ {
+  "month": 4,
+  "idx": 22,
+  "date": "4月11日",
+  "year": 1949,
+  "title": "国共和谈最后期限",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "南京政府未签字，和谈破裂。"
+ },
+ {
+  "month": 4,
+  "idx": 29,
+  "date": "4月13日",
+  "year": 1945,
+  "title": "苏军完全占领维也纳",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "维也纳战役结束，城市完全解放。"
+ },
+ {
+  "month": 4,
+  "idx": 32,
+  "date": "4月15日",
+  "year": 1945,
+  "title": "苏军进攻柏林中心",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军突入柏林市中心，展开逐街逐屋战斗。"
+ },
+ {
+  "month": 4,
+  "idx": 33,
+  "date": "4月15日",
+  "year": 1949,
+  "title": "渡江战役准备就绪",
+  "category": "war",
+  "nature": "positive",
+  "desc": "百万雄师集结长江北岸。"
+ },
+ {
+  "month": 4,
+  "idx": 35,
+  "date": "4月16日",
+  "year": 1945,
+  "title": "苏军攻克柏林外围",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军突破柏林外围防线，直逼城区。"
+ },
+ {
+  "month": 4,
+  "idx": 36,
+  "date": "4月16日",
+  "year": 1948,
+  "title": "东北野战军冬季攻势结束",
+  "category": "war",
+  "nature": "positive",
+  "desc": "解放东北大部地区。"
+ },
+ {
+  "month": 4,
+  "idx": 41,
+  "date": "4月19日",
+  "year": 1949,
+  "title": "国民党代总统李宗仁",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "李宗仁试图和谈但失败。"
+ },
+ {
+  "month": 4,
+  "idx": 42,
+  "date": "4月19日",
+  "year": 1943,
+  "title": "华沙犹太区起义",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华沙犹太区居民举行反纳粹武装起义，坚持近一个月，成为被压迫者不屈反抗的象征。"
+ },
+ {
+  "month": 4,
+  "idx": 44,
+  "date": "4月20日",
+  "year": 1945,
+  "title": "希特勒生日",
+  "category": "person",
+  "nature": "negative",
+  "desc": "希特勒最后一次公开露面，纳粹崩溃在即。"
+ },
+ {
+  "month": 4,
+  "idx": 45,
+  "date": "4月20日",
+  "year": 1949,
+  "title": "渡江战役发起",
+  "category": "war",
+  "nature": "positive",
+  "desc": "解放军突破长江防线。"
+ },
+ {
+  "month": 4,
+  "idx": 47,
+  "date": "4月21日",
+  "year": 1949,
+  "title": "毛泽东、朱德发布《向全国进军的命令",
+  "category": "war",
+  "nature": "positive",
+  "desc": "命令人民解放军奋勇前进，坚决、彻底、干净、全部地歼灭一切敢于抵抗的国民党反动派。"
+ },
+ {
+  "month": 4,
+  "idx": 49,
+  "date": "4月23日",
+  "year": 1949,
+  "title": "人民解放军占领南京",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军占领南京，宣告国民党反动统治的覆灭。"
+ },
+ {
+  "month": 4,
+  "idx": 51,
+  "date": "4月25日",
+  "year": 1945,
+  "title": "美苏军队易北河会师",
+  "category": "war",
+  "nature": "positive",
+  "desc": "美苏两军士兵在易北河畔托尔高会师，反法西斯同盟东西两线连成一片。"
+ },
+ {
+  "month": 4,
+  "idx": 53,
+  "date": "4月26日",
+  "year": 1945,
+  "title": "意大利法西斯被处决",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "墨索里尼被意大利游击队处决。"
+ },
+ {
+  "month": 4,
+  "idx": 56,
+  "date": "4月27日",
+  "year": 1949,
+  "title": "上海战役开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "第三野战军发起上海战役。"
+ },
+ {
+  "month": 4,
+  "idx": 62,
+  "date": "4月30日",
+  "year": 1945,
+  "title": "希特勒自杀",
+  "category": "person",
+  "nature": "negative",
+  "desc": "苏军攻入柏林市区，希特勒在总理府地下室自杀身亡。"
+ },
+ {
+  "month": 4,
+  "idx": 63,
+  "date": "4月30日",
+  "year": 1945,
+  "title": "红旗插上柏林国会大厦",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军战士将红旗插上国会大厦穹顶，法西斯德国的覆灭进入倒计时。"
+ },
+ {
+  "month": 5,
+  "idx": 4,
+  "date": "5月2日",
+  "year": 1945,
+  "title": "柏林城防部队投降",
+  "category": "war",
+  "nature": "positive",
+  "desc": "柏林城防司令魏德林率残部向苏军投降，柏林战役结束；希特勒已于4月30日自杀，德国无条件投降于5月8日深夜在柏林正式签署。"
+ },
+ {
+  "month": 5,
+  "idx": 5,
+  "date": "5月2日",
+  "year": 1942,
+  "title": "延安文艺座谈会召开",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "毛泽东发表讲话，提出文艺为工农兵服务。"
+ },
+ {
+  "month": 5,
+  "idx": 8,
+  "date": "5月3日",
+  "year": 1949,
+  "title": "杭州解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "第三野战军解放浙江省会杭州。"
+ },
+ {
+  "month": 5,
+  "idx": 9,
+  "date": "5月3日",
+  "year": 1945,
+  "title": "德国投降后混乱",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德国各地仍在抵抗，苏军继续推进。"
+ },
+ {
+  "month": 5,
+  "idx": 11,
+  "date": "5月4日",
+  "year": 1949,
+  "title": "五四运动三十周年",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "毛泽东发表《五四运动》论文，纪念这一历史事件。"
+ },
+ {
+  "month": 5,
+  "idx": 16,
+  "date": "5月6日",
+  "year": 1949,
+  "title": "中共中央发布《关于城市驻军纪律问题的决定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "加强入城部队纪律教育。"
+ },
+ {
+  "month": 5,
+  "idx": 18,
+  "date": "5月7日",
+  "year": 1945,
+  "title": "德国签署投降文件",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "德国在兰斯签署无条件投降书。"
+ },
+ {
+  "month": 5,
+  "idx": 19,
+  "date": "5月8日",
+  "year": 1945,
+  "title": "欧洲胜利日",
+  "category": "war",
+  "nature": "positive",
+  "desc": "纳粹德国宣布无条件投降，欧洲二战结束。"
+ },
+ {
+  "month": 5,
+  "idx": 20,
+  "date": "5月9日",
+  "year": 1945,
+  "title": "苏联庆祝胜利",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏联人民庆祝反法西斯战争胜利。"
+ },
+ {
+  "month": 5,
+  "idx": 21,
+  "date": "5月9日",
+  "year": 1945,
+  "title": "布拉格解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "布拉格人民5日起义后，苏军粉碎德军抵抗，解放捷克斯洛伐克首都。"
+ },
+ {
+  "month": 5,
+  "idx": 22,
+  "date": "5月10日",
+  "year": 1940,
+  "title": "德国进攻法国荷兰",
+  "category": "war",
+  "nature": "negative",
+  "desc": "纳粹德国发动西线闪电战。"
+ },
+ {
+  "month": 5,
+  "idx": 23,
+  "date": "5月10日",
+  "year": 1949,
+  "title": "武汉市军管会成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "接管武汉，恢复社会秩序。"
+ },
+ {
+  "month": 5,
+  "idx": 24,
+  "date": "5月11日",
+  "year": 1949,
+  "title": "中共中央发布《关于成立中国人民大学的规定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "新中国第一所新型正规大学筹建。"
+ },
+ {
+  "month": 5,
+  "idx": 25,
+  "date": "5月12日",
+  "year": 1945,
+  "title": "波茨坦会议筹备",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "三大国开始筹备波茨坦会议。"
+ },
+ {
+  "month": 5,
+  "idx": 29,
+  "date": "5月13日",
+  "year": 1947,
+  "title": "孟良崮战役开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华东野战军全歼国民党整编74师。"
+ },
+ {
+  "month": 5,
+  "idx": 32,
+  "date": "5月15日",
+  "year": 1949,
+  "title": "汉口解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "武汉三镇全部解放。"
+ },
+ {
+  "month": 5,
+  "idx": 34,
+  "date": "5月16日",
+  "year": 1945,
+  "title": "纽伦堡审判进行中",
+  "category": "political",
+  "nature": "positive",
+  "desc": "国际军事法庭继续审判纳粹战犯。"
+ },
+ {
+  "month": 5,
+  "idx": 38,
+  "date": "5月17日",
+  "year": 1949,
+  "title": "武汉三镇解放庆祝",
+  "category": "political",
+  "nature": "positive",
+  "desc": "武汉人民热烈欢迎解放军入城。"
+ },
+ {
+  "month": 5,
+  "idx": 45,
+  "date": "5月20日",
+  "year": 1947,
+  "title": "五二〇运动",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "宁沪苏杭学生联合举行‘反饥饿、反内战、反迫害’游行，国统区爱国民主运动高涨。"
+ },
+ {
+  "month": 5,
+  "idx": 47,
+  "date": "5月21日",
+  "year": 1949,
+  "title": "中共中央发布《关于对外贸易的决定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "建立新中国对外贸易体系。"
+ },
+ {
+  "month": 5,
+  "idx": 49,
+  "date": "5月22日",
+  "year": 1949,
+  "title": "南昌解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军解放江西省会南昌。"
+ },
+ {
+  "month": 5,
+  "idx": 51,
+  "date": "5月23日",
+  "year": 1942,
+  "title": "毛泽东发表《在延安文艺座谈会上的讲话》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "毛泽东在延安文艺座谈会上发表重要讲话，明确文艺为工农兵服务的方向。",
+  "links": [
+   {
+    "label": "《在延安文艺座谈会上的讲话》",
+    "href": "../articles/Mao/wen-yi-zuo-tan.html"
+   }
+  ]
+ },
+ {
+  "month": 5,
+  "idx": 53,
+  "date": "5月23日",
+  "year": 1949,
+  "title": "毛泽东发表《南京政府往何处去？》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "敦促南京政府接受和平条件。"
+ },
+ {
+  "month": 5,
+  "idx": 55,
+  "date": "5月25日",
+  "year": 1949,
+  "title": "中共中央发布《关于邀请民主党派参加新政协的通知》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "筹备新政协会议。"
+ },
+ {
+  "month": 5,
+  "idx": 56,
+  "date": "5月26日",
+  "year": 1949,
+  "title": "青岛解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "山东全境解放。"
+ },
+ {
+  "month": 5,
+  "idx": 58,
+  "date": "5月27日",
+  "year": 1949,
+  "title": "上海解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军解放中国最大的城市上海。"
+ },
+ {
+  "month": 5,
+  "idx": 59,
+  "date": "5月27日",
+  "year": 1941,
+  "title": "敦刻尔克撤退",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "英国远征军从敦刻尔克撤回英国。"
+ },
+ {
+  "month": 5,
+  "idx": 63,
+  "date": "5月29日",
+  "year": 1949,
+  "title": "毛泽东致电斯大林",
+  "category": "political",
+  "nature": "positive",
+  "desc": "通报新中国筹建情况，争取苏联支持。"
+ },
+ {
+  "month": 5,
+  "idx": 66,
+  "date": "5月31日",
+  "year": 1949,
+  "title": "《人民日报》发表社论《迎接新中国的诞生》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "鼓舞全国人民迎接新中国成立。"
+ },
+ {
+  "month": 6,
+  "idx": 3,
+  "date": "6月2日",
+  "year": 1949,
+  "title": "青岛解放完成",
+  "category": "war",
+  "nature": "positive",
+  "desc": "山东全境彻底解放。"
+ },
+ {
+  "month": 6,
+  "idx": 4,
+  "date": "6月3日",
+  "year": 1949,
+  "title": "中共中央发布《关于向全国进军的部署》",
+  "category": "war",
+  "nature": "positive",
+  "desc": "部署解放西南、西北作战。"
+ },
+ {
+  "month": 6,
+  "idx": 6,
+  "date": "6月4日",
+  "year": 1949,
+  "title": "毛泽东发表《在新政治协商会议筹备会上的讲话》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "强调团结全国人民建设新中国。"
+ },
+ {
+  "month": 6,
+  "idx": 7,
+  "date": "6月5日",
+  "year": 1941,
+  "title": "苏德战争前夕",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军大规模集结，苏德战争一触即发。"
+ },
+ {
+  "month": 6,
+  "idx": 8,
+  "date": "6月5日",
+  "year": 1949,
+  "title": "华中军区成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "统一指挥华中地区军事力量。"
+ },
+ {
+  "month": 6,
+  "idx": 9,
+  "date": "6月6日",
+  "year": 1944,
+  "title": "诺曼底登陆",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "盟军在法国诺曼底登陆，开辟欧洲第二战场。"
+ },
+ {
+  "month": 6,
+  "idx": 10,
+  "date": "6月7日",
+  "year": 1949,
+  "title": "中共中央发布《关于保护知识分子的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "团结知识分子参加新中国建设。"
+ },
+ {
+  "month": 6,
+  "idx": 11,
+  "date": "6月7日",
+  "year": 1942,
+  "title": "中途岛海战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "美日海军在中途岛海域激战。"
+ },
+ {
+  "month": 6,
+  "idx": 13,
+  "date": "6月8日",
+  "year": 1944,
+  "title": "盟军诺曼底推进",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "盟军从诺曼底滩头向内地推进。"
+ },
+ {
+  "month": 6,
+  "idx": 15,
+  "date": "6月9日",
+  "year": 1949,
+  "title": "华东军区成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "陈毅任司令员，统一华东军事力量。"
+ },
+ {
+  "month": 6,
+  "idx": 17,
+  "date": "6月10日",
+  "year": 1944,
+  "title": "挪威被盟军解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "德国占领军投降，挪威获得解放。"
+ },
+ {
+  "month": 6,
+  "idx": 19,
+  "date": "6月11日",
+  "year": 1949,
+  "title": "中共中央发布《关于建立新民主主义青年团的决定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "重建青年团组织。"
+ },
+ {
+  "month": 6,
+  "idx": 21,
+  "date": "6月13日",
+  "year": 1949,
+  "title": "新政协筹备会通过《参加新政治协商会议的单位及其代表名额的规定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "确定新政协代表名额分配。"
+ },
+ {
+  "month": 6,
+  "idx": 22,
+  "date": "6月14日",
+  "year": 1940,
+  "title": "巴黎沦陷",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军占领巴黎，法国投降。"
+ },
+ {
+  "month": 6,
+  "idx": 23,
+  "date": "6月14日",
+  "year": 1949,
+  "title": "中共中央发布《关于保护民族工商业的政策》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "稳定经济秩序，恢复生产。"
+ },
+ {
+  "month": 6,
+  "idx": 31,
+  "date": "6月17日",
+  "year": 1940,
+  "title": "贝当政府成立",
+  "category": "political",
+  "nature": "negative",
+  "desc": "法国贝当元帅在维希建立傀儡政府。"
+ },
+ {
+  "month": 6,
+  "idx": 32,
+  "date": "6月17日",
+  "year": 1949,
+  "title": "中共中央发布《关于成立全国性社会团体的决定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "统一管理全国性群众团体。"
+ },
+ {
+  "month": 6,
+  "idx": 34,
+  "date": "6月18日",
+  "year": 1940,
+  "title": "戴高乐自由法国",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "戴高乐在伦敦发表自由法国宣言。"
+ },
+ {
+  "month": 6,
+  "idx": 38,
+  "date": "6月20日",
+  "year": 1941,
+  "title": "苏联备战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "斯大林收到德军即将进攻的情报。"
+ },
+ {
+  "month": 6,
+  "idx": 41,
+  "date": "6月21日",
+  "year": 1941,
+  "title": "巴巴罗萨行动前夜",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军集结完毕，进攻苏联在即。"
+ },
+ {
+  "month": 6,
+  "idx": 42,
+  "date": "6月21日",
+  "year": 1949,
+  "title": "美国发表《对华关系白皮书》",
+  "category": "political",
+  "nature": "negative",
+  "desc": "推卸支持国民党失败责任，引发毛泽东批判。"
+ },
+ {
+  "month": 6,
+  "idx": 43,
+  "date": "6月22日",
+  "year": 1941,
+  "title": "德国入侵苏联",
+  "category": "war",
+  "nature": "negative",
+  "desc": "巴巴罗萨行动开始，纳粹德国对苏联发动全面进攻。",
+  "think": "卫国战争为保卫什么而战？国际主义精神在反法西斯战争中如何体现？"
+ },
+ {
+  "month": 6,
+  "idx": 44,
+  "date": "6月23日",
+  "year": 1941,
+  "title": "苏联全民抗战",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏联人民奋起抵抗德国侵略。"
+ },
+ {
+  "month": 6,
+  "idx": 45,
+  "date": "6月23日",
+  "year": 1949,
+  "title": "中共中央发布《关于接管城市的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "规范接管城市工作，防止破坏。"
+ },
+ {
+  "month": 6,
+  "idx": 47,
+  "date": "6月24日",
+  "year": 1949,
+  "title": "毛泽东发表《丢掉幻想，准备斗争》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "批驳美国白皮书，教育人民认清帝国主义本质。"
+ },
+ {
+  "month": 6,
+  "idx": 48,
+  "date": "6月24日",
+  "year": 1948,
+  "title": "柏林封锁开始",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "苏联切断西柏林水陆通道，美英实施大规模空运，第一次柏林危机爆发。"
+ },
+ {
+  "month": 6,
+  "idx": 51,
+  "date": "6月26日",
+  "year": 1946,
+  "title": "全面内战爆发",
+  "category": "war",
+  "nature": "negative",
+  "desc": "国民党军大举围攻中原解放区，全面内战爆发。"
+ },
+ {
+  "month": 6,
+  "idx": 52,
+  "date": "6月26日",
+  "year": 1949,
+  "title": "毛泽东发表《别了，司徒雷登》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "抨击美国对华政策，宣告美国政策失败。"
+ },
+ {
+  "month": 6,
+  "idx": 53,
+  "date": "6月27日",
+  "year": 1945,
+  "title": "波茨坦会议开始",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "杜鲁门、斯大林、丘吉尔在波茨坦举行会议。"
+ },
+ {
+  "month": 6,
+  "idx": 59,
+  "date": "6月28日",
+  "year": 1949,
+  "title": "毛泽东发表《为什么要讨论白皮书》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "进一步批判美国对华政策。"
+ },
+ {
+  "month": 6,
+  "idx": 60,
+  "date": "6月29日",
+  "year": 1945,
+  "title": "波茨坦会议进行中",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "三大国继续讨论战后安排。"
+ },
+ {
+  "month": 6,
+  "idx": 62,
+  "date": "6月30日",
+  "year": 1949,
+  "title": "毛泽东发表《论人民民主专政》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "系统阐述人民民主专政的理论。"
+ },
+ {
+  "month": 6,
+  "idx": 63,
+  "date": "6月30日",
+  "year": 1941,
+  "title": "苏德战争全面展开",
+  "category": "war",
+  "nature": "negative",
+  "desc": "苏联全线抵抗德军进攻，卫国战争全面展开。"
+ },
+ {
+  "month": 6,
+  "idx": 65,
+  "date": "6月30日",
+  "year": 1947,
+  "title": "刘邓大军挺进大别山",
+  "category": "war",
+  "nature": "positive",
+  "desc": "刘伯承、邓小平率晋冀鲁豫野战军主力强渡黄河，挺进大别山。"
+ },
+ {
+  "month": 7,
+  "idx": 5,
+  "date": "7月2日",
+  "year": 1949,
+  "title": "中华全国文学艺术工作者代表大会开幕",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "新中国文艺工作者的第一次盛会。"
+ },
+ {
+  "month": 7,
+  "idx": 6,
+  "date": "7月3日",
+  "year": 1949,
+  "title": "毛泽东接见文艺界代表",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "鼓励文艺工作者为人民服务。"
+ },
+ {
+  "month": 7,
+  "idx": 7,
+  "date": "7月3日",
+  "year": 1943,
+  "title": "库尔斯克战役开始",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "二战最大规模坦克战库尔斯克战役爆发。"
+ },
+ {
+  "month": 7,
+  "idx": 8,
+  "date": "7月4日",
+  "year": 1949,
+  "title": "刘少奇访苏",
+  "category": "political",
+  "nature": "positive",
+  "desc": "就新中国建设争取苏联援助。"
+ },
+ {
+  "month": 7,
+  "idx": 9,
+  "date": "7月5日",
+  "year": 1943,
+  "title": "库尔斯克战役激烈",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏德两军在库尔斯克突出部激烈交战。"
+ },
+ {
+  "month": 7,
+  "idx": 10,
+  "date": "7月5日",
+  "year": 1949,
+  "title": "新政协筹备会召开第二次会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "讨论《共同纲领》草案。"
+ },
+ {
+  "month": 7,
+  "idx": 15,
+  "date": "7月8日",
+  "year": 1943,
+  "title": "库尔斯克战役转折",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏军转入反攻，德军进攻被粉碎。"
+ },
+ {
+  "month": 7,
+  "idx": 16,
+  "date": "7月8日",
+  "year": 1949,
+  "title": "中共中央发布《关于保护文物古迹的指示》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "保护历史文化遗产。"
+ },
+ {
+  "month": 7,
+  "idx": 18,
+  "date": "7月9日",
+  "year": 1943,
+  "title": "西西里岛登陆",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "盟军在西西里岛登陆。"
+ },
+ {
+  "month": 7,
+  "idx": 19,
+  "date": "7月9日",
+  "year": 1949,
+  "title": "毛泽东发表《论人民民主专政》讨论稿",
+  "category": "political",
+  "nature": "positive",
+  "desc": "为建国理论做准备。"
+ },
+ {
+  "month": 7,
+  "idx": 21,
+  "date": "7月10日",
+  "year": 1949,
+  "title": "中共中央发布《关于发展农业生产合作社的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "引导农民走合作化道路。"
+ },
+ {
+  "month": 7,
+  "idx": 22,
+  "date": "7月10日",
+  "year": 1943,
+  "title": "库尔斯克战役结束",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军取得库尔斯克战役决定性胜利。"
+ },
+ {
+  "month": 7,
+  "idx": 23,
+  "date": "7月11日",
+  "year": 1943,
+  "title": "意大利法西斯倒台",
+  "category": "political",
+  "nature": "positive",
+  "desc": "意大利国王解除墨索里尼职务。"
+ },
+ {
+  "month": 7,
+  "idx": 24,
+  "date": "7月11日",
+  "year": 1946,
+  "title": "李公朴遇难",
+  "category": "person",
+  "nature": "negative",
+  "desc": "民主战士李公朴在昆明被国民党特务暗杀；闻一多拍案而起，四天后亦遭暗杀。"
+ },
+ {
+  "month": 7,
+  "idx": 25,
+  "date": "7月12日",
+  "year": 1949,
+  "title": "中华全国自然科学工作者代表会议筹备会",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "团结科技工作者建设新中国。"
+ },
+ {
+  "month": 7,
+  "idx": 26,
+  "date": "7月12日",
+  "year": 1943,
+  "title": "普洛霍罗夫卡坦克战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "库尔斯克战役最大规模坦克遭遇战。"
+ },
+ {
+  "month": 7,
+  "idx": 28,
+  "date": "7月13日",
+  "year": 1949,
+  "title": "毛泽东发表《‘友谊’还是侵略？》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "批判美国对华文化侵略。"
+ },
+ {
+  "month": 7,
+  "idx": 31,
+  "date": "7月14日",
+  "year": 1949,
+  "title": "中共中央发布《关于节省开支的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "厉行节约，克服财政困难。"
+ },
+ {
+  "month": 7,
+  "idx": 35,
+  "date": "7月15日",
+  "year": 1943,
+  "title": "意大利停战谈判",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "意大利与盟军秘密谈判停战。"
+ },
+ {
+  "month": 7,
+  "idx": 38,
+  "date": "7月16日",
+  "year": 1945,
+  "title": "波茨坦会议进行",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "三大国继续在波茨坦举行会议。"
+ },
+ {
+  "month": 7,
+  "idx": 39,
+  "date": "7月16日",
+  "year": 1949,
+  "title": "毛泽东发表《唯心历史观的破产》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "批驳艾奇逊的历史观。"
+ },
+ {
+  "month": 7,
+  "idx": 40,
+  "date": "7月17日",
+  "year": 1945,
+  "title": "波茨坦宣言",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "美英苏发表波茨坦宣言，要求日本投降。"
+ },
+ {
+  "month": 7,
+  "idx": 42,
+  "date": "7月18日",
+  "year": 1949,
+  "title": "中共中央发布《关于学习〈论人民民主专政〉的通知》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "组织全党学习建国理论。"
+ },
+ {
+  "month": 7,
+  "idx": 43,
+  "date": "7月19日",
+  "year": 1944,
+  "title": "法国抵抗运动",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "法国抵抗力量配合盟军诺曼底登陆。"
+ },
+ {
+  "month": 7,
+  "idx": 44,
+  "date": "7月19日",
+  "year": 1949,
+  "title": "中华全国民主妇女联合会成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "统一领导全国妇女运动。"
+ },
+ {
+  "month": 7,
+  "idx": 45,
+  "date": "7月20日",
+  "year": 1944,
+  "title": "德国刺杀希特勒事件",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "德国军官密谋刺杀希特勒，行动失败。"
+ },
+ {
+  "month": 7,
+  "idx": 46,
+  "date": "7月20日",
+  "year": 1949,
+  "title": "中共中央发布《关于处理地主土地的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "规范土地改革中地主土地处置。"
+ },
+ {
+  "month": 7,
+  "idx": 49,
+  "date": "7月21日",
+  "year": 1949,
+  "title": "毛泽东发表《反对美国对台湾的侵略》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "表明中国捍卫领土完整的决心。"
+ },
+ {
+  "month": 7,
+  "idx": 50,
+  "date": "7月22日",
+  "year": 1944,
+  "title": "波兰起义被镇压",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军残酷镇压华沙起义。"
+ },
+ {
+  "month": 7,
+  "idx": 52,
+  "date": "7月22日",
+  "year": 1949,
+  "title": "中华全国学生联合会成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "团结全国学生参加新中国建设。"
+ },
+ {
+  "month": 7,
+  "idx": 56,
+  "date": "7月24日",
+  "year": 1945,
+  "title": "波茨坦会议结束",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "波茨坦会议闭幕，发表公报。"
+ },
+ {
+  "month": 7,
+  "idx": 57,
+  "date": "7月24日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区城市工作指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "规范新解放区城市接管工作。"
+ },
+ {
+  "month": 7,
+  "idx": 58,
+  "date": "7月25日",
+  "year": 1943,
+  "title": "墨索里尼下台",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "意大利国王逮捕墨索里尼。"
+ },
+ {
+  "month": 7,
+  "idx": 59,
+  "date": "7月25日",
+  "year": 1949,
+  "title": "毛泽东发表《我们一定要解放台湾》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "提出解放台湾的历史任务。"
+ },
+ {
+  "month": 7,
+  "idx": 62,
+  "date": "7月26日",
+  "year": 1949,
+  "title": "中华全国总工会工作会议召开",
+  "category": "political",
+  "nature": "positive",
+  "desc": "部署工人阶级参加经济建设。"
+ },
+ {
+  "month": 7,
+  "idx": 64,
+  "date": "7月28日",
+  "year": 1949,
+  "title": "中共中央发布《关于恢复和发展生产的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "推动工业生产恢复。"
+ },
+ {
+  "month": 7,
+  "idx": 65,
+  "date": "7月29日",
+  "year": 1949,
+  "title": "毛泽东接见全国工会代表",
+  "category": "political",
+  "nature": "positive",
+  "desc": "强调工人阶级领导作用。"
+ },
+ {
+  "month": 7,
+  "idx": 66,
+  "date": "7月30日",
+  "year": 1949,
+  "title": "中共中央发布《关于建立全国性青年组织的决定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "筹备成立全国青年联合会。"
+ },
+ {
+  "month": 8,
+  "idx": 2,
+  "date": "8月1日",
+  "year": 1949,
+  "title": "中国人民解放军建军节",
+  "category": "political",
+  "nature": "positive",
+  "desc": "纪念八一南昌起义，确定8月1日为中国人民解放军建军节。"
+ },
+ {
+  "month": 8,
+  "idx": 4,
+  "date": "8月1日",
+  "year": 1944,
+  "title": "华沙起义",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "波兰地下军发动华沙起义，坚持63天后被德军镇压，城市几乎被夷为平地。"
+ },
+ {
+  "month": 8,
+  "idx": 6,
+  "date": "8月2日",
+  "year": 1945,
+  "title": "波茨坦会议最后一天",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "波茨坦会议正式闭幕。"
+ },
+ {
+  "month": 8,
+  "idx": 8,
+  "date": "8月3日",
+  "year": 1949,
+  "title": "毛泽东接见民主党派代表",
+  "category": "political",
+  "nature": "positive",
+  "desc": "共商建国大计。"
+ },
+ {
+  "month": 8,
+  "idx": 10,
+  "date": "8月4日",
+  "year": 1949,
+  "title": "湖南和平解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "程潜、陈明仁起义，湖南和平解放。"
+ },
+ {
+  "month": 8,
+  "idx": 12,
+  "date": "8月6日",
+  "year": 1945,
+  "title": "广岛原子弹爆炸",
+  "category": "war",
+  "nature": "negative",
+  "desc": "美国在日本广岛投下原子弹。"
+ },
+ {
+  "month": 8,
+  "idx": 14,
+  "date": "8月7日",
+  "year": 1945,
+  "title": "苏联对日宣战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏联正式对日宣战，出兵中国东北。"
+ },
+ {
+  "month": 8,
+  "idx": 15,
+  "date": "8月7日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区征粮工作的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "规范征粮政策，减轻农民负担。"
+ },
+ {
+  "month": 8,
+  "idx": 16,
+  "date": "8月8日",
+  "year": 1945,
+  "title": "苏联进攻关东军",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军对日本关东军发起进攻。"
+ },
+ {
+  "month": 8,
+  "idx": 18,
+  "date": "8月9日",
+  "year": 1945,
+  "title": "长崎原子弹爆炸",
+  "category": "war",
+  "nature": "negative",
+  "desc": "美国在日本长崎投下第二颗原子弹。"
+ },
+ {
+  "month": 8,
+  "idx": 19,
+  "date": "8月9日",
+  "year": 1945,
+  "title": "毛泽东发表《对日寇的最后一战》声明",
+  "category": "war",
+  "nature": "positive",
+  "desc": "号召中国人民的一切抗日力量举行全国规模反攻，对一切不愿投降的侵略者实行广泛进攻。"
+ },
+ {
+  "month": 8,
+  "idx": 20,
+  "date": "8月10日",
+  "year": 1945,
+  "title": "日本表示投降",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "日本政府表示接受投降条件。"
+ },
+ {
+  "month": 8,
+  "idx": 22,
+  "date": "8月11日",
+  "year": 1945,
+  "title": "苏军进军中国东北",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "苏联红军全面进攻日本关东军。"
+ },
+ {
+  "month": 8,
+  "idx": 23,
+  "date": "8月11日",
+  "year": 1945,
+  "title": "朱德命令八路军新四军全面反攻",
+  "category": "war",
+  "nature": "positive",
+  "desc": "向日伪军发起全面进攻。"
+ },
+ {
+  "month": 8,
+  "idx": 24,
+  "date": "8月12日",
+  "year": 1949,
+  "title": "中共中央发布《关于恢复学校教育的指示》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "尽快恢复学校正常教学秩序。"
+ },
+ {
+  "month": 8,
+  "idx": 25,
+  "date": "8月13日",
+  "year": 1945,
+  "title": "朝鲜半岛光复",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "朝鲜半岛从日本殖民统治下获得解放。"
+ },
+ {
+  "month": 8,
+  "idx": 26,
+  "date": "8月13日",
+  "year": 1945,
+  "title": "八路军解放张家口",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华北重要城市解放。"
+ },
+ {
+  "month": 8,
+  "idx": 28,
+  "date": "8月14日",
+  "year": 1945,
+  "title": "日本正式投降",
+  "category": "war",
+  "nature": "positive",
+  "desc": "日本正式签署投降书，二战结束。"
+ },
+ {
+  "month": 8,
+  "idx": 29,
+  "date": "8月15日",
+  "year": 1945,
+  "title": "日本宣布投降",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "日本宣布无条件投降，第二次世界大战结束。",
+  "think": "胜利来之不易——今天我们如何理解\"铭记历史、珍爱和平\"？"
+ },
+ {
+  "month": 8,
+  "idx": 32,
+  "date": "8月16日",
+  "year": 1945,
+  "title": "东南亚各国独立",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "东南亚各国纷纷摆脱殖民统治宣告独立。"
+ },
+ {
+  "month": 8,
+  "idx": 34,
+  "date": "8月17日",
+  "year": 1945,
+  "title": "印度尼西亚独立",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "印度尼西亚宣布独立。"
+ },
+ {
+  "month": 8,
+  "idx": 36,
+  "date": "8月18日",
+  "year": 1944,
+  "title": "台尔曼就义",
+  "category": "person",
+  "nature": "negative",
+  "desc": "无产阶级革命家、德国共产党领袖台尔曼在布痕瓦尔德集中营被纳粹德军杀害。"
+ },
+ {
+  "month": 8,
+  "idx": 37,
+  "date": "8月18日",
+  "year": 1945,
+  "title": "越南八月革命",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "越南爆发八月革命，宣布独立。"
+ },
+ {
+  "month": 8,
+  "idx": 40,
+  "date": "8月19日",
+  "year": 1945,
+  "title": "胡志明宣布独立",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "胡志明在河内宣布越南独立。"
+ },
+ {
+  "month": 8,
+  "idx": 41,
+  "date": "8月20日",
+  "year": 1940,
+  "title": "托洛茨基遇刺身亡",
+  "category": "person",
+  "nature": "positive",
+  "desc": "托洛茨基在墨西哥寓所被刺客用冰镐重创，次日不治身亡。"
+ },
+ {
+  "month": 8,
+  "idx": 42,
+  "date": "8月20日",
+  "year": 1940,
+  "title": "百团大战开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "八路军在华北敌后发动百团大战。"
+ },
+ {
+  "month": 8,
+  "idx": 43,
+  "date": "8月20日",
+  "year": 1946,
+  "title": "沙家店战役",
+  "category": "war",
+  "nature": "positive",
+  "desc": "西北野战军在沙家店歼灭国民党军整编第三十六师，扭转西北战局。"
+ },
+ {
+  "month": 8,
+  "idx": 48,
+  "date": "8月24日",
+  "year": 1944,
+  "title": "巴黎解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "盟军解放法国首都巴黎。"
+ },
+ {
+  "month": 8,
+  "idx": 50,
+  "date": "8月25日",
+  "year": 1944,
+  "title": "戴高乐进入巴黎",
+  "category": "political",
+  "nature": "positive",
+  "desc": "戴高乐率自由法国军队进入巴黎。"
+ },
+ {
+  "month": 8,
+  "idx": 52,
+  "date": "8月27日",
+  "year": 1947,
+  "title": "刘邓大军进入大别山",
+  "category": "war",
+  "nature": "positive",
+  "desc": "刘伯承、邓小平率部胜利到达大别山，战略进攻开始。"
+ },
+ {
+  "month": 8,
+  "idx": 53,
+  "date": "8月29日",
+  "year": 1944,
+  "title": "斯洛伐克民族起义爆发",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "斯洛伐克共产党领导的反法西斯武装起义。"
+ },
+ {
+  "month": 9,
+  "idx": 3,
+  "date": "9月2日",
+  "year": 1945,
+  "title": "日本正式签署投降书",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "日本在东京湾密苏里号战列舰上签署投降书。"
+ },
+ {
+  "month": 9,
+  "idx": 6,
+  "date": "9月3日",
+  "year": 1945,
+  "title": "抗日战争胜利纪念日",
+  "category": "war",
+  "nature": "positive",
+  "desc": "中国人民抗日战争暨世界反法西斯战争取得最终胜利，中华民族浴火重生。",
+  "think": "十四年浴血抗战，胜利来之不易——我们今天如何理解\"铭记历史、珍爱和平\"？"
+ },
+ {
+  "month": 9,
+  "idx": 9,
+  "date": "9月4日",
+  "year": 1945,
+  "title": "日本开始移交权力",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "日本天皇命令政府接受投降。"
+ },
+ {
+  "month": 9,
+  "idx": 10,
+  "date": "9月4日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区剿匪工作的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "清剿土匪，巩固新生政权。"
+ },
+ {
+  "month": 9,
+  "idx": 12,
+  "date": "9月5日",
+  "year": 1949,
+  "title": "西宁解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军解放青海省会西宁。"
+ },
+ {
+  "month": 9,
+  "idx": 14,
+  "date": "9月6日",
+  "year": 1949,
+  "title": "中共中央发布《关于保护民族工商业的补充指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "进一步明确保护私营工商业政策。"
+ },
+ {
+  "month": 9,
+  "idx": 16,
+  "date": "9月7日",
+  "year": 1949,
+  "title": "周恩来作《关于人民政协的几个问题》报告",
+  "category": "political",
+  "nature": "positive",
+  "desc": "阐述新政协的性质和任务。"
+ },
+ {
+  "month": 9,
+  "idx": 19,
+  "date": "9月8日",
+  "year": 1941,
+  "title": "德军包围列宁格勒",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军开始包围苏联列宁格勒。"
+ },
+ {
+  "month": 9,
+  "idx": 22,
+  "date": "9月9日",
+  "year": 1945,
+  "title": "朝鲜半岛分裂",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "苏美在朝鲜半岛划分受降区。"
+ },
+ {
+  "month": 9,
+  "idx": 24,
+  "date": "9月10日",
+  "year": 1944,
+  "title": "保加利亚退出轴心国",
+  "category": "political",
+  "nature": "positive",
+  "desc": "保加利亚退出轴心国，对德宣战。"
+ },
+ {
+  "month": 9,
+  "idx": 26,
+  "date": "9月11日",
+  "year": 1943,
+  "title": "意大利无条件投降",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "意大利无条件投降盟军。"
+ },
+ {
+  "month": 9,
+  "idx": 27,
+  "date": "9月11日",
+  "year": 1949,
+  "title": "中共中央发布《关于稳定物价的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "打击投机倒把，稳定市场。"
+ },
+ {
+  "month": 9,
+  "idx": 28,
+  "date": "9月12日",
+  "year": 1949,
+  "title": "银川解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军解放宁夏省会银川。"
+ },
+ {
+  "month": 9,
+  "idx": 29,
+  "date": "9月12日",
+  "year": 1948,
+  "title": "辽沈战役开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "东北野战军发起辽沈战役，解放战争战略决战三大战役首战打响。"
+ },
+ {
+  "month": 9,
+  "idx": 32,
+  "date": "9月14日",
+  "year": 1943,
+  "title": "意大利签署停战协议",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "意大利签署停战协议，退出战争。"
+ },
+ {
+  "month": 9,
+  "idx": 33,
+  "date": "9月14日",
+  "year": 1949,
+  "title": "中共中央发布《关于发展党的组织的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "在工人、农民中发展党员。"
+ },
+ {
+  "month": 9,
+  "idx": 35,
+  "date": "9月15日",
+  "year": 1949,
+  "title": "毛泽东发表《中国人民站起来了》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "在新政协筹备会上发表著名讲话。"
+ },
+ {
+  "month": 9,
+  "idx": 36,
+  "date": "9月15日",
+  "year": 1945,
+  "title": "越南抗法战争开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "越南人民开始抗法战争。"
+ },
+ {
+  "month": 9,
+  "idx": 38,
+  "date": "9月16日",
+  "year": 1945,
+  "title": "胡志明发出号召",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "胡志明号召越南人民争取民族独立。"
+ },
+ {
+  "month": 9,
+  "idx": 39,
+  "date": "9月16日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区土地改革的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "部署新解放区土改工作。"
+ },
+ {
+  "month": 9,
+  "idx": 40,
+  "date": "9月17日",
+  "year": 1941,
+  "title": "德军进攻基辅",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军中央集团军群进攻苏联基辅。"
+ },
+ {
+  "month": 9,
+  "idx": 41,
+  "date": "9月17日",
+  "year": 1949,
+  "title": "新政协筹备会举行第二次全体会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "通过《中国人民政治协商会议共同纲领》草案。"
+ },
+ {
+  "month": 9,
+  "idx": 44,
+  "date": "9月19日",
+  "year": 1949,
+  "title": "毛泽东发表《论人民民主专政》正式发表",
+  "category": "political",
+  "nature": "positive",
+  "desc": "系统阐述人民民主专政理论。"
+ },
+ {
+  "month": 9,
+  "idx": 45,
+  "date": "9月19日",
+  "year": 1949,
+  "title": "绥远和平解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "董其武率部起义，绥远和平解放，\"绥远方式\"取得成功。"
+ },
+ {
+  "month": 9,
+  "idx": 47,
+  "date": "9月20日",
+  "year": 1945,
+  "title": "东南亚民族解放",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "东南亚各国民族解放运动继续发展。"
+ },
+ {
+  "month": 9,
+  "idx": 52,
+  "date": "9月23日",
+  "year": 1945,
+  "title": "盟军占领日本",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "盟军开始占领日本本土。"
+ },
+ {
+  "month": 9,
+  "idx": 68,
+  "date": "9月29日",
+  "year": 1944,
+  "title": "荷兰被盟军解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "荷兰从德国占领下获得解放。"
+ },
+ {
+  "month": 9,
+  "idx": 69,
+  "date": "9月30日",
+  "year": 1945,
+  "title": "东南亚民族独立运动",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "东南亚各国独立运动持续高涨。"
+ },
+ {
+  "month": 10,
+  "idx": 0,
+  "date": "10月1日",
+  "year": 1949,
+  "title": "中华人民共和国成立",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "毛泽东在天安门城楼庄严宣告新中国成立。",
+  "think": "\"中国人民从此站起来了\"——这一天为什么超越了政权更替本身？"
+ },
+ {
+  "month": 10,
+  "idx": 5,
+  "date": "10月2日",
+  "year": 1949,
+  "title": "苏联承认新中国",
+  "category": "political",
+  "nature": "positive",
+  "desc": "苏联成为第一个承认中华人民共和国的国家。"
+ },
+ {
+  "month": 10,
+  "idx": 6,
+  "date": "10月2日",
+  "year": 1949,
+  "title": "新中国成立庆祝",
+  "category": "political",
+  "nature": "positive",
+  "desc": "全国人民庆祝中华人民共和国成立。"
+ },
+ {
+  "month": 10,
+  "idx": 9,
+  "date": "10月5日",
+  "year": 1949,
+  "title": "新中国建设开始",
+  "category": "political",
+  "nature": "positive",
+  "desc": "新中国开始社会主义建设。"
+ },
+ {
+  "month": 10,
+  "idx": 11,
+  "date": "10月6日",
+  "year": 1945,
+  "title": "朝鲜半岛局势",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "苏美在朝鲜半岛的对立加剧。"
+ },
+ {
+  "month": 10,
+  "idx": 12,
+  "date": "10月6日",
+  "year": 1949,
+  "title": "中国与保加利亚建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "新中国与社会主义国家建交。"
+ },
+ {
+  "month": 10,
+  "idx": 14,
+  "date": "10月7日",
+  "year": 1949,
+  "title": "厦门解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军攻克厦门。"
+ },
+ {
+  "month": 10,
+  "idx": 15,
+  "date": "10月7日",
+  "year": 1949,
+  "title": "德意志民主共和国成立",
+  "category": "revolution",
+  "nature": "positive",
+  "desc": "德国苏占区召开人民议会，宣布成立德意志民主共和国，德国正式分裂为两个国家。"
+ },
+ {
+  "month": 10,
+  "idx": 16,
+  "date": "10月8日",
+  "year": 1949,
+  "title": "中国与罗马尼亚建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "进一步扩大外交承认。"
+ },
+ {
+  "month": 10,
+  "idx": 19,
+  "date": "10月9日",
+  "year": 1949,
+  "title": "中国人民政治协商会议第一届全国委员会第一次会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "选举毛泽东为政协全国委员会主席。"
+ },
+ {
+  "month": 10,
+  "idx": 22,
+  "date": "10月10日",
+  "year": 1949,
+  "title": "中国与匈牙利建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中匈正式建立外交关系。"
+ },
+ {
+  "month": 10,
+  "idx": 23,
+  "date": "10月10日",
+  "year": 1947,
+  "title": "《中国土地法大纲》公布",
+  "category": "political",
+  "nature": "positive",
+  "desc": "明确规定废除封建性及半封建性剥削的土地制度，解放区土地改革深入发展。"
+ },
+ {
+  "month": 10,
+  "idx": 24,
+  "date": "10月11日",
+  "year": 1949,
+  "title": "中国与捷克斯洛伐克建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "加强中捷友好合作。"
+ },
+ {
+  "month": 10,
+  "idx": 25,
+  "date": "10月12日",
+  "year": 1949,
+  "title": "中国与波兰建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中波正式建交。"
+ },
+ {
+  "month": 10,
+  "idx": 26,
+  "date": "10月12日",
+  "year": 1945,
+  "title": "美国占领日本",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "美军占领日本，开始战后改造。"
+ },
+ {
+  "month": 10,
+  "idx": 29,
+  "date": "10月13日",
+  "year": 1944,
+  "title": "雅典解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "希腊首都雅典从德国占领下获得解放。"
+ },
+ {
+  "month": 10,
+  "idx": 30,
+  "date": "10月13日",
+  "year": 1949,
+  "title": "中共中央发布《关于组织全党的学习运动的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "组织干部学习马列主义、毛泽东思想。"
+ },
+ {
+  "month": 10,
+  "idx": 31,
+  "date": "10月14日",
+  "year": 1946,
+  "title": "纽伦堡判决",
+  "category": "political",
+  "nature": "positive",
+  "desc": "纽伦堡法庭判处纳粹战犯。"
+ },
+ {
+  "month": 10,
+  "idx": 32,
+  "date": "10月14日",
+  "year": 1949,
+  "title": "广州解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华南最大城市广州解放。"
+ },
+ {
+  "month": 10,
+  "idx": 35,
+  "date": "10月15日",
+  "year": 1946,
+  "title": "纽伦堡战犯处决",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "纽伦堡审判中的纳粹战犯被处决。"
+ },
+ {
+  "month": 10,
+  "idx": 38,
+  "date": "10月16日",
+  "year": 1949,
+  "title": "中国与蒙古人民共和国建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中蒙正式建交。"
+ },
+ {
+  "month": 10,
+  "idx": 43,
+  "date": "10月17日",
+  "year": 1945,
+  "title": "越南抗法战争继续",
+  "category": "war",
+  "nature": "positive",
+  "desc": "越南人民继续进行抗法斗争。"
+ },
+ {
+  "month": 10,
+  "idx": 44,
+  "date": "10月17日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区政权建设的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "规范新解放区政权建设。"
+ },
+ {
+  "month": 10,
+  "idx": 45,
+  "date": "10月18日",
+  "year": 1945,
+  "title": "东京审判开始",
+  "category": "political",
+  "nature": "positive",
+  "desc": "远东国际军事法庭开始审判日本战犯。"
+ },
+ {
+  "month": 10,
+  "idx": 46,
+  "date": "10月18日",
+  "year": 1949,
+  "title": "中国驻苏联大使王稼祥赴任",
+  "category": "political",
+  "nature": "positive",
+  "desc": "新中国首位驻外大使。"
+ },
+ {
+  "month": 10,
+  "idx": 50,
+  "date": "10月20日",
+  "year": 1945,
+  "title": "阿根廷庇隆政府",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "庇隆在阿根廷建立政权。"
+ },
+ {
+  "month": 10,
+  "idx": 51,
+  "date": "10月20日",
+  "year": 1949,
+  "title": "中国人民解放军空军成立",
+  "category": "political",
+  "nature": "positive",
+  "desc": "空军领导机构成立。"
+ },
+ {
+  "month": 10,
+  "idx": 57,
+  "date": "10月21日",
+  "year": 1945,
+  "title": "法国通过宪法",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "法兰西第四共和国宪法通过。"
+ },
+ {
+  "month": 10,
+  "idx": 59,
+  "date": "10月22日",
+  "year": 1945,
+  "title": "越南临时政府",
+  "category": "political",
+  "nature": "positive",
+  "desc": "越南民主共和国临时政府成立。"
+ },
+ {
+  "month": 10,
+  "idx": 62,
+  "date": "10月24日",
+  "year": 1949,
+  "title": "中国与德意志民主共和国建交",
+  "category": "political",
+  "nature": "positive",
+  "desc": "与东德正式建交。"
+ },
+ {
+  "month": 10,
+  "idx": 63,
+  "date": "10月24日",
+  "year": 1945,
+  "title": "联合国成立",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "《联合国宪章》正式生效，联合国宣告成立，中国成为安理会常任理事国。"
+ },
+ {
+  "month": 10,
+  "idx": 64,
+  "date": "10月25日",
+  "year": 1945,
+  "title": "台湾光复",
+  "category": "war",
+  "nature": "positive",
+  "desc": "台湾从日本殖民统治下回归中国。"
+ },
+ {
+  "month": 10,
+  "idx": 67,
+  "date": "10月26日",
+  "year": 1949,
+  "title": "中共中央发布《关于稳定金融物价的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "打击银元投机，稳定人民币币值。"
+ },
+ {
+  "month": 10,
+  "idx": 70,
+  "date": "10月27日",
+  "year": 1947,
+  "title": "中共中央转战陕北结束",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中共中央机关由陕北渡过黄河到达西柏坡。"
+ },
+ {
+  "month": 10,
+  "idx": 72,
+  "date": "10月28日",
+  "year": 1944,
+  "title": "希腊解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "希腊全国从德国占领下获得解放。"
+ },
+ {
+  "month": 10,
+  "idx": 73,
+  "date": "10月29日",
+  "year": 1945,
+  "title": "东京审判进行",
+  "category": "political",
+  "nature": "positive",
+  "desc": "远东国际军事法庭继续审判日本战犯。"
+ },
+ {
+  "month": 11,
+  "idx": 2,
+  "date": "11月1日",
+  "year": 1948,
+  "title": "中央军委发出《关于统一全军组织及部队番号的规定》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中央军委统一全军组织编制和番号，为正规化建设奠定基础。"
+ },
+ {
+  "month": 11,
+  "idx": 3,
+  "date": "11月1日",
+  "year": 1949,
+  "title": "中国科学院成立",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "新中国最高学术机构在接收旧中国中央研究院等机构基础上成立。"
+ },
+ {
+  "month": 11,
+  "idx": 5,
+  "date": "11月2日",
+  "year": 1949,
+  "title": "中共中央发布《关于发行人民胜利折实公债的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "发行公债，弥补财政赤字。"
+ },
+ {
+  "month": 11,
+  "idx": 8,
+  "date": "11月4日",
+  "year": 1942,
+  "title": "苏德战争转折",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军在多条战线转入反攻。"
+ },
+ {
+  "month": 11,
+  "idx": 14,
+  "date": "11月6日",
+  "year": 1948,
+  "title": "淮海战役开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "华东、中原野战军发起淮海战役，歼敌55万余人。"
+ },
+ {
+  "month": 11,
+  "idx": 17,
+  "date": "11月7日",
+  "year": 1949,
+  "title": "中国青年团一大召开",
+  "category": "political",
+  "nature": "positive",
+  "desc": "新民主主义青年团第一次全国代表大会召开。"
+ },
+ {
+  "month": 11,
+  "idx": 24,
+  "date": "11月9日",
+  "year": 1949,
+  "title": "云南和平解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "卢汉起义，云南和平解放。"
+ },
+ {
+  "month": 11,
+  "idx": 28,
+  "date": "11月10日",
+  "year": 1949,
+  "title": "中央人民政府委员会第八次会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "讨论并通过《中华人民共和国惩治反革命条例》草案。"
+ },
+ {
+  "month": 11,
+  "idx": 32,
+  "date": "11月12日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区冬学运动的指示》",
+  "category": "culture",
+  "nature": "positive",
+  "desc": "开展扫盲运动，提高农民文化水平。"
+ },
+ {
+  "month": 11,
+  "idx": 38,
+  "date": "11月16日",
+  "year": 1945,
+  "title": "日本战俘处理",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "盟国开始处理日本战俘问题。"
+ },
+ {
+  "month": 11,
+  "idx": 39,
+  "date": "11月16日",
+  "year": 1949,
+  "title": "亚洲澳洲工会会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "亚澳工会会议在北京开幕，新中国登上国际工运舞台。"
+ },
+ {
+  "month": 11,
+  "idx": 41,
+  "date": "11月20日",
+  "year": 1945,
+  "title": "纽伦堡审判",
+  "category": "political",
+  "nature": "positive",
+  "desc": "纳粹战犯在纽伦堡受审，正义得到伸张。"
+ },
+ {
+  "month": 11,
+  "idx": 42,
+  "date": "11月20日",
+  "year": 1945,
+  "title": "纽伦堡国际军事法庭开庭",
+  "category": "political",
+  "nature": "positive",
+  "desc": "依据1945年8月8日伦敦协定设立的国际军事法庭在纽伦堡开庭，审判纳粹德国主要战犯；起诉书列共谋罪、反和平罪、战争罪、反人类罪四项，1946年10月1日宣判。"
+ },
+ {
+  "month": 11,
+  "idx": 45,
+  "date": "11月22日",
+  "year": 1943,
+  "title": "开罗会议开幕",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "中、美、英三国首脑在开罗举行会议，商讨对日作战与战后安排。"
+ },
+ {
+  "month": 11,
+  "idx": 48,
+  "date": "11月25日",
+  "year": 1947,
+  "title": "印度支那战争",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "法国重新入侵越南，印度支那战争爆发。"
+ },
+ {
+  "month": 11,
+  "idx": 50,
+  "date": "11月26日",
+  "year": 1945,
+  "title": "越南抗法战争",
+  "category": "war",
+  "nature": "positive",
+  "desc": "越南人民开始全面抗法战争。"
+ },
+ {
+  "month": 11,
+  "idx": 51,
+  "date": "11月26日",
+  "year": 1949,
+  "title": "中共中央发布《关于新解放区合作社工作的指示》",
+  "category": "political",
+  "nature": "positive",
+  "desc": "发展供销合作社，服务农民。"
+ },
+ {
+  "month": 11,
+  "idx": 52,
+  "date": "11月27日",
+  "year": 1945,
+  "title": "法越冲突",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "法国军队与越南民主共和国发生冲突。"
+ },
+ {
+  "month": 11,
+  "idx": 54,
+  "date": "11月28日",
+  "year": 1943,
+  "title": "德黑兰会议开幕",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "苏美英三国首脑首次聚首德黑兰，商讨开辟第二战场与战后安排。"
+ },
+ {
+  "month": 11,
+  "idx": 56,
+  "date": "11月29日",
+  "year": 1948,
+  "title": "平津战役开始",
+  "category": "war",
+  "nature": "positive",
+  "desc": "东北野战军和华北军区部队发起平津战役。"
+ },
+ {
+  "month": 11,
+  "idx": 57,
+  "date": "11月29日",
+  "year": 1943,
+  "title": "德黑兰会议闭幕",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "德黑兰会议发表宣言，确定战后安排。"
+ },
+ {
+  "month": 11,
+  "idx": 59,
+  "date": "11月30日",
+  "year": 1949,
+  "title": "重庆解放",
+  "category": "war",
+  "nature": "positive",
+  "desc": "人民解放军解放西南重镇重庆，国民党政权在大陆的统治加速崩溃。"
+ },
+ {
+  "month": 12,
+  "idx": 2,
+  "date": "12月1日",
+  "year": 1943,
+  "title": "《开罗宣言》发表",
+  "category": "political",
+  "nature": "positive",
+  "desc": "中美英三国发表开罗宣言，明确规定日本所窃取的中国领土必须归还中国。"
+ },
+ {
+  "month": 12,
+  "idx": 3,
+  "date": "12月2日",
+  "year": 1949,
+  "title": "中央人民政府委员会第四次会议",
+  "category": "political",
+  "nature": "positive",
+  "desc": "会议决定每年10月1日为国庆日。"
+ },
+ {
+  "month": 12,
+  "idx": 8,
+  "date": "12月5日",
+  "year": 1941,
+  "title": "苏军反攻莫斯科",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军在莫斯科城下转入反攻，德军败退。"
+ },
+ {
+  "month": 12,
+  "idx": 11,
+  "date": "12月6日",
+  "year": 1941,
+  "title": "英国对日宣战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "英国对日本宣战。"
+ },
+ {
+  "month": 12,
+  "idx": 13,
+  "date": "12月7日",
+  "year": 1941,
+  "title": "太平洋战争爆发",
+  "category": "war",
+  "nature": "negative",
+  "desc": "日本偷袭珍珠港，太平洋战争全面爆发。"
+ },
+ {
+  "month": 12,
+  "idx": 14,
+  "date": "12月8日",
+  "year": 1941,
+  "title": "美国正式参战",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "美国国会通过对日宣战决议。"
+ },
+ {
+  "month": 12,
+  "idx": 17,
+  "date": "12月10日",
+  "year": 1948,
+  "title": "《世界人权宣言》通过",
+  "category": "political",
+  "nature": "positive",
+  "desc": "联合国大会通过《世界人权宣言》，对国际共运人权观产生影响。"
+ },
+ {
+  "month": 12,
+  "idx": 18,
+  "date": "12月11日",
+  "year": 1941,
+  "title": "德意对美宣战",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德国意大利对美国宣战，战争规模进一步扩大。"
+ },
+ {
+  "month": 12,
+  "idx": 26,
+  "date": "12月15日",
+  "year": 1941,
+  "title": "莫斯科战役继续",
+  "category": "war",
+  "nature": "positive",
+  "desc": "苏军继续在莫斯科城下追击德军。"
+ },
+ {
+  "month": 12,
+  "idx": 30,
+  "date": "12月16日",
+  "year": 1949,
+  "title": "毛泽东访苏",
+  "category": "political",
+  "nature": "positive",
+  "desc": "毛泽东率中国代表团访问苏联，签订《中苏友好同盟互助条约》。"
+ },
+ {
+  "month": 12,
+  "idx": 37,
+  "date": "12月19日",
+  "year": 1944,
+  "title": "阿登反击战",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军在阿登地区发动大规模反击。"
+ },
+ {
+  "month": 12,
+  "idx": 40,
+  "date": "12月21日",
+  "year": 1949,
+  "title": "斯大林七十寿辰",
+  "category": "person",
+  "nature": "neutral",
+  "desc": "毛泽东在莫斯科出席斯大林七十寿辰庆祝大会。"
+ },
+ {
+  "month": 12,
+  "idx": 42,
+  "date": "12月21日",
+  "year": 1944,
+  "title": "阿登战役激烈",
+  "category": "war",
+  "nature": "negative",
+  "desc": "德军在阿登地区发动反攻，战斗激烈。"
+ },
+ {
+  "month": 12,
+  "idx": 44,
+  "date": "12月22日",
+  "year": 1944,
+  "title": "阿登战役继续",
+  "category": "war",
+  "nature": "neutral",
+  "desc": "盟军在阿登地区抵抗德军进攻。"
+ },
+ {
+  "month": 12,
+  "idx": 46,
+  "date": "12月23日",
+  "year": 1944,
+  "title": "阿登战役转折",
+  "category": "war",
+  "nature": "positive",
+  "desc": "盟军开始转入反攻，击败德军。"
+ },
+ {
+  "month": 12,
+  "idx": 47,
+  "date": "12月24日",
+  "year": 1944,
+  "title": "阿登战役胶着",
+  "category": "war",
+  "nature": "positive",
+  "desc": "德军在阿登地区的反攻达到顶点后陷入胶着，盟军逐步稳住战线。"
+ },
+ {
+  "month": 12,
+  "idx": 55,
+  "date": "12月29日",
+  "year": 1945,
+  "title": "战后重建开始",
+  "category": "political",
+  "nature": "neutral",
+  "desc": "欧洲各国开始战后重建工作。"
+ }
+]

@@ -1,6 +1,6 @@
 /**
  * 国际共运日历 · 页面逻辑
- * 数据源: data/history-events.js（全局 historyData，641 条史实）
+ * 数据源: data/history-events.js（全局 historyData，822 条史实）
  * 职责: 月份导航 / 分类·时代·搜索三维筛选 / 日期抽屉 / 想一想 / 文献串联 / 随机回眸
  */
 (function () {
@@ -32,7 +32,8 @@
         { id: 'antifascist', label: '反法西斯战争', from: 1937, to: 1945 },
         { id: 'liberation', label: '解放与建国', from: 1946, to: 1956 },
         { id: 'debate', label: '论战与探索', from: 1957, to: 1976 },
-        { id: 'epilogue', label: '剧变与回望', from: 1977, to: 1999 }
+        { id: 'epilogue', label: '剧变与回望', from: 1977, to: 1999 },
+        { id: 'contemporary', label: '新世纪与当代', from: 2000, to: 2026 }
     ];
     const ERA_MAP = {};
     ERAS.forEach(e => { ERA_MAP[e.id] = e; });
