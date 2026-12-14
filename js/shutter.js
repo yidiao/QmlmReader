@@ -269,14 +269,17 @@
         resetAuto();
     }
 
-    // 等待开屏动画结束（2.8s fade delay + 0.6s fade = 3.4s）
+    // 等待开屏动画结束：时长由页面脚本给出（window.__qmlmOpeningMs）
+    // 首页为 1.6s 升起 + 0.5s 淡出 = 2100ms；未定义时退回旧的 3400ms
+    var openMs = (typeof window.__qmlmOpeningMs === 'number') ? window.__qmlmOpeningMs : 3400;
     var opening = document.getElementById('heroOpening');
-    if (opening) {
+    if (opening && openMs > 0) {
         setTimeout(function() {
             if (opening && opening.parentNode) opening.remove();
             showCarousel();
-        }, 3400);
+        }, openMs);
     } else {
+        if (opening && opening.parentNode) opening.remove();
         showCarousel();
     }
 })();

@@ -44,505 +44,259 @@
                 shouldPlay = false;
             }
             root.classList.add(shouldPlay ? 'home-opening-play' : 'home-opening-skip');
+            /* 开屏时长（1.6s 升起 + 0.5s 淡出）交给 shutter.js 读取；skip 时 0 = 立即展示轮播 */
+            window.__qmlmOpeningMs = shouldPlay ? 2100 : 0;
         })();
     </script>
     <link rel="stylesheet" href="../css/home/index.css">
 </head>
-<body>
- <div id="nav-placeholder"></div>
+<body class="home-compact">
+    <div id="nav-placeholder"></div>
 
-    <!-- 右侧悬停导航 -->
-<nav class="home-side-nav" id="homeSideNav">
-    <div class="home-nav-toggle" onclick="toggleHomeSideNav()" title="展开导航"> 快速导航</div>
-    <div class="home-nav-panel">
-        <a href="#historyToday"><span class="nav-icon"></span> 历史上的今天</a>
-<a href="#featuredSection"><span class="nav-icon"></span> 五星必读</a>
-<a href="#mastersPreview"><span class="nav-icon"></span> 革命导师</a>
-<a href="#toolkitPreview"><span class="nav-icon"></span> 工具集</a>
-<a href="#puzzleEntry"><span class="nav-icon"></span> 理论拼图</a>
-<a href="#funCultureSection"><span class="nav-icon"></span> 有趣的文艺</a>
-<a href="#messageBoardSection"><span class="nav-icon"></span> 留言板</a>
-<a href="#changelogSection"><span class="nav-icon"></span> 更新日志</a>
-<div class="home-nav-divider"></div>
-        <a href="#" class="home-back-top" onclick="event.preventDefault();window.scrollTo({top:0,behavior:'smooth'});toggleHomeSideNav();">
-             返回顶部
-        </a>
+    <!-- 开屏动画（1.6s） -->
+    <div class="hero-opening" id="heroOpening">
+        <div class="hero-opening-text">全世界无产者，联合起来！</div>
     </div>
-</nav>
 
     <main class="home-page">
-        <div class="container">
-            <!-- 开屏动画 -->
-            <div class="hero-opening" id="heroOpening">
-                <div class="hero-opening-text">全世界无产者，联合起来！</div>
+
+        <!-- ===== 一屏核心：主视觉 + 三合一信息面板 ===== -->
+        <section class="hc-stage">
+            <div class="hc-visual">
+                <section class="shutter-carousel" id="shutterCarousel" aria-label="精选推荐轮播">
+                    <div class="shutter-container" id="shutterContainer"></div>
+                    <div class="shutter-indicators" id="shutterDots"></div>
+                </section>
             </div>
 
-            <!-- 百叶窗轮播区 -->
-            <section class="shutter-carousel" id="shutterCarousel">
-                <div class="shutter-container" id="shutterContainer"></div>
-                <div class="shutter-indicators" id="shutterDots"></div>
-            </section>
-
-           
-            <!-- 历史上的今天 -->
-            <section class="history-today-section" id="historyToday">
-                <div class="history-card">
-                    <div class="history-card-header">
-                        <div class="history-icon"></div>
-                        <div class="history-title-area">
-                            <h3 class="history-title">历史上的今天</h3>
-                            <span class="history-date" id="todayDate"></span>
-                        </div>
-                        <a href="international/international-calendar.html" class="history-more">完整日历 </a>
+            <aside class="hc-panel" id="hcPanel">
+                <div class="hc-tabs-row">
+                    <div class="hc-tabs" role="tablist" aria-label="今日信息">
+                        <button type="button" class="hc-tab is-active" role="tab" aria-selected="true"
+                                data-tab="quote" id="tabQuote" aria-controls="paneQuote">今日语录</button>
+                        <button type="button" class="hc-tab" role="tab" aria-selected="false"
+                                data-tab="mustread" id="tabMustread" aria-controls="paneMustread">五星必读</button>
                     </div>
-                    <div class="history-events" id="historyEvents">
-                        <div class="history-loading">加载中...</div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 今日语录 -->
-            <div class="daily-quote-container" id="dailyQuote"></div>
-
-            <section class="featured-section" id="featuredSection">
-                <h3 class="section-title">五星必读</h3>
-                <h4>点击标题跳转</h4>
-                <div class="featured-grid" id="wuXingGrid">
-                    <!-- 随机加载中... -->
-                    <div class="ix-i01">
-                        随机加载中...
-                    </div>
-                </div>
-            </section>
-
-            <script>
-                // 五星必读文章数据
-                const wuXingArticles = [
-                    { title: "论持久战", href: "articles/Mao/lun-chi-jiu-zhan.html", meta: "毛泽东 · 1938年5月 · 军事战略", desc: "面对强大的对手，如何在时间维度上规划斗争节奏" },
-                    { title: "实践论", href: "articles/Mao/shi-jian-lun.html", meta: "毛泽东 · 1937年7月 · 哲学基础", desc: "认识与实践的辩证关系，知与行的统一" },
-                    { title: "矛盾论", href: "articles/Mao/mao-dun-lun.html", meta: "毛泽东 · 1937年8月 · 哲学基础", desc: "唯物辩证法的核心，分析矛盾的主次与性质" },
-                    { title: "共产党宣言", href: "articles/Marx/gongchan-dan-yuan.html", meta: "马克思恩格斯 · 1848年 · 政治理论", desc: "全世界无产者，联合起来！" },
-                    { title: "国家与革命", href: "articles/Lenin/guo-jia-yu-ge-ming.html", meta: "列宁 · 1917年 · 政治理论", desc: "国家是阶级统治的工具，无产阶级必须打碎旧的国家机器" },
-                    { title: "怎么办？", href: "articles/Lenin/zen-me-ban.html", meta: "列宁 · 1901年 · 党的建设", desc: "系统批判经济主义，阐述建立新型无产阶级政党的必要性" },
-                    { title: "唯物主义和经验批判主义", href: "articles/Lenin/wei-wu-zhu-yi-he-jing-yan-pi-pan-zhu-yi.html", meta: "列宁 · 1908年 · 哲学基础", desc: "批判马赫主义，阐述辩证唯物主义认识论" }
-                ];
-
-                // Fisher-Yates 洗牌算法
-                function shuffle(array) {
-                    const arr = [...array];
-                    for (let i = arr.length - 1; i > 0; i--) {
-                        const j = Math.floor(Math.random() * (i + 1));
-                        [arr[i], arr[j]] = [arr[j], arr[i]];
-                    }
-                    return arr;
-                }
-
-                // 随机选择3篇
-                const selected = shuffle(wuXingArticles).slice(0, 3);
-
-                // 生成HTML
-                const grid = document.getElementById('wuXingGrid');
-                grid.innerHTML = selected.map(article => `
-                                            <article class="featured-card">
-                                                <span class="priority-badge">五星</span>
-                                                <h4><a href="${article.href}">${article.title}</a></h4>
-                                                <p class="meta">${article.meta}</p>
-                                                <p class="desc">${article.desc}</p>
-                                            </article>
-                                        `).join('');
-            </script>
-
-            <section class="masters-preview" id="mastersPreview">
-                <h3 class="section-title">革命导师</h3>
-                <div class="masters-grid">
-                    <div class="master-card">
-                        <div class="master-avatar">
-                            <img src="../images/masters/marx.jpg"
-                                 class="ix-i02">
-                        </div>
-                        <h4>马克思</h4>
-                        <p>科学社会主义创始人</p>
-                        <a href="masters/marx.html">查看著作 </a>
-                    </div>
-                    <div class="master-card">
-                        <div class="master-avatar">
-                            <img src="../images/masters/enges.jpg"
-                                 class="ix-i03">
-                        </div>
-                        <h4>恩格斯</h4>
-                        <p>马克思的亲密战友</p>
-                        <a href="masters/engels.html">查看著作 </a>
-                    </div>
-
-                    <div class="master-card">
-                        <div class="master-avatar">
-                            <img src="../images/masters/mao.jpg"
-                                 class="ix-i04">
-                        </div>
-                        <h4>毛泽东</h4>
-                        <p>马克思主义中国化开拓者</p>
-                        <a href="masters/mao.html">查看著作 </a>
-                    </div>
-
-
-                    <div class="master-card">
-                        <div class="master-avatar">
-                            <img src="../images/masters/lenin.jpg"
-                                 class="ix-i05">
-                        </div>
-                        <h4>列宁</h4>
-                        <p>马克思主义捍卫和开拓者</p>
-                        <a href="masters/lenin.html">查看著作 </a>
-                    </div>
-                    <div class="master-card">
-                        <div class="master-avatar">
-                            <img src="../images/masters/stalin.jpg"
-                                 class="ix-i06">
-                        </div>
-                        <h4>斯大林</h4>
-                        <p>苏联社会主义建设领导者</p>
-                        <a href="masters/stalin.html">查看著作 </a>
-                    </div>
-
-                </div>
-            </section>
-
-            <section class="toolkit-preview" id="toolkitPreview">
-                <h3 class="section-title">工具集</h3>
-                <div class="tools-grid">
-                    <div class="tool-card">
-                        <h4> 哲学原理</h4>
-                        <p>唯物辩证法认识论历史唯物主义核心概念</p>
-                        <a href="toolkit/toolkit.html#part1">进入学习 </a>
-                    </div>
-                    <div class="tool-card">
-                        <h4> 斗争策略</h4>
-                        <p>化理论为实际行动——革命导师们是如何把道理变成力量的？</p>
-                        <a href="toolkit/toolkit.html#part2">进入学习 </a>
-                    </div>
-                    <div class="tool-card">
-                        <h4> 学习与思考</h4>
-                        <p>分阶段推荐阅读路径，以及如何真正把书读进去</p>
-                        <a href="toolkit/toolkit.html#part3">进入学习 </a>
-                    </div>
-                    <div class="tool-card">
-                        <h4> 见微知著</h4>
-                        <p>透过经典语录，窥见整篇著作的思想内核</p>
-                        <a href="toolkit/toolkit.html#part4">进入学习 </a>
-                    </div>
-                    <div class="tool-card">
-                        <h4> 独立思考</h4>
-                        <p>学会辨别真伪，以正确的态度对待历史与现实</p>
-                        <a href="toolkit/toolkit.html#part5">进入学习 </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 理论拼图入口 -->
-            <section class="puzzle-entry ix-i07" id="puzzleEntry">
-                <div class="ix-i08">
-                    <div class="ix-i09"></div>
-                    <h3 class="ix-i10">马哲理论拼图</h3>
-                    <p class="ix-i11">
-                        经典著作不是孤立的——它们是一个有机整体理论拼图将所有文章定位在马哲体系中，帮助你看清每篇文章的理论坐标与相互联系
-                    </p>
-                    <div class="ix-i12">
-                        <span class="ix-i13">哲学基础</span>
-                        <span class="ix-i14">·</span>
-                        <span class="ix-i15">军事战略</span>
-                        <span class="ix-i16">·</span>
-                        <span class="ix-i17">党的建设</span>
-                        <span class="ix-i18">·</span>
-                        <span class="ix-i19">政治理论</span>
-                        <span class="ix-i20">·</span>
-                        <span class="ix-i21">文化文艺</span>
-                    </div>
-                    <a href="puzzle/puzzle.html" class="ix-i22" onmouseover="this.style.background='#e53e3e'" onmouseout="this.style.background='#c53030'">进入理论拼图 </a>
-                </div>
-            </section>
-
-            <!-- 有趣的文艺的 -->
-            <section class="fun-culture-section ix-i23" id="funCultureSection">
-                <h3 class="section-title"> 有趣的文艺的</h3>
-                <p class="ix-i24">每次刷新随机推荐，发现更多宝藏</p>
-                <div id="funCultureGrid" class="ix-i25">
-                </div>
-                <div class="ix-i26">
-                    <a href="gallery/gallery.html" class="ix-i27">查看全部文艺内容 </a>
+                    <button type="button" class="hc-tab-aux" id="tabHistoryJump"
+                            aria-controls="drawerInfo" aria-expanded="false" title="在右侧信息抽屉中查看">
+                        今日史事 <span aria-hidden="true">↗</span>
+                    </button>
                 </div>
 
-
-
-
-            </section>
-
-            <script>
-                (function () {
-                    var musicData = [
-                        ["国际歌", "../images/icons/music/国际歌.jpg", "gallery/music.html", "革命歌曲", "我们要让歌声传遍全球！"],
-                        ["东方红", "../images/icons/music/东方红.jpg", "gallery/music.html", "革命歌曲", "中国人民对领袖的深情颂歌"],
-                        ["华沙曲", "../images/icons/music/华沙曲.jpg", "gallery/music.html", "革命歌曲", "1905年俄国革命的经典旋律"],
-                        ["义勇军进行曲", "../images/icons/music/三版义勇军进行曲.jpg", "gallery/music.html", "革命歌曲", "中华民族的斗争精神"],
-                        ["牢不可破的联盟", "../images/icons/music/牢不可破的联盟.jpg", "gallery/music.html", "苏联歌曲", "苏维埃共和国联盟的国歌"],
-                        ["歌唱祖国", "../images/icons/music/歌唱祖国.jpg", "gallery/music.html", "革命歌曲", "五星红旗迎风飘扬~"],
-                        ["胜利日", "../images/icons/music/胜利日.jpg", "gallery/music.html", "苏联歌曲", "伟大卫国战争胜利纪念日之歌"],
-                        ["我们走在大路上", "../images/icons/music/我们走在大路上.jpg", "gallery/music.html", "革命歌曲", "意气风发斗志昂扬"],
-                        ["打靶归来", "../images/icons/music/打靶归来.jpg", "gallery/music.html", "革命歌曲", "日落西山红霞飞~"],
-                        ["咱们工人有力量", "../images/icons/music/咱们工人有力量.jpg", "gallery/music.html", "革命歌曲", "劳动阶级的力量之歌"],
-                        ["社会主义好", "../images/icons/music/社会主义好.jpg", "gallery/music.html", "革命歌曲", "社会主义国家人民地位高"],
-                        ["俄罗斯士兵之歌", "../images/icons/music/俄罗斯士兵之歌.jpg", "gallery/music.html", "苏联歌曲", "俄罗斯大地的苍凉与壮美"],
-                        ["最美好的前途", "../images/icons/music/最美好的前途.jpg", "gallery/music.html", "苏联歌曲", "从多瑙河到黑龙江畔"],
-                        ["天亮前说再见\uFF08俄语\uFF09", "../images/icons/music/天亮前说再见\uFF08俄语\uFF09.jpg", "gallery/music.html", "俄语翻唱", "多么贴切保尔柯察金同志"]
-                    ];
-                    var videoData = [
-                        ["大型音乐舞蹈史诗\u300A东方红\u300B", "../images/icons/video/东方红舞台剧.jpg", "gallery/videos.html", "经典影视", "1964年国庆献礼，波澜壮阔的革命史诗"],
-                        ["电影\u300A列宁在十月\u300B", "../images/icons/video/列宁在十月.jpg", "gallery/videos.html", "经典影视", "十月革命的艺术再现"],
-                        ["电影\u300A列宁在1918\u300B", "../images/icons/video/列宁在1918.jpg", "gallery/videos.html", "经典影视", "保卫革命成果的殊死斗争"],
-                        ["\u300A大决战\u300B系列", "../images/icons/video/大决战.jpg", "gallery/videos.html", "经典影视", "解放战争三大战役全景呈现"],
-                        ["\u3010白噪音\u3011跟列宁一起学习", "../images/icons/video/列宁读书.jpg", "gallery/videos.html", "趣味视频", "沉浸式学习氛围，列宁陪你读书"],
-                        ["\u3010补档\u3011坦坦荡荡", "../images/icons/video/坦坦荡荡.jpg", "gallery/videos.html", "趣味视频", "理直气壮，坦坦荡荡"],
-                        ["\u3010雷锋\u3011\u201C光阴啊...\u201D", "../images/icons/video/雷锋.jpg", "gallery/videos.html", "趣味视频", "关于雷锋，让人泪目的剪辑"],
-                        ["社会的本质是弱肉强食？放屁", "../images/icons/video/弱肉强食.jpg", "gallery/videos.html", "视频", "一个有力的回击"],
-                        ["社会主义苏式美学海报", "../images/icons/video/苏式美学.jpg", "gallery/videos.html", "趣味视频", "苏式美学海报展示"],
-                        ["麦子在垄上熟几十个暑和寒", "../images/icons/video/\u201C麦子在垄上熟几十个暑和寒\u201D.jpg", "gallery/videos.html", "趣味视频", "结伴井冈山"],
-                        ["柏林大墙东", "../images/icons/video/柏林大墙东.jpg", "gallery/videos.html", "趣味视频", "历史的必然..."],
-                        ["讲集体化还耍春秋笔法？", "../images/icons/video/集体化正名.jpg", "gallery/videos.html", "正名视频", "为集体化正名"]
-                    ];
-                    var posterData = [
-                        ["开国大典", "../assets/posters/V01-\u7B2C\u4E00\u8F91/046_\u5E74\u4EE3\u4E0D\u8BE6_\u5F00\u56FD\u5927\u5178_\u8463\u5E0C\u6587.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u8463\u5E0C\u6587", "\u4E2D\u534E\u4EBA\u6C11\u5171\u548C\u56FD\u6210\u7ACB\u7684\u6C38\u6052\u77AC\u95F4"],
-                        ["中国人民伟大领袖毛主席", "../assets/posters/V01-\u7B2C\u4E00\u8F91/001_\u5E74\u4EE3\u4E0D\u8BE6_\u4E2D\u56FD\u4EBA\u6C11\u4F1F\u5927\u9886\u8896\u6BDB\u4E3B\u5E2D_\u4FA0\u540D.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B", "\u4EBA\u6C11\u5FC3\u4E2D\u7684\u7EA2\u592A\u9633"],
-                        ["全世界人民大团结", "../assets/posters/V01-\u7B2C\u4E00\u8F91/060_\u5E74\u4EE3\u4E0D\u8BE6_\u5168\u4E16\u754C\u4EBA\u6C11\u56E2\u7ED3\u8D77\u6765\u6253\u5012\u7F8E\u5E1D\u6253\u5012\u82CF\u4FEE\u6253\u5012\u5404\u56FD\u53CD\u52A8\u6D3E_\u4FA0\u540D.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B", "\u56E2\u7ED3\u5C31\u662F\u529B\u91CF"],
-                        ["学习雷锋好榜样", "../assets/posters/V02-\u7B2C\u4E8C\u8F91/029_1965_\u5B66\u4E60\u96F7\u950B\u597D\u699C\u6837_\u8D3A\u53CB\u76F4.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u8D3E\u53CB\u76F4", "\u96F7\u950B\u7CBE\u795E\u6C38\u653E\u5149\u8292"],
-                        ["继承革命传统做红色接班人", "../assets/posters/V02-\u7B2C\u4E8C\u8F91/013_1964_\u7EE7\u627F\u9769\u547D\u4F20\u7EDF\u505A\u7EA2\u8272\u63A5\u73ED\u4EBA_\u676D\u9E23\u65F6.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u676D\u9E23\u65F6", "\u7EA2\u8272\u8840\u8109\u4EE3\u4EE3\u76F8\u4F20"],
-                        ["我们是共产主义接班人", "../assets/posters/V02-\u7B2C\u4E8C\u8F91/039_1965_\u6211\u4EEC\u662F\u5171\u4EA7\u4E3B\u4E49\u63A5\u73ED\u4EBA_\u674E\u4E2D\u8D35.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u674E\u4E2D\u8D35", "\u65F6\u523B\u51C6\u5907\u7740"],
-                        ["雄关漫道真如铁", "../assets/posters/V02-\u7B2C\u4E8C\u8F91/052_1965_\u96C4\u5173\u6F2B\u9053\u771F\u5982\u94C1\u800C\u4ECA\u8FC8\u6B65\u4ECE\u5934\u8D8A_\u5F6D\u5F6C.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u5F6D\u5F6C", "\u957F\u5F81\u7CBE\u795E\u7684\u827A\u672F\u8868\u8FBE"],
-                        ["延安新春", "../assets/posters/V01-\u7B2C\u4E00\u8F91/064_\u5E74\u4EE3\u4E0D\u8BE6_\u5EF6\u5B89\u65B0\u6625_\u9655\u897F\u7701\u7F8E\u672F\u521B\u4F5C\u7EC4.jpg", "gallery/propaganda.html", "\u5BA3\u4F20\u753B \u00B7 \u9655\u897F\u7701\u7F8E\u672F\u521B\u4F5C\u7EC4", "\u9769\u547D\u5723\u5730\u7684\u8282\u65E5\u6C14\u6C1B"]
-                    ];
-
-                    function shuffle(arr) {
-                        var a = arr.slice();
-                        for (var i = a.length - 1; i > 0; i--) {
-                            var j = Math.floor(Math.random() * (i + 1));
-                            var t = a[i]; a[i] = a[j]; a[j] = t;
-                        }
-                        return a;
-                    }
-
-                    var sel = [];
-                    shuffle(musicData).slice(0, 2).forEach(function (r) { sel.push({ title: r[0], img: r[1], href: r[2], meta: r[3], desc: r[4], icon: "\uD83C\uDFB5" }); });
-                    shuffle(videoData).slice(0, 2).forEach(function (r) { sel.push({ title: r[0], img: r[1], href: r[2], meta: r[3], desc: r[4], icon: "\uD83C\uDFAC" }); });
-                    shuffle(posterData).slice(0, 1).forEach(function (r) { sel.push({ title: r[0], img: r[1], href: r[2], meta: r[3], desc: r[4], icon: "\uD83D\uDDBC\uFE0F" }); });
-                    shuffle(sel);
-
-                    var grid = document.getElementById("funCultureGrid");
-                    sel.forEach(function (item) {
-                        var card = document.createElement("article");
-                        card.className = "featured-card";
-                        card.style.cursor = "pointer";
-                        card.onclick = function () { window.location.href = item.href; };
-
-                        var topRow = document.createElement("div");
-                        topRow.style.cssText = "display:flex;align-items:center;gap:0.75rem;margin-bottom:0.75rem;";
-
-                        var imgWrap = document.createElement("div");
-                        imgWrap.style.cssText = "position:relative;width:64px;height:64px;flex-shrink:0;";
-
-                        var img = document.createElement("img");
-                        img.src = item.img;
-                        img.alt = item.title;
-                        img.style.cssText = "width:64px;height:64px;border-radius:10px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,0.12);";
-                        img.onerror = function () { this.style.display = "none"; this.parentNode.querySelector(".fc-fallback").style.display = "flex"; };
-
-                        var fallback = document.createElement("div");
-                        fallback.className = "fc-fallback";
-                        fallback.style.cssText = "width:64px;height:64px;border-radius:10px;display:none;align-items:center;justify-content:center;font-size:1.8rem;background:linear-gradient(135deg,#c41e3a,#8b0000);color:white;position:absolute;top:0;left:0;";
-                        fallback.textContent = item.icon;
-
-                        imgWrap.appendChild(img);
-                        imgWrap.appendChild(fallback);
-
-                        var info = document.createElement("div");
-                        info.style.cssText = "flex:1;min-width:0;";
-
-                        var h4 = document.createElement("h4");
-                        h4.style.cssText = "margin:0;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;";
-
-                        var link = document.createElement("a");
-                        link.href = item.href;
-                        link.style.cssText = "color:var(--text-color);text-decoration:none;";
-                        link.textContent = item.title;
-
-                        h4.appendChild(link);
-
-                        var meta = document.createElement("span");
-                        meta.style.cssText = "font-size:0.82rem;color:var(--text-light);";
-                        meta.textContent = item.meta;
-
-                        info.appendChild(h4);
-                        info.appendChild(meta);
-
-                        topRow.appendChild(imgWrap);
-                        topRow.appendChild(info);
-
-                        var desc = document.createElement("p");
-                        desc.style.cssText = "color:var(--text-light);font-size:0.92rem;margin:0;";
-                        desc.textContent = item.desc;
-
-                        card.appendChild(topRow);
-                        card.appendChild(desc);
-                        grid.appendChild(card);
-                    });
-                })();
-
-// 右侧悬停导航
-function toggleHomeSideNav() {
-    document.getElementById('homeSideNav').classList.toggle('expanded');
-}
-// 点击页面其他区域时自动收起
-document.addEventListener('click', function(e) {
-    var nav = document.getElementById('homeSideNav');
-    if (nav && !nav.contains(e.target)) {
-        nav.classList.remove('expanded');
-    }
-});
-
-            </script>
-        </div>
-
-
-        <!-- ========= 留言板卡片 ========= -->
-<section class="message-board-card ix-i28" id="messageBoardSection">
-    <div class="ix-i29">
-        <div class="ix-i30">
-            <div class="ix-i31">
-                <span class="ix-i32"></span>
-                <div>
-                    <h3 class="ix-i33">留言板（注意，本模块是占位符！！！目前无法评论！！！）</h3>
-                    <p class="ix-i34">唯有广泛的讨论才能促进理论进步</p>
+                <div class="hc-pane is-active" id="paneQuote" role="tabpanel" aria-labelledby="tabQuote" data-pane="quote">
+                    <div class="daily-quote-container" id="dailyQuote"></div>
                 </div>
-            </div>
-            <a href="message-board.html" class="ix-i35">进入留言板 </a>
-        </div>
-        
-        <div class="ix-i36">
-            <div class="ix-i37">
-                <p class="ix-i38">“读完实践论深受启发，认识的过程就是这样螺旋上升的希望和大家多交流！”</p>
-                <div class="ix-i39">
-                    <span> 3</span>
-                    <span> 2</span>
-                    <span> 2026-05-09</span>
-                </div>
-            </div>
-            <div class="ix-i40">
-                <input type="text" id="quickMessageInput" placeholder="留下你的思考..." class="ix-i41">
-                <button onclick="quickPostMessage()" class="ix-i42">留言</button>
-            </div>
-            <p class="ix-i43">留言需审核 | 理性交流</p>
-        </div>
-    </div>
-</section>
 
-<script>
-function quickPostMessage() {
-    var input = document.getElementById('quickMessageInput');
-    var content = input.value.trim();
-    if (!content) { alert('请输入留言内容'); return; }
-    alert('留言已提交，审核通过后显示\n\n内容：' + content);
-    input.value = '';
-}
-</script>
-
-        <!-- ========= 更新日志模块 ========= -->
-        <section class="changelog-section" id="changelogSection">
-            <div class="changelog-header" id="changelogHeader">
-                <div class="changelog-header-left">
-                    <span class="changelog-icon"></span>
-                    <h3 class="changelog-title">更新日志</h3>
-                    <span class="changelog-badge" id="updateCount">加载中...</span>
-                </div>
-                <span class="changelog-toggle-icon" id="changelogToggleIcon"></span>
-            </div>
-            <div class="changelog-body" id="changelogBody">
-                <div class="changelog-inner">
-                    <div class="update-timeline" id="updateTimeline">
-                        <div class="ix-i44">加载更新记录中...</div>
-                    </div>
-                    <div class="changelog-footer">
-                        <a href="about/changelog-archive.html" class="changelog-archive-link"> 查看完整更新历史 </a>
+                <div class="hc-pane" id="paneMustread" role="tabpanel" aria-labelledby="tabMustread" data-pane="mustread" hidden>
+                    <div class="hc-mr-list" id="wuXingGrid"></div>
+                    <div class="hc-pane-foot">
+                        <a href="articles/articles.html">进入文章库 →</a>
                     </div>
                 </div>
-            </div>
+            </aside>
         </section>
 
-        <!-- ========= 实验性玩法模块 ========= -->
-<section class="experimental-section ix-i45" id="experimentalSection">
-    <div class="ix-i46">
-        <div class="ix-i47">
-            <div class="ix-i48">
-                <span class="ix-i49"></span>
-                <div>
-                    <h3 class="ix-i50">实验性玩法 · 武器库</h3>
-                    <p class="ix-i51">实用小工具 | 持续实验迭代中</p>
-                </div>
-            </div>
-            <a href="experimental/experimental.html" class="ix-i52" onmouseover="this.style.background='#c41e3a'" onmouseout="this.style.background='rgba(196,30,58,0.8)'">进入实验室 </a>
-        </div>
-        
-        <div class="ix-i53">
-            <div class="ix-i54">
-                <!-- 工具1：Excel生成器 -->
-                <a href="experimental/experimental.html#excel-generator" class="ix-i55">
-                    <div class="ix-i56" onmouseover="this.style.transform='translateY(-4px)'; this.style.borderColor='#c41e3a'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.08)'">
-                        <div class="ix-i57">
-                            <span class="ix-i58"></span>
-                            <h4 class="ix-i59">Excel 一键生成</h4>
-                        </div>
-                        <p class="ix-i60">快速生成标准化表格模板，支持数据导出和格式预设，适用于理论学习数据整理</p>
-                        <span class="ix-i61">正在开发 </span>
-                    </div>
-                </a>
+        <!-- ===== 五个内容入口 ===== -->
+        <section class="hc-tiles" aria-label="内容入口">
 
-                <!-- 工具2：笔记整理器 -->
-                <a href="experimental/experimental.html#note-organizer" class="ix-i62">
-                    <div class="ix-i63" onmouseover="this.style.transform='translateY(-4px)'; this.style.borderColor='#c41e3a'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.08)'">
-                        <div class="ix-i64">
-                            <span class="ix-i65"></span>
-                            <h4 class="ix-i66">马克思主义笔记整理器</h4>
-                        </div>
-                        <p class="ix-i67">结构化整理读书笔记，自动生成摘要卡片和关键词标签，支持Markdown导出</p>
-                        <span class="ix-i68">正在开发 </span>
-                    </div>
-                </a>
-
-                <!-- 工具3：进度追踪表 -->
-                <a href="experimental/experimental.html#progress-tracker" class="ix-i69">
-                    <div class="ix-i70" onmouseover="this.style.transform='translateY(-4px)'; this.style.borderColor='#c41e3a'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.08)'">
-                        <div class="ix-i71">
-                            <span class="ix-i72"></span>
-                            <h4 class="ix-i73">理论学习进度追踪表</h4>
-                        </div>
-                        <p class="ix-i74">规划阅读路径，记录学习时长与完成度，可视化你的理论进阶之旅</p>
-                        <span class="ix-i75">正在开发 </span>
-                    </div>
-                </a>
+            <div class="hc-tile">
+                <a class="hc-tile-label" href="masters/masters.html">革命导师 →</a>
+                <span class="hc-avatars">
+                    <a href="masters/marx/marx.html" title="马克思"><img class="hc-avatar" src="../images/masters/marx.jpg" alt="马克思"></a>
+                    <a href="masters/engels/engels.html" title="恩格斯"><img class="hc-avatar" src="../images/masters/enges.jpg" alt="恩格斯"></a>
+                    <a href="masters/lenin/lenin.html" title="列宁"><img class="hc-avatar" src="../images/masters/lenin.jpg" alt="列宁"></a>
+                    <a href="masters/stalin/stalin.html" title="斯大林"><img class="hc-avatar" src="../images/masters/stalin.jpg" alt="斯大林"></a>
+                    <a href="masters/mao/mao.html" title="毛泽东"><img class="hc-avatar" src="../images/masters/mao.jpg" alt="毛泽东"></a>
+                </span>
+                <span class="hc-tile-note">马 · 恩 · 列 · 斯 · 毛</span>
             </div>
-            
-            <div class="ix-i76">
-                <span class="ix-i77"> 实验性功能 | 界面与功能持续优化中 | 欢迎反馈建议</span>
-            </div>
-        </div>
-    </div>
-</section>
 
-        <p class="ix-i78">——未完待续——</p>
+            <div class="hc-tile">
+                <a class="hc-tile-label" href="toolkit/toolkit.html">工具集 →</a>
+                <span class="hc-chips">
+                    <a class="hc-chip" href="toolkit/toolkit.html#part1">哲学原理</a>
+                    <a class="hc-chip" href="toolkit/toolkit.html#part2">斗争策略</a>
+                    <a class="hc-chip" href="toolkit/toolkit.html#part3">学习思考</a>
+                    <a class="hc-chip" href="toolkit/toolkit.html#part4">见微知著</a>
+                    <a class="hc-chip" href="toolkit/toolkit.html#part5">独立思考</a>
+                </span>
+            </div>
+
+            <a class="hc-tile" href="puzzle/puzzle.html">
+                <span class="hc-tile-label">马哲理论拼图 →</span>
+                <span class="hc-puzzle-tags">
+                    <span>哲学基础</span><span>军事战略</span><span>党的建设</span><span>政治理论</span><span>文化文艺</span>
+                </span>
+                <span class="hc-tile-note">看清每篇文章在理论体系中的坐标</span>
+            </a>
+
+            <div class="hc-tile">
+                <a class="hc-tile-label" href="gallery/gallery.html">有趣的文艺 →</a>
+                <span class="hc-thumbs" id="funCultureGrid"></span>
+                <span class="hc-tile-note">每次刷新随机推荐</span>
+            </div>
+
+            <div class="hc-tile">
+                <a class="hc-tile-label" href="experimental/experimental.html">武器库 →</a>
+                <span class="hc-chips">
+                    <span class="hc-chip is-static">Excel 生成</span>
+                    <span class="hc-chip is-static">笔记整理</span>
+                    <span class="hc-chip is-static">进度追踪</span>
+                </span>
+                <span class="hc-tile-note">三项工具开发中 · 已开放入口</span>
+            </div>
+
+        </section>
+
+        <!-- ===== 更新日志：一条摘要，点开在右侧信息抽屉里看全量 ===== -->
+        <section class="hc-log" id="changelogSection">
+            <button type="button" class="hc-log-bar" id="changelogHeader"
+                    aria-expanded="false" aria-controls="drawerInfo">
+                <span class="hc-log-icon" aria-hidden="true">▤</span>
+                <span class="hc-log-title">更新日志</span>
+                <span class="changelog-badge" id="updateCount">加载中…</span>
+                <span class="hc-log-latest" id="logLatest"></span>
+                <span class="hc-log-toggle" id="changelogToggleIcon">查看 ▸</span>
+            </button>
+        </section>
+
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <p>青年马列毛主义驿站 | Qmlm Reader</p>
-            <p class="footer-note">学习他 · 成为他 · 然后超越他</p>
+    <footer class="site-footer hc-footer">
+        <div class="hc-footer-inner">
+            <span class="hc-footer-brand">
+                <strong>青年马列毛主义驿站</strong>
+                <span class="hc-footer-sub">Qmlm Reader · 学习他 · 成为他 · 然后超越他</span>
+            </span>
+            <nav class="hc-footer-links" aria-label="站内其他入口">
+                <button type="button" class="hc-footer-btn" data-open-drawer="drawerNav" aria-controls="drawerNav">分区速览</button>
+                <a href="experimental/message-board.html">留言板</a>
+                <a href="downloads/downloads.html">下载中心</a>
+                <a href="international/international.html">国际共运</a>
+                <a href="preferences/preferences.html">个人偏好</a>
+                <a href="about/about.html">关于</a>
+            </nav>
         </div>
     </footer>
+
+    <!-- ===== 两侧抽屉：左=分区速览，右=今日史事 + 更新日志（默认收起） ===== -->
+    <button type="button" class="hc-edge hc-edge-left" id="edgeNav"
+            data-open-drawer="drawerNav" aria-controls="drawerNav" aria-label="展开分区速览" title="分区速览">
+        <span class="hc-edge-ico" aria-hidden="true">☰</span>
+        <span class="hc-edge-text" aria-hidden="true">分区</span>
+    </button>
+    <button type="button" class="hc-edge hc-edge-right" id="edgeInfo"
+            data-open-drawer="drawerInfo" aria-controls="drawerInfo" aria-label="展开今日史事与更新日志" title="今日史事 / 更新日志">
+        <span class="hc-edge-text" aria-hidden="true">史事</span>
+        <span class="hc-edge-ico" aria-hidden="true">▤</span>
+    </button>
+
+    <div class="hc-drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+    <aside class="hc-drawer hc-drawer-left" id="drawerNav" role="dialog" aria-modal="true"
+           aria-labelledby="drawerNavTitle" aria-hidden="true">
+        <div class="hc-drawer-head">
+            <h2 id="drawerNavTitle">分区速览</h2>
+            <button type="button" class="hc-drawer-x" data-close-drawer="drawerNav" aria-label="关闭分区速览">✕</button>
+        </div>
+        <div class="hc-drawer-body">
+            <div class="hc-map-grid">
+                <a class="hc-map-item" href="articles/articles.html">
+                    <span class="hc-map-ico" aria-hidden="true">📖</span>
+                    <span class="hc-map-name">文章精读</span>
+                    <span class="hc-map-desc">经典文献逐段精读</span>
+                </a>
+                <a class="hc-map-item" href="masters/masters.html">
+                    <span class="hc-map-ico" aria-hidden="true">👤</span>
+                    <span class="hc-map-name">革命导师</span>
+                    <span class="hc-map-desc">马恩列斯毛五卷</span>
+                </a>
+                <a class="hc-map-item" href="international/international.html">
+                    <span class="hc-map-ico" aria-hidden="true">🌍</span>
+                    <span class="hc-map-name">国际共运</span>
+                    <span class="hc-map-desc">年表 · 时事档案 · 地图</span>
+                </a>
+                <a class="hc-map-item" href="gallery/gallery.html">
+                    <span class="hc-map-ico" aria-hidden="true">🎬</span>
+                    <span class="hc-map-name">有趣的文艺</span>
+                    <span class="hc-map-desc">音乐 · 影像 · 宣传画</span>
+                </a>
+                <a class="hc-map-item" href="puzzle/puzzle.html">
+                    <span class="hc-map-ico" aria-hidden="true">🧩</span>
+                    <span class="hc-map-name">理论拼图</span>
+                    <span class="hc-map-desc">看清文章的体系坐标</span>
+                </a>
+                <a class="hc-map-item" href="toolkit/toolkit.html">
+                    <span class="hc-map-ico" aria-hidden="true">🛠️</span>
+                    <span class="hc-map-name">工具集</span>
+                    <span class="hc-map-desc">原理 · 策略 · 方法论</span>
+                </a>
+                <a class="hc-map-item" href="rectify/rectify.html">
+                    <span class="hc-map-ico" aria-hidden="true">🔍</span>
+                    <span class="hc-map-name">正名</span>
+                    <span class="hc-map-desc">澄清史实与误读</span>
+                </a>
+                <a class="hc-map-item" href="downloads/downloads.html">
+                    <span class="hc-map-ico" aria-hidden="true">⬇️</span>
+                    <span class="hc-map-name">下载中心</span>
+                    <span class="hc-map-desc">文献与资料归档</span>
+                </a>
+                <a class="hc-map-item" href="experimental/experimental.html">
+                    <span class="hc-map-ico" aria-hidden="true">🧪</span>
+                    <span class="hc-map-name">武器库</span>
+                    <span class="hc-map-desc">实验性工具持续迭代</span>
+                </a>
+                <a class="hc-map-item" href="preferences/preferences.html">
+                    <span class="hc-map-ico" aria-hidden="true">⚙️</span>
+                    <span class="hc-map-name">个人偏好</span>
+                    <span class="hc-map-desc">字号 · 主题 · 阅读习惯</span>
+                </a>
+                <a class="hc-map-item" href="about/about.html">
+                    <span class="hc-map-ico" aria-hidden="true">ℹ️</span>
+                    <span class="hc-map-name">关于本站</span>
+                    <span class="hc-map-desc">定位 · 索引 · 更新历史</span>
+                </a>
+                <a class="hc-map-item" href="experimental/message-board.html">
+                    <span class="hc-map-ico" aria-hidden="true">💬</span>
+                    <span class="hc-map-name">留言板</span>
+                    <span class="hc-map-desc">提问与反馈</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <aside class="hc-drawer hc-drawer-right" id="drawerInfo" role="dialog" aria-modal="true"
+           aria-labelledby="drawerInfoTitle" aria-hidden="true">
+        <div class="hc-drawer-head">
+            <h2 id="drawerInfoTitle">今日史事</h2>
+            <div class="hc-drawer-tabs" role="tablist" aria-label="信息视图">
+                <button type="button" class="hc-drawer-tab is-active" role="tab" aria-selected="true"
+                        data-info="history" id="infoTabHistory" aria-controls="infoPaneHistory">今日史事</button>
+                <button type="button" class="hc-drawer-tab" role="tab" aria-selected="false"
+                        data-info="log" id="infoTabLog" aria-controls="infoPaneLog">更新日志</button>
+            </div>
+            <button type="button" class="hc-drawer-x" data-close-drawer="drawerInfo" aria-label="关闭信息抽屉">✕</button>
+        </div>
+        <div class="hc-drawer-body">
+            <div class="hc-info-pane is-active" id="infoPaneHistory" role="tabpanel" aria-labelledby="infoTabHistory" data-info-pane="history">
+                <div class="hc-pane-head">
+                    <strong id="todayDate">今日</strong>
+                    <a href="international/international-calendar.html">完整日历 →</a>
+                </div>
+                <div class="history-events" id="historyEvents">
+                    <div class="history-loading">加载中...</div>
+                </div>
+            </div>
+            <div class="hc-info-pane" id="infoPaneLog" role="tabpanel" aria-labelledby="infoTabLog" data-info-pane="log" hidden>
+                <div class="update-timeline" id="updateTimeline">
+                    <div class="hc-log-loading">加载更新记录中…</div>
+                </div>
+                <div class="changelog-footer">
+                    <a href="about/changelog-archive.html">查看完整更新历史 →</a>
+                </div>
+            </div>
+        </div>
+    </aside>
 
     <script src="../js/site-data.js"></script>
     <script src="../js/main.js"></script>
@@ -550,41 +304,148 @@ function quickPostMessage() {
     <script src="../data/history-events.js"></script>
 
     <script>
-        // 历史上的今天功能
+        /* ========= 五星必读（随机 3 篇，列表式） ========= */
+        (function () {
+            const wuXingArticles = [
+                { title: "论持久战", href: "articles/Mao/lun-chi-jiu-zhan.html", meta: "毛泽东 · 1938年5月 · 军事战略", desc: "面对强大的对手，如何在时间维度上规划斗争节奏" },
+                { title: "实践论", href: "articles/Mao/shi-jian-lun.html", meta: "毛泽东 · 1937年7月 · 哲学基础", desc: "认识与实践的辩证关系，知与行的统一" },
+                { title: "矛盾论", href: "articles/Mao/mao-dun-lun.html", meta: "毛泽东 · 1937年8月 · 哲学基础", desc: "唯物辩证法的核心，分析矛盾的主次与性质" },
+                { title: "共产党宣言", href: "articles/Marx/gongchan-dan-yuan.html", meta: "马克思恩格斯 · 1848年 · 政治理论", desc: "全世界无产者，联合起来！" },
+                { title: "国家与革命", href: "articles/Lenin/guo-jia-yu-ge-ming.html", meta: "列宁 · 1917年 · 政治理论", desc: "国家是阶级统治的工具，无产阶级必须打碎旧的国家机器" },
+                { title: "怎么办？", href: "articles/Lenin/zen-me-ban.html", meta: "列宁 · 1901年 · 党的建设", desc: "系统批判经济主义，阐述建立新型无产阶级政党的必要性" },
+                { title: "唯物主义和经验批判主义", href: "articles/Lenin/wei-wu-zhu-yi-he-jing-yan-pi-pan-zhu-yi.html", meta: "列宁 · 1908年 · 哲学基础", desc: "批判马赫主义，阐述辩证唯物主义认识论" }
+            ];
+
+            function shuffle(array) {
+                const arr = [...array];
+                for (let i = arr.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [arr[i], arr[j]] = [arr[j], arr[i]];
+                }
+                return arr;
+            }
+
+            const grid = document.getElementById('wuXingGrid');
+            if (!grid) return;
+            grid.innerHTML = shuffle(wuXingArticles).slice(0, 3).map(article => `
+                <article class="hc-mr">
+                    <a class="hc-mr-title" href="${article.href}"><span class="hc-mr-star">★</span>${article.title}</a>
+                    <span class="hc-mr-meta">${article.meta}</span>
+                    <p class="hc-mr-desc">${article.desc}</p>
+                </article>
+            `).join('');
+        })();
+
+        /* ========= 有趣的文艺（随机 2 歌 + 1 视频 + 1 海报缩略图） ========= */
+        (function () {
+            var musicData = [
+                ["国际歌", "../images/icons/music/国际歌.jpg", "gallery/music.html"],
+                ["东方红", "../images/icons/music/东方红.jpg", "gallery/music.html"],
+                ["华沙曲", "../images/icons/music/华沙曲.jpg", "gallery/music.html"],
+                ["义勇军进行曲", "../images/icons/music/三版义勇军进行曲.jpg", "gallery/music.html"],
+                ["牢不可破的联盟", "../images/icons/music/牢不可破的联盟.jpg", "gallery/music.html"],
+                ["歌唱祖国", "../images/icons/music/歌唱祖国.jpg", "gallery/music.html"],
+                ["胜利日", "../images/icons/music/胜利日.jpg", "gallery/music.html"],
+                ["我们走在大路上", "../images/icons/music/我们走在大路上.jpg", "gallery/music.html"],
+                ["打靶归来", "../images/icons/music/打靶归来.jpg", "gallery/music.html"],
+                ["咱们工人有力量", "../images/icons/music/咱们工人有力量.jpg", "gallery/music.html"],
+                ["社会主义好", "../images/icons/music/社会主义好.jpg", "gallery/music.html"],
+                ["俄罗斯士兵之歌", "../images/icons/music/俄罗斯士兵之歌.jpg", "gallery/music.html"],
+                ["最美好的前途", "../images/icons/music/最美好的前途.jpg", "gallery/music.html"],
+                ["天亮前说再见（俄语）", "../images/icons/music/天亮前说再见（俄语）.jpg", "gallery/music.html"]
+            ];
+            var videoData = [
+                ["大型音乐舞蹈史诗《东方红》", "../images/icons/video/东方红舞台剧.jpg", "gallery/videos.html"],
+                ["电影《列宁在十月》", "../images/icons/video/列宁在十月.jpg", "gallery/videos.html"],
+                ["电影《列宁在1918》", "../images/icons/video/列宁在1918.jpg", "gallery/videos.html"],
+                ["《大决战》系列", "../images/icons/video/大决战.jpg", "gallery/videos.html"],
+                ["【白噪音】跟列宁一起学习", "../images/icons/video/列宁读书.jpg", "gallery/videos.html"],
+                ["【补档】坦坦荡荡", "../images/icons/video/坦坦荡荡.jpg", "gallery/videos.html"],
+                ["【雷锋】“光阴啊...”", "../images/icons/video/雷锋.jpg", "gallery/videos.html"],
+                ["社会的本质是弱肉强食？放屁", "../images/icons/video/弱肉强食.jpg", "gallery/videos.html"],
+                ["社会主义苏式美学海报", "../images/icons/video/苏式美学.jpg", "gallery/videos.html"],
+                ["麦子在垄上熟几十个暑和寒", "../images/icons/video/“麦子在垄上熟几十个暑和寒”.jpg", "gallery/videos.html"],
+                ["柏林大墙东", "../images/icons/video/柏林大墙东.jpg", "gallery/videos.html"],
+                ["讲集体化还耍春秋笔法？", "../images/icons/video/集体化正名.jpg", "gallery/videos.html"]
+            ];
+            var posterData = [
+                ["开国大典", "../assets/posters/V01-第一辑/046_年代不详_开国大典_董希文.jpg", "gallery/propaganda.html"],
+                ["中国人民伟大领袖毛主席", "../assets/posters/V01-第一辑/001_年代不详_中国人民伟大领袖毛主席_佚名.jpg", "gallery/propaganda.html"],
+                ["全世界人民大团结", "../assets/posters/V01-第一辑/060_年代不详_全世界人民团结起来打倒美帝打倒苏修打倒各国反动派_佚名.jpg", "gallery/propaganda.html"],
+                ["学习雷锋好榜样", "../assets/posters/V02-第二辑/029_1965_学习雷锋好榜样_贺友直.jpg", "gallery/propaganda.html"],
+                ["继承革命传统做红色接班人", "../assets/posters/V02-第二辑/013_1964_继承革命传统做红色接班人_杭鸣时.jpg", "gallery/propaganda.html"],
+                ["我们是共产主义接班人", "../assets/posters/V02-第二辑/039_1965_我们是共产主义接班人_李中贵.jpg", "gallery/propaganda.html"],
+                ["雄关漫道真如铁", "../assets/posters/V02-第二辑/052_1965_雄关漫道真如铁而今迈步从头越_彭彬.jpg", "gallery/propaganda.html"],
+                ["延安新春", "../assets/posters/V01-第一辑/064_年代不详_延安新春_陕西省美术创作组.jpg", "gallery/propaganda.html"]
+            ];
+
+            function shuffle(arr) {
+                var a = arr.slice();
+                for (var i = a.length - 1; i > 0; i--) {
+                    var j = Math.floor(Math.random() * (i + 1));
+                    var t = a[i]; a[i] = a[j]; a[j] = t;
+                }
+                return a;
+            }
+
+            var sel = [];
+            shuffle(musicData).slice(0, 2).forEach(function (r) { sel.push(r); });
+            shuffle(videoData).slice(0, 1).forEach(function (r) { sel.push(r); });
+            shuffle(posterData).slice(0, 1).forEach(function (r) { sel.push(r); });
+
+            var wrap = document.getElementById('funCultureGrid');
+            if (!wrap) return;
+            shuffle(sel).forEach(function (r) {
+                var a = document.createElement('a');
+                a.className = 'hc-thumb';
+                a.href = r[2];
+                a.title = r[0];
+
+                var img = document.createElement('img');
+                img.src = r[1];
+                img.alt = r[0];
+                img.loading = 'lazy';
+                img.onerror = function () {
+                    this.style.display = 'none';
+                    this.parentNode.classList.add('is-empty');
+                    this.parentNode.setAttribute('data-fallback', '☭');
+                };
+
+                a.appendChild(img);
+                wrap.appendChild(a);
+            });
+        })();
+
+        /* ========= 历史上的今天 ========= */
         function initHistoryToday() {
             const now = new Date();
             const month = now.getMonth() + 1;
             const day = now.getDate();
-            
-            // 格式化日期显示
-            const monthNames = ['一月', '二月', '三月', '四月', '五月', '六月', 
-                              '七月', '八月', '九月', '十月', '十一月', '十二月'];
-            document.getElementById('todayDate').textContent = monthNames[month - 1] + day + '日';
-            
-            // 获取今天的事件
+
+            const monthNames = ['一月', '二月', '三月', '四月', '五月', '六月',
+                '七月', '八月', '九月', '十月', '十一月', '十二月'];
+            const dateEl = document.getElementById('todayDate');
             const eventsContainer = document.getElementById('historyEvents');
+            if (!eventsContainer) return;
+            if (dateEl) dateEl.textContent = monthNames[month - 1] + day + '日';
+
             if (typeof historyData !== 'undefined' && historyData[month]) {
                 const events = historyData[month].filter(e => {
-                    // 正确提取月份和日期：从 "1月10日" 格式中分别提取
                     const match = e.date.match(/(\d+)月(\d+)日/);
                     if (!match) return false;
-                    const eventMonth = parseInt(match[1]);
-                    const eventDay = parseInt(match[2]);
-                    // 确保月份和日期都匹配
-                    return eventMonth === month && eventDay === day;
+                    return parseInt(match[1]) === month && parseInt(match[2]) === day;
                 }).sort((a, b) => b.year - a.year);
-                
+
                 if (events.length > 0) {
+                    const natureIcon = { positive: '＋', negative: '－', neutral: '•' };
                     let html = '<div class="history-event-list">';
                     events.forEach(event => {
-                        const natureClass = event.nature === 'positive' ? 'positive' : 
-                                          event.nature === 'negative' ? 'negative' : 'neutral';
-                        const natureIcon = event.nature === 'positive' ? '' : 
-                                          event.nature === 'negative' ? '' : '•';
+                        const natureClass = event.nature === 'positive' ? 'positive'
+                            : event.nature === 'negative' ? 'negative' : 'neutral';
                         html += `
                             <div class="history-event-item ${natureClass}">
                                 <span class="event-year">${event.year}年</span>
-                                <span class="event-nature-icon">${natureIcon}</span>
+                                <span class="event-nature-icon">${natureIcon[natureClass]}</span>
                                 <div class="event-content">
                                     <h4 class="event-title">${event.title}</h4>
                                     <p class="event-desc">${event.desc}</p>
@@ -598,126 +459,237 @@ function quickPostMessage() {
                     eventsContainer.innerHTML = '<div class="history-empty">今日暂无记录，但历史从不停止</div>';
                 }
             } else {
-                eventsContainer.innerHTML = '<div class="history-empty">数据加载中...</div>';
+                eventsContainer.innerHTML = '<div class="history-empty">数据加载中…</div>';
             }
         }
-        
-        // 页面加载完成后初始化
-        document.addEventListener('DOMContentLoaded', initHistoryToday);
-        
-        // 更新日志折叠/展开
-        const changelogHeader = document.getElementById('changelogHeader');
-        const changelogBody = document.getElementById('changelogBody');
-        const changelogToggleIcon = document.getElementById('changelogToggleIcon');
 
-        if (changelogHeader && changelogBody) {
-            // 默认展开（也可改为默认折叠，把下方的 open 类去掉即可）
-            changelogBody.classList.add('open');
+        /* ========= 标签页切换 ========= */
+        (function () {
+            var panel = document.getElementById('hcPanel');
+            if (!panel) return;
+            var tabs = Array.prototype.slice.call(panel.querySelectorAll('.hc-tab'));
+            var panes = Array.prototype.slice.call(panel.querySelectorAll('.hc-pane'));
 
-            changelogHeader.addEventListener('click', function () {
-                changelogBody.classList.toggle('open');
-                if (changelogToggleIcon) {
-                    changelogToggleIcon.style.transform = changelogBody.classList.contains('open') ? 'rotate(0deg)' : 'rotate(-90deg)';
-                }
+            function activate(name) {
+                tabs.forEach(function (t) {
+                    var on = t.getAttribute('data-tab') === name;
+                    t.classList.toggle('is-active', on);
+                    t.setAttribute('aria-selected', on ? 'true' : 'false');
+                });
+                panes.forEach(function (p) {
+                    var on = p.getAttribute('data-pane') === name;
+                    p.classList.toggle('is-active', on);
+                    if (on) { p.removeAttribute('hidden'); } else { p.setAttribute('hidden', ''); }
+                });
+            }
+
+            tabs.forEach(function (t, i) {
+                t.addEventListener('click', function () { activate(t.getAttribute('data-tab')); });
+                t.addEventListener('keydown', function (e) {
+                    var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                    if (!d) return;
+                    e.preventDefault();
+                    var next = tabs[(i + d + tabs.length) % tabs.length];
+                    next.focus();
+                    activate(next.getAttribute('data-tab'));
+                });
             });
-        }
+        })();
 
-        // ========= 动态加载更新日志 =========
-        async function loadChangelog() {
-            const timelineContainer = document.getElementById('updateTimeline');
-            const updateCountBadge = document.getElementById('updateCount');
+        /* ========= 两侧抽屉：左=分区速览，右=今日史事 / 更新日志 ========= */
+        (function () {
+            var drawers = {
+                drawerNav: document.getElementById('drawerNav'),
+                drawerInfo: document.getElementById('drawerInfo')
+            };
+            var backdrop = document.getElementById('drawerBackdrop');
+            var logBar = document.getElementById('changelogHeader');
+            var logToggle = document.getElementById('changelogToggleIcon');
+            var infoTitle = document.getElementById('drawerInfoTitle');
+            var infoTabs = Array.prototype.slice.call(document.querySelectorAll('.hc-drawer-tab'));
+            var infoPanes = Array.prototype.slice.call(document.querySelectorAll('.hc-info-pane'));
+            var current = null;
+            var lastTrigger = null;
 
-            if (!timelineContainer) return;
+            function activeInfoView() {
+                var on = document.querySelector('.hc-drawer-tab.is-active');
+                return on ? on.getAttribute('data-info') : 'history';
+            }
 
-            try {
-                // 加载 JSON 文件（请根据实际路径调整）
-                const response = await fetch('../data/updates.json');
-                if (!response.ok) throw new Error('加载失败');
+            function syncLogBar() {
+                var onLog = current === 'drawerInfo' && activeInfoView() === 'log';
+                if (logBar) logBar.setAttribute('aria-expanded', onLog ? 'true' : 'false');
+                if (logToggle) logToggle.textContent = onLog ? '关闭 ▴' : '查看 ▸';
+            }
 
-                const updates = await response.json();
+            /* 触发器与被控抽屉的开合状态保持同步（把手高亮、读屏状态） */
+            function syncTriggers() {
+                Array.prototype.forEach.call(document.querySelectorAll('[data-open-drawer]'), function (btn) {
+                    var on = current === btn.getAttribute('data-open-drawer');
+                    btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+                });
+                var jump = document.getElementById('tabHistoryJump');
+                if (jump) jump.setAttribute('aria-expanded', current === 'drawerInfo' ? 'true' : 'false');
+            }
 
-                // 按日期倒序排列（最新的在上面）
-                updates.sort((a, b) => new Date(b.date) - new Date(a.date));
+            function setInfoView(view) {
+                infoTabs.forEach(function (t) {
+                    var on = t.getAttribute('data-info') === view;
+                    t.classList.toggle('is-active', on);
+                    t.setAttribute('aria-selected', on ? 'true' : 'false');
+                });
+                infoPanes.forEach(function (p) {
+                    var on = p.getAttribute('data-info-pane') === view;
+                    p.classList.toggle('is-active', on);
+                    if (on) { p.removeAttribute('hidden'); } else { p.setAttribute('hidden', ''); }
+                });
+                /* 标题随视图变，用户始终知道自己在哪一层（learnings #42） */
+                if (infoTitle) infoTitle.textContent = view === 'log' ? '更新日志' : '今日史事';
+                syncLogBar();
+            }
 
-                // 只展示最近 5 条（可自行调整）
-                const recentUpdates = updates.slice(0, 5);
+            function openDrawer(id, view) {
+                var el = drawers[id];
+                if (!el) return;
+                Object.keys(drawers).forEach(function (k) {
+                    if (k !== id && drawers[k] && drawers[k].classList.contains('open')) closeDrawer(k, true);
+                });
+                if (lastTrigger === null || !document.body.contains(lastTrigger)) lastTrigger = document.activeElement;
+                current = id;
+                el.classList.add('open');
+                el.setAttribute('aria-hidden', 'false');
+                if (backdrop) backdrop.hidden = false;
+                document.body.classList.add('hc-drawer-open');
+                if (id === 'drawerInfo' && view) setInfoView(view);
+                syncLogBar();
+                syncTriggers();
+                var x = el.querySelector('.hc-drawer-x');
+                if (x) window.setTimeout(function () { try { x.focus(); } catch (e) {} }, 80);
+            }
 
-                // 更新徽章数量
-                if (updateCountBadge) {
-                    updateCountBadge.textContent = `共 ${updates.length} 条更新`;
+            function closeDrawer(id, silent) {
+                var el = drawers[id];
+                if (!el) return;
+                el.classList.remove('open');
+                el.setAttribute('aria-hidden', 'true');
+                if (current === id) current = null;
+                if (!current) {
+                    if (backdrop) backdrop.hidden = true;
+                    document.body.classList.remove('hc-drawer-open');
                 }
+                syncLogBar();
+                syncTriggers();
+                if (!silent) {
+                    var back = lastTrigger;
+                    lastTrigger = null;
+                    if (back && back.focus) { try { back.focus(); } catch (e) {} }
+                }
+            }
 
-                // 渲染列表
-                if (recentUpdates.length === 0) {
-                    timelineContainer.innerHTML = '<div class="ix-i79">暂无更新记录</div>';
+            function toggleDrawer(id, view) {
+                if (current === id) {
+                    /* 已打开：同视图再点一次收起，换视图则原地切换 */
+                    if (!view || activeInfoView() === view) { closeDrawer(id); return; }
+                    setInfoView(view);
                     return;
                 }
+                openDrawer(id, view);
+            }
 
-                timelineContainer.innerHTML = recentUpdates.map(update => {
-                    // 格式化日期显示（2026-05-09  2026.05.09）
-                    const formattedDate = update.date.replace(/-/g, '.');
-                    // 标签颜色映射
-                    const tagClass = getTagClass(update.tag);
+            /* 触发器：边缘把手、页脚按钮、面板里的跳转、日志条 */
+            Array.prototype.forEach.call(document.querySelectorAll('[data-open-drawer]'), function (btn) {
+                btn.addEventListener('click', function () {
+                    toggleDrawer(btn.getAttribute('data-open-drawer'));
+                });
+            });
+            var jump = document.getElementById('tabHistoryJump');
+            if (jump) jump.addEventListener('click', function () { toggleDrawer('drawerInfo', 'history'); });
+            if (logBar) logBar.addEventListener('click', function () { toggleDrawer('drawerInfo', 'log'); });
 
+            Array.prototype.forEach.call(document.querySelectorAll('[data-close-drawer]'), function (btn) {
+                btn.addEventListener('click', function () { closeDrawer(btn.getAttribute('data-close-drawer')); });
+            });
+            if (backdrop) backdrop.addEventListener('click', function () { if (current) closeDrawer(current); });
+
+            /* 抽屉内标签页 */
+            infoTabs.forEach(function (t, i) {
+                t.addEventListener('click', function () { setInfoView(t.getAttribute('data-info')); });
+                t.addEventListener('keydown', function (e) {
+                    var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                    if (!d) return;
+                    e.preventDefault();
+                    var next = infoTabs[(i + d + infoTabs.length) % infoTabs.length];
+                    next.focus();
+                    setInfoView(next.getAttribute('data-info'));
+                });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && current) closeDrawer(current);
+            });
+            /* 布局变化时若抽屉已开，关闭以免与应用态错位 */
+            window.addEventListener('resize', function () { if (current) closeDrawer(current, true); });
+        })();
+
+        /* ========= 更新日志（只渲染一次，进右抽屉查看） ========= */
+        (function () {
+            function getTagClass(tag) {
+                var tagMap = { '重要': 'tag-important', '新增': 'tag-new', '优化': 'tag-optimize', '修复': 'tag-fix' };
+                return tagMap[tag] || 'tag-default';
+            }
+
+            function escapeHtml(str) {
+                if (!str) return '';
+                return str.replace(/[&<>]/g, function (m) {
+                    return m === '&' ? '&amp;' : m === '<' ? '&lt;' : '&gt;';
+                });
+            }
+
+            var timeline = document.getElementById('updateTimeline');
+            var countBadge = document.getElementById('updateCount');
+            var latestEl = document.getElementById('logLatest');
+
+            fetch('../data/updates.json').then(function (r) {
+                if (!r.ok) throw new Error('加载失败');
+                return r.json();
+            }).then(function (updates) {
+                updates.sort(function (a, b) { return new Date(b.date) - new Date(a.date); });
+                if (countBadge) countBadge.textContent = '共 ' + updates.length + ' 条';
+                if (latestEl && updates[0]) latestEl.textContent = '最近 ' + updates[0].date.replace(/-/g, '.');
+
+                var recent = updates.slice(0, 5);
+                if (!recent.length) {
+                    timeline.innerHTML = '<div class="hc-log-loading">暂无更新记录</div>';
+                    return;
+                }
+                timeline.innerHTML = recent.map(function (u) {
                     return `
                         <div class="update-item">
-                            <div class="update-date">${formattedDate}</div>
+                            <div class="update-date">${u.date.replace(/-/g, '.')}</div>
                             <div class="update-content">
                                 <div class="update-title">
-                                    <a href="changelog-archive.html?id=${update.detailId}">${escapeHtml(update.title)}</a>
-                                    <span class="update-tag ${tagClass}">${escapeHtml(update.tag)}</span>
+                                    <a href="about/changelog-archive.html?id=${u.detailId}">${escapeHtml(u.title)}</a>
+                                    <span class="update-tag ${getTagClass(u.tag)}">${escapeHtml(u.tag)}</span>
                                 </div>
-                                <p class="update-desc">${escapeHtml(update.desc)}</p>
-                                <a href="changelog-archive.html?id=${update.detailId}" class="update-detail-link">查看详情 </a>
+                                <p class="update-desc">${escapeHtml(u.desc)}</p>
                             </div>
                         </div>
                     `;
                 }).join('');
-
-            } catch (error) {
-                console.error('加载更新日志失败:', error);
-                timelineContainer.innerHTML = `
-                    <div class="ix-i80">
-                         加载失败，请检查 data/updates.json 文件是否存在
-                    </div>
-                `;
-                if (updateCountBadge) updateCountBadge.textContent = '加载失败';
-            }
-        }
-
-        // 标签样式辅助函数
-        function getTagClass(tag) {
-            const tagMap = {
-                '重要': 'tag-important',
-                '新增': 'tag-new',
-                '优化': 'tag-optimize',
-                '修复': 'tag-fix'
-            };
-            return tagMap[tag] || 'tag-default';
-        }
-
-        // 简单的防XSS函数
-        function escapeHtml(str) {
-            if (!str) return '';
-            return str.replace(/[&<>]/g, function (m) {
-                if (m === '&') return '&amp;';
-                if (m === '<') return '&lt;';
-                if (m === '>') return '&gt;';
-                return m;
-            }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function (c) {
-                return c;
+            }).catch(function (err) {
+                console.error('加载更新日志失败:', err);
+                if (countBadge) countBadge.textContent = '加载失败';
+                timeline.innerHTML = '<div class="hc-log-loading">加载失败，请检查 data/updates.json</div>';
             });
-        }
+        })();
 
-        // 页面加载时执行
         document.addEventListener('DOMContentLoaded', function () {
             initHistoryToday();
-            loadChangelog();
         });
-        </script>
+    </script>
 
-<script src="../js/daily-quote.js"></script>
-<script src="../js/darkmode.js"></script>
-<script src="../js/cursor.js"></script>
+    <script src="../js/daily-quote.js"></script>
+    <script src="../js/darkmode.js"></script>
+    <script src="../js/cursor.js"></script>
 </body>
 </html>

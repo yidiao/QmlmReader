@@ -1,0 +1,403 @@
+{
+ "version": 1,
+ "note": "来源：html/gallery/music.html 已上架页面。显式 B 站版本优先于搜索解析；label 为页面上的版本名。",
+ "updatedAt": "2026-11-27",
+ "byId": {
+  "int-c01": [
+   {
+    "bvid": "BV1VT411h727",
+    "label": "中文版",
+    "url": "https://www.bilibili.com/video/BV1VT411h727"
+   },
+   {
+    "bvid": "BV1ZM4y1n7Ms",
+    "label": "唐朝乐队摇滚版",
+    "url": "https://www.bilibili.com/video/BV1ZM4y1n7Ms"
+   },
+   {
+    "bvid": "BV1My4y1z7PQ",
+    "label": "俄语原版",
+    "url": "https://www.bilibili.com/video/BV1My4y1z7PQ"
+   },
+   {
+    "bvid": "BV1PqemeXEmr",
+    "label": "法语原版",
+    "url": "https://www.bilibili.com/video/BV1PqemeXEmr"
+   },
+   {
+    "bvid": "BV1qj411871N",
+    "label": "法语纪念版",
+    "url": "https://www.bilibili.com/video/BV1qj411871N"
+   },
+   {
+    "bvid": "BV1wm4y1p7UU",
+    "label": "日语原版",
+    "url": "https://www.bilibili.com/video/BV1wm4y1p7UU"
+   }
+  ],
+  "cn-a02": [
+   {
+    "bvid": "BV1AwmdBjEp7",
+    "label": "笔者推荐-毛主席诞辰一百三十二周年版MV",
+    "url": "https://www.bilibili.com/video/BV1AwmdBjEp7"
+   },
+   {
+    "bvid": "BV1hJ411x7Gk",
+    "label": "1965版东方红",
+    "url": "https://www.bilibili.com/video/BV1hJ411x7Gk"
+   }
+  ],
+  "cn-a10": [
+   {
+    "bvid": "BV1Hb411U72K",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1Hb411U72K"
+   }
+  ],
+  "int-c02": [
+   {
+    "bvid": "BV1CL411Q7XC",
+    "label": "波兰语版",
+    "url": "https://www.bilibili.com/video/BV1CL411Q7XC"
+   },
+   {
+    "bvid": "BV1ssX2BTERs",
+    "label": "中文版",
+    "url": "https://www.bilibili.com/video/BV1ssX2BTERs"
+   },
+   {
+    "bvid": "BV1yJ411g71s",
+    "label": "俄文版",
+    "url": "https://www.bilibili.com/video/BV1yJ411g71s"
+   }
+  ],
+  "cn-a01": [
+   {
+    "bvid": "BV1i4421U7sZ",
+    "label": "三版能量都巨大，各有各的美",
+    "url": "https://www.bilibili.com/video/BV1i4421U7sZ"
+   }
+  ],
+  "int-c10": [
+   {
+    "bvid": "BV19pC9BEEan",
+    "label": "1944版（1:21处字幕错误，参考对比版）",
+    "url": "https://www.bilibili.com/video/BV19pC9BEEan"
+   },
+   {
+    "bvid": "BV1Wm4y1W7Cw",
+    "label": "1977版",
+    "url": "https://www.bilibili.com/video/BV1Wm4y1W7Cw"
+   },
+   {
+    "bvid": "BV1PU421Z759",
+    "label": "19441977对比版",
+    "url": "https://www.bilibili.com/video/BV1PU421Z759"
+   }
+  ],
+  "int-c06": [
+   {
+    "bvid": "BV19pC9BEEan",
+    "label": "2005年纪念卫国战争胜利60周年复刻1938版",
+    "url": "https://www.bilibili.com/video/BV19pC9BEEan"
+   },
+   {
+    "bvid": "BV1Fz4y137oJ",
+    "label": "原版（大概是？）",
+    "url": "https://www.bilibili.com/video/BV1Fz4y137oJ"
+   },
+   {
+    "bvid": "BV11u4y1R7L7",
+    "label": "钢铁雄心4版",
+    "url": "https://www.bilibili.com/video/BV11u4y1R7L7"
+   },
+   {
+    "bvid": "BV1yt421n7J9",
+    "label": "解放军演唱版",
+    "url": "https://www.bilibili.com/video/BV1yt421n7J9"
+   }
+  ],
+  "cn-a04": [
+   {
+    "bvid": "BV1iH4y1U7r8",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1iH4y1U7r8"
+   },
+   {
+    "bvid": "BV11WWnenEgd",
+    "label": "1968欧内大好汉版（笔者倾情推荐）",
+    "url": "https://www.bilibili.com/video/BV11WWnenEgd"
+   }
+  ],
+  "int-c09": [
+   {
+    "bvid": "BV1oj411679s",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1oj411679s"
+   }
+  ],
+  "int-c19": [
+   {
+    "bvid": "BV1YNMuzJEhL",
+    "label": "亚历山德罗夫红旗歌舞团版（波兰语）",
+    "url": "https://www.bilibili.com/video/BV1YNMuzJEhL"
+   }
+  ],
+  "cn-a09": [
+   {
+    "bvid": "BV1to4y157D4",
+    "label": "1970版",
+    "url": "https://www.bilibili.com/video/BV1to4y157D4"
+   }
+  ],
+  "cn-a40": [
+   {
+    "bvid": "BV15d4y187Z7",
+    "label": "双段词版本",
+    "url": "https://www.bilibili.com/video/BV15d4y187Z7"
+   }
+  ],
+  "cn-a07": [
+   {
+    "bvid": "BV1qD421N7t",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1qD421N7t"
+   }
+  ],
+  "cn-a08": [
+   {
+    "bvid": "BV19nh6ezEqA",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV19nh6ezEqA"
+   }
+  ],
+  "int-c28": [
+   {
+    "bvid": "BV1CoBjYpEsU",
+    "label": "豪 俊 金 曲",
+    "url": "https://www.bilibili.com/video/BV1CoBjYpEsU"
+   }
+  ],
+  "int-c27": [
+   {
+    "bvid": "BV1xq4y1T7Sd",
+    "label": "高播放量MV",
+    "url": "https://www.bilibili.com/video/BV1xq4y1T7Sd"
+   },
+   {
+    "bvid": "BV1Gb421a7LN",
+    "label": "后朋版",
+    "url": "https://www.bilibili.com/video/BV1Gb421a7LN"
+   }
+  ]
+ },
+ "byTitle": {
+  "国际歌": [
+   {
+    "bvid": "BV1VT411h727",
+    "label": "中文版",
+    "url": "https://www.bilibili.com/video/BV1VT411h727"
+   },
+   {
+    "bvid": "BV1ZM4y1n7Ms",
+    "label": "唐朝乐队摇滚版",
+    "url": "https://www.bilibili.com/video/BV1ZM4y1n7Ms"
+   },
+   {
+    "bvid": "BV1My4y1z7PQ",
+    "label": "俄语原版",
+    "url": "https://www.bilibili.com/video/BV1My4y1z7PQ"
+   },
+   {
+    "bvid": "BV1PqemeXEmr",
+    "label": "法语原版",
+    "url": "https://www.bilibili.com/video/BV1PqemeXEmr"
+   },
+   {
+    "bvid": "BV1qj411871N",
+    "label": "法语纪念版",
+    "url": "https://www.bilibili.com/video/BV1qj411871N"
+   },
+   {
+    "bvid": "BV1wm4y1p7UU",
+    "label": "日语原版",
+    "url": "https://www.bilibili.com/video/BV1wm4y1p7UU"
+   }
+  ],
+  "东方红": [
+   {
+    "bvid": "BV1AwmdBjEp7",
+    "label": "笔者推荐-毛主席诞辰一百三十二周年版MV",
+    "url": "https://www.bilibili.com/video/BV1AwmdBjEp7"
+   },
+   {
+    "bvid": "BV1hJ411x7Gk",
+    "label": "1965版东方红",
+    "url": "https://www.bilibili.com/video/BV1hJ411x7Gk"
+   }
+  ],
+  "学习雷锋好榜样": [
+   {
+    "bvid": "BV1Hb411U72K",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1Hb411U72K"
+   }
+  ],
+  "华沙曲": [
+   {
+    "bvid": "BV1CL411Q7XC",
+    "label": "波兰语版",
+    "url": "https://www.bilibili.com/video/BV1CL411Q7XC"
+   },
+   {
+    "bvid": "BV1ssX2BTERs",
+    "label": "中文版",
+    "url": "https://www.bilibili.com/video/BV1ssX2BTERs"
+   },
+   {
+    "bvid": "BV1yJ411g71s",
+    "label": "俄文版",
+    "url": "https://www.bilibili.com/video/BV1yJ411g71s"
+   }
+  ],
+  "义勇军进行曲": [
+   {
+    "bvid": "BV1i4421U7sZ",
+    "label": "三版能量都巨大，各有各的美",
+    "url": "https://www.bilibili.com/video/BV1i4421U7sZ"
+   }
+  ],
+  "牢不可破的联盟": [
+   {
+    "bvid": "BV19pC9BEEan",
+    "label": "1944版（1:21处字幕错误，参考对比版）",
+    "url": "https://www.bilibili.com/video/BV19pC9BEEan"
+   },
+   {
+    "bvid": "BV1Wm4y1W7Cw",
+    "label": "1977版",
+    "url": "https://www.bilibili.com/video/BV1Wm4y1W7Cw"
+   },
+   {
+    "bvid": "BV1PU421Z759",
+    "label": "19441977对比版",
+    "url": "https://www.bilibili.com/video/BV1PU421Z759"
+   }
+  ],
+  "喀秋莎": [
+   {
+    "bvid": "BV19pC9BEEan",
+    "label": "2005年纪念卫国战争胜利60周年复刻1938版",
+    "url": "https://www.bilibili.com/video/BV19pC9BEEan"
+   },
+   {
+    "bvid": "BV1Fz4y137oJ",
+    "label": "原版（大概是？）",
+    "url": "https://www.bilibili.com/video/BV1Fz4y137oJ"
+   },
+   {
+    "bvid": "BV11u4y1R7L7",
+    "label": "钢铁雄心4版",
+    "url": "https://www.bilibili.com/video/BV11u4y1R7L7"
+   },
+   {
+    "bvid": "BV1yt421n7J9",
+    "label": "解放军演唱版",
+    "url": "https://www.bilibili.com/video/BV1yt421n7J9"
+   }
+  ],
+  "歌唱祖国": [
+   {
+    "bvid": "BV1iH4y1U7r8",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1iH4y1U7r8"
+   },
+   {
+    "bvid": "BV11WWnenEgd",
+    "label": "1968欧内大好汉版（笔者倾情推荐）",
+    "url": "https://www.bilibili.com/video/BV11WWnenEgd"
+   }
+  ],
+  "胜利日": [
+   {
+    "bvid": "BV1oj411679s",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1oj411679s"
+   }
+  ],
+  "嘿，翔隼！": [
+   {
+    "bvid": "BV1YNMuzJEhL",
+    "label": "亚历山德罗夫红旗歌舞团版（波兰语）",
+    "url": "https://www.bilibili.com/video/BV1YNMuzJEhL"
+   }
+  ],
+  "我们走在大路上": [
+   {
+    "bvid": "BV1to4y157D4",
+    "label": "1970版",
+    "url": "https://www.bilibili.com/video/BV1to4y157D4"
+   }
+  ],
+  "打靶归来": [
+   {
+    "bvid": "BV15d4y187Z7",
+    "label": "双段词版本",
+    "url": "https://www.bilibili.com/video/BV15d4y187Z7"
+   }
+  ],
+  "啊，姑娘再见": [
+   {
+    "bvid": "BV15s411P7Go",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV15s411P7Go"
+   },
+   {
+    "bvid": "BV18F41197SK",
+    "label": "亚历山大红旗歌舞团版",
+    "url": "https://www.bilibili.com/video/BV18F41197SK"
+   },
+   {
+    "bvid": "BV1PY411G7QA",
+    "label": "中文版",
+    "url": "https://www.bilibili.com/video/BV1PY411G7QA"
+   }
+  ],
+  "咱们工人有力量": [
+   {
+    "bvid": "BV1qD421N7t",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV1qD421N7t"
+   }
+  ],
+  "社会主义好": [
+   {
+    "bvid": "BV19nh6ezEqA",
+    "label": "原版",
+    "url": "https://www.bilibili.com/video/BV19nh6ezEqA"
+   }
+  ],
+  "俄罗斯士兵之歌": [
+   {
+    "bvid": "BV1CoBjYpEsU",
+    "label": "豪 俊 金 曲",
+    "url": "https://www.bilibili.com/video/BV1CoBjYpEsU"
+   }
+  ],
+  "最美好的前途": [
+   {
+    "bvid": "BV1xq4y1T7Sd",
+    "label": "高播放量MV",
+    "url": "https://www.bilibili.com/video/BV1xq4y1T7Sd"
+   },
+   {
+    "bvid": "BV1Gb421a7LN",
+    "label": "后朋版",
+    "url": "https://www.bilibili.com/video/BV1Gb421a7LN"
+   }
+  ]
+ },
+ "unmatchedPageTitles": [
+  "啊，姑娘再见"
+ ]
+}

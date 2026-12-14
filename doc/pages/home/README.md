@@ -32,7 +32,27 @@ html/index.html  # 真正首页
 <script src="../js/cursor.js"></script>
 ```
 
-其中 `css/home/index.css`（约 19.6KB）由 `html/index.html:37` 实际引入，承载首页私有视觉。
+其中 `css/home/index.css`（约 33KB / 1258 行）由 `html/index.html:37` 实际引入，承载首页私有视觉。**全部规则带 `body.home-compact` 作用域前缀**，该 CSS 只被首页引用。
+
+---
+
+## 3.5 页面结构（一屏 + 两抽屉，2026-12-03 定稿）
+
+桌面端（≥981px 且高 ≥760px）**严格一屏、零滚动**；方法论文档见 [`preparing/one-screen-layout.md`](../../preparing/one-screen-layout.md)。
+
+| 区块 | 类名/ID | 职责 |
+|---|---|---|
+| 主视觉 | `.hc-stage` / `.hc-visual` / `#shutterCarousel` | 帘幕轮播，**槽位严格 16:9**，高度由宽度反推（系数见方法论 §三） |
+| 信息面板 | `.hc-panel` / `.hc-tabs` / `.hc-pane` | 两个标签：今日语录、五星必读；第三枚「今日史事 ↗」只负责唤出右抽屉，不参与互斥高亮 |
+| 入口瓦片 | `.hc-tiles` / `.hc-tile` | 5 张卡（导师/工具集/拼图/文艺/武器库），**整卡可点**（stretched link） |
+| 日志条 | `.hc-log` / `#changelogHeader` | 34px 一行摘要，点击唤出右抽屉的「更新日志」视图 |
+| 页脚 | `.hc-footer` | 一行式；「分区速览」按钮唤出左抽屉 |
+| 左抽屉 | `#drawerNav` | 分区速览：12 个模块入口网格（2 列） |
+| 右抽屉 | `#drawerInfo` | 两个视图：今日史事（`#historyEvents`）、更新日志（`#updateTimeline`）；标题随视图变 |
+| 边缘把手 | `#edgeNav` / `#edgeInfo` | 宽 ≥1300px 才显示（更窄时两侧没有留白可放） |
+| 遮罩 | `#drawerBackdrop` | 点遮罩关抽屉；`Esc` 同样关闭并归还焦点 |
+
+抽屉行为约定：同一时刻只开一个；再点同一触发器收起；打开时焦点落到关闭键，关闭时归还给触发器；`resize` 时自动关闭以免错位。更新日志数据**只渲染一次**（页面载入即 fetch 进隐藏抽屉），不在每次打开时重渲染。
 
 ---
 
@@ -55,6 +75,9 @@ html/index.html  # 真正首页
 3. 更新日志改动优先维护 `data/updates.json`，不要把日志写死在页面里。
 4. 保持根 `index.html` 简洁跳转，不要在根页复制首页内容。
 5. 全局样式/颜色/z-index 约束见 `doc/design-tokens.md`。
+6. **一屏是硬约束**：任何新增常驻区块前先算高度预算（见 `preparing/one-screen-layout.md` §三），并用该文档 §八 的脚本验收；桌面端出现纵向滚动即视为回归（手机端例外，允许流式滚动）。
+7. **卡片点击不要嵌套 `<a>`**：整卡可点靠标题链接的 `::after` 铺满卡片，卡内二级交互（标签/缩略图/头像）用 `z-index:1` 浮起；改完必须跑坐标探针验证两层都命中各自目标。
+8. 新增入口若指向的页面里没有对应锚点，宁可做成静态标签（`.hc-chip.is-static`），不要造出点不动的假链接。
 
 ---
 

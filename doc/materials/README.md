@@ -14,10 +14,14 @@
 
 | 文件 | 内容 | 何时读 |
 |---|---|---|
-| [reachability.md](reachability.md) | 2026-11-20 两窗口实测 + A/B/C/D 四档定义 + 各档清单 + 复跑命令 | 任何抓取开工前 |
+| [reachability.md](reachability.md) | 2026-11-20 四窗口 + 2026-11-27 音视频下载窗口实测；A/B/C/D 四档定义、各档清单、复跑命令 | 任何抓取开工前 |
 | [international.md](international.md) | 国际共运：党史机构、档案库、组织官网、文献机构、存疑条目定向源 | 补事件/组织/国家简介/日历条目 |
 | [people.md](people.md) | 人物：传记入口、档案全宗、肖像、关系证据、字段映射 | 补人物档案与关系 |
 | [arts.md](arts.md) | 文艺：宣传画/照片/肖像/音视频/书籍/纹理的来源与存量现状 | 补图、补媒体、排减重 |
+| [music.md](music.md) | 红歌：**235 首**采集清单（A/B/C/D/E 五级，E 为泛红歌）+ 平台来源 + 检索校验登记 + **本地归档下载**（§7） | 补歌、排红歌批次、下载归档 |
+| [reading.md](reading.md) | 阅读书单：原典/中国化/理论工作者/文艺音乐史/文学底本/拓展，86 种含版本与读法 | 补书、写文章找依据 |
+| [foreign-marxism.md](foreign-marxism.md) | 国外马克思主义 80 种（阿尔都塞学派/西马/英美/苏俄/东欧日本/第三世界/文艺音乐）+ 中译可得性 + 三条路线 | 补理论深度、找对读文本 |
+| [blocked-sources.md](blocked-sources.md) | 2026-11-27 被墙清单（Google/维基/zlib/libgen/sovmusic）+ 人工下载交接规范 | 下载失败、被墙时 |
 | [registration.md](registration.md) | 五处登记口、L0/L1/L2 分层、许可四档、抓法工具与编码坑 | 抓取与落库时 |
 | [../preparing/资料抓取-缺口与批次.md](../preparing/资料抓取-缺口与批次.md) | 三线缺口实测数字 + 批次表 + 验收 + 待拍板 | 排期时（会过期，非知识） |
 

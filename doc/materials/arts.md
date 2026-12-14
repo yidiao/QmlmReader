@@ -12,7 +12,7 @@
 | 苏联海报 | 201 张（10 类），`assets/soviet-posters` 66 MB | 201（可选 250） | 无逐张登记 |
 | 照片页 | **0**（`PHOTO_FILES` 仅注释示例，`assets/photos/` 不存在） | 96（首批 48） | 页内代码，无 manifest |
 | 人物肖像 | 0 | 40 | 无 |
-| 音乐 | 9 首 / 34 链接 | 24 | `gallery.json` 仅 9 |
+| 音乐 | **17 首（页面）/ 9 条（索引）/ 34 链接** | 40（首批，见 [music.md](music.md)） | 页面有、索引无 8 首；清单已列 **235 首**（含 E 级泛红歌 87），本地归档见 music.md §7 |
 | 视频 | 13 | 30 | `gallery.json` 仅 13 |
 | 索引 | `data/gallery.json` 24 条 | 与页面一致 | **索引与真实消费量脱节**（页面另有 660 海报/444 语录/105 诗词/672 笑话） |
 | 语料 | 语录 444（33 章）/ 诗词 105 / 笑话 672 / 趣闻 5 | 迁移至 corpus | 文本层归短言语料计划 |
@@ -58,6 +58,8 @@
 
 ## 5. 待补（含平行会话槽位）
 
+- **红歌清单已落盘**（2026-11-27）：[music.md](music.md) —— **235 首**（A 40/B 63/C 29/D 16/E 87 泛红歌）+ 平台来源地图 + 检索校验登记流程 + **§7 本地归档下载**（`_tools/media/fetch_songs.cjs`，记录 `data/red-songs-archive.json`）；机器可读版 `data/red-songs.json`，表格由 `_tools/media/gen_song_doc.py` 生成。红歌批次按 [music.md](music.md) §5 执行。
+- **阅读书单已落盘**（2026-11-27）：[reading.md](reading.md) —— 86 种，补齐艾思奇、徐禾、李达等理论工作者专著；对应 toolkit 页 §三"进阶书单"。
 - **gallery 重构文档已落盘**（2026-11-20）：[preparing/短言语料-迁移重构计划.md](../preparing/短言语料-迁移重构计划.md) §4 资料层——存量盘点、L0/L1/L2、配额、管线、验收；本文件只引不抄。
 - `doc/media/README.md` + `_tools/check_media.py`（计划 R3）未建，manifest 字段目前只在本目录 [registration.md](registration.md) 有草案。
 - 861 张海报的逐张许可：苏联侧按 PD-RU 逐张判，中国侧沿用现状并标"馆藏/画册扫描，权利人不明"。

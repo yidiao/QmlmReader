@@ -76,6 +76,26 @@
 
 > 判读修正两条：`granma.cu`、`solidnet.org` 在无代理下已 200，**不必等窗口期**；反之 `tass.ru` 要换成 `tass.com`。
 
+### 1.3 第五窗口：音视频下载实测（2026-11-27 13:00–13:20，无代理、代理波动）
+
+本轮为"红歌本地归档"（[music.md](music.md) §7）实测下载链路，curl 单次探测，10 s 超时。
+
+| 目标 | 结果 | 判读 | 备注 |
+|---|---|---|---|
+| `www.bilibili.com` 页面 | 302→200 / 1.6 s | A | 页面可开 |
+| B 站 `api.bilibili.com/x/web-interface/view` | 200 / JSON `code:0` | **A（需 Cookie）** | **无 `buvid3` 时 412**；带上合成 `buvid3` 即通 |
+| B 站 `search/type` | 200 / `code:0` | A（需 Cookie） | 可作为曲目解析入口 |
+| B 站音频 CDN `*.bilivideo.com` | 200 但偶发 **HTTP 567 + 7 KB 伪 mp4** | 不稳 | 换码率/加 `Range` 可缓解；仍失败记 `too small` |
+| `www.youtube.com` | 200 / 1.9 s；`yt-dlp -J` 成功 | **半可用** | 元数据/检索可用，**媒体流 403**（缺 PO token） |
+| `archive.org` | 时 200（2.8 s）时 000 | 波动 | PD/CC 录音备用源 |
+| `www.marxists.org` | 200 / 1.4 s | **A（修正：此前记 B）** | 本轮可直接读，可作经典文本存档来源 |
+| `ci.nii.ac.jp` | 301 / 1.8 s | A | 日文书目 |
+| `www.google.com` / `zh.wikipedia.org` / `en.wikipedia.org` / `worldcat.org` | 000 | **D（被墙）** | 见 [blocked-sources.md](blocked-sources.md) |
+| `z-lib.gs` / `libgen.is` / `annas-archive.org` | 000 / 超时 | **D（被墙）** | 电子书一律人工 |
+| `sovmusic.ru` / `y.qq.com` | 000 | **D（被墙）** | 歌词/录音人工 |
+
+> 结论：**音视频下载走 B 站 API + curl（需合成 Cookie），YouTube 只作检索**；代理波动时脚本必须可续跑、可重试，失败分类见 music.md §7.5。被墙站点一律交人工（blocked-sources.md）。
+
 ## 2. 四档定义与纪律
 
 | 档 | 定义 | 纪律 |

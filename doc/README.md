@@ -13,7 +13,7 @@
 | 产品层① 全局索引 | **本文件** | 所有者 + 接手 AI | 接手/迷路时 |
 | 产品层② 编辑计划 | [PLAN.md](PLAN.md) | 主要为所有者；AI 只维护状态格 | 分派任务时 |
 | 产品层③ 筹备与规划 | [preparing/](preparing/) | 所有者 + AI | 涉及未竣工模块（3D 展厅、人物星图、experimental 五工具进度） |
-| 学习层 规范 | [preparing/design-tokens.md](preparing/design-tokens.md)、[preparing/color-system.md](preparing/color-system.md) | 所有者 + AI | 写任何 CSS/页面前 |
+| 学习层 规范 | [preparing/design-tokens.md](preparing/design-tokens.md)、[preparing/color-system.md](preparing/color-system.md)、[preparing/one-screen-layout.md](preparing/one-screen-layout.md)（一屏版面方法论：高度预算、内容压缩、整卡点击、验证脚本） | 所有者 + AI | 写任何 CSS/页面前；做"一屏/门户式"版面之前 |
 | 学习层 经验笔记 | [preparing/learnings.md](preparing/learnings.md) | 人机双读 | 踩坑后登记；做同类事之前先查 |
 | 学习层 资料 | [materials/](materials/README.md)（来源总账、可达性分档、三线来源地图、登记与许可） | 所有者 + AI | 要补资料、抓图、判断某站能否直连、登记来源时 |
 | 工程层 横切 | [architecture/](architecture/README.md)（公共壳/状态中心）、[data/](data/README.md)（数据层） | AI 为主 | 改公共文件或数据时必读 |
@@ -29,6 +29,7 @@
 1. **技术栈一句话**：静态页 + 原生 JS；页面 `html/**/*.html`，样式 `css/`（令牌四文件 + 模块目录），数据 `data/`；`_tools/build_data.py` 生成 `js/site-data.js`；无 Node 工程，勿按 Vite/React 习惯操作。
 2. **阅读顺序**：本文件 → 按任务层级进对应层文档 → 读真实源码。**文档与代码冲突时：代码为事实，文档为意图**，修改后同步文档并在 PLAN 登记。
 3. **动手前三个必答**：这个文件属于谁的领地（见权责矩阵）？是否踩全局约束（design-tokens 的禁令清单）？是否需要跑 `python -I _tools/build_data.py --write`？
+4. **要采集/下载外部资料时**（2026-11-27 新增）：先读 [materials/README.md](materials/README.md) 的三步用法 → [reachability.md](materials/reachability.md) 查该站 A/B/C/D → [blocked-sources.md](materials/blocked-sources.md) 看哪些必须人工 → 再动手。**音视频下载**用 `_tools/media/fetch_songs.cjs`（B 站 API + curl，YouTube 只作检索），清单与登记口见 [music.md](materials/music.md) §7 和 [registration.md](materials/registration.md) §1/§2；**不要把下载物放进仓库**（`assets/`、`downloads/` 都不行），只登记哈希。
 
 ---
 

@@ -1,0 +1,5165 @@
+{
+ "version": 1,
+ "updatedAt": "2026-11-27",
+ "title": "红歌采集清单（曲目总表）",
+ "note": "供 B 站/央视频/央视网/学习强国/网易云外链等检索、人工复核与页面接线使用。元数据与链接进仓库；页面侧仍是 L0 外链，个人学习存档按 L2 存外部资料库（见 doc/materials/music.md §7），不托管、不随仓库发布。",
+ "eraLegend": {
+  "苏区": "1927–1934 土地革命与苏区",
+  "抗战": "1931–1945 抗日救亡",
+  "解放": "1945–1949 解放战争",
+  "建设": "1949–1966 社会主义建设",
+  "文革": "1966–1976（含样板戏）",
+  "新时期": "1978–2012 改革开放",
+  "新时代": "2012 至今",
+  "国际": "国际共运与各国革命歌曲",
+  "苏联": "苏联歌曲",
+  "戏曲": "京剧样板戏/歌剧选段（按创作年代另注 year）"
+ },
+ "tiers": {
+  "A": "核心必收：站点已有 17 首之外优先补齐（40 首）",
+  "B": "拓展：时代/地域/体裁覆盖（63 首）",
+  "C": "国际共运与苏联歌曲（29 首）",
+  "D": "样板戏与歌剧选段（16 首）",
+  "E": "泛红歌：苏东/国际共运/中国泛红歌与军旅主旋律（87 首）"
+ },
+ "songs": [
+  {
+   "id": "cn-a01",
+   "title": "义勇军进行曲",
+   "alias": [
+    "中华人民共和国国歌"
+   ],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1935",
+   "lyricist": "田汉",
+   "composer": "聂耳",
+   "genre": "进行曲",
+   "theme": [
+    "救亡",
+    "抗战"
+   ],
+   "firstLine": "起来！不愿做奴隶的人们！",
+   "q": "义勇军进行曲 聂耳 1935 原版",
+   "note": "电影《风云儿女》主题歌；1949 年定为代国歌，1982 年恢复原词",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a02",
+   "title": "东方红",
+   "alias": [
+    "陕北民歌"
+   ],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1943",
+   "lyricist": "李有源（原词）",
+   "composer": "陕北民歌（公木等整理）",
+   "genre": "颂歌",
+   "theme": [
+    "领袖",
+    "陕北"
+   ],
+   "firstLine": "东方红，太阳升",
+   "q": "东方红 陕北民歌 1943",
+   "note": "由民歌《芝麻油》曲调改编；大型音乐舞蹈史诗《东方红》同名开场",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a03",
+   "title": "没有共产党就没有新中国",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1943",
+   "lyricist": "曹火星",
+   "composer": "曹火星",
+   "genre": "颂歌",
+   "theme": [
+    "建党",
+    "抗战"
+   ],
+   "firstLine": "没有共产党就没有新中国",
+   "q": "没有共产党就没有新中国 曹火星",
+   "note": "1943 年晋察冀边区创作，原题《没有共产党就没有中国》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a04",
+   "title": "歌唱祖国",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1950",
+   "lyricist": "王莘",
+   "composer": "王莘",
+   "genre": "颂歌",
+   "theme": [
+    "建国",
+    "祖国"
+   ],
+   "firstLine": "五星红旗迎风飘扬",
+   "q": "歌唱祖国 王莘 1950 原版",
+   "note": "1950 年国庆前夕创作，常作典礼用曲",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a05",
+   "title": "我的祖国",
+   "alias": [
+    "一条大河"
+   ],
+   "tier": "A",
+   "era": "建设",
+   "year": "1956",
+   "lyricist": "乔羽",
+   "composer": "刘炽",
+   "genre": "合唱",
+   "theme": [
+    "抗美援朝",
+    "祖国"
+   ],
+   "firstLine": "一条大河波浪宽",
+   "q": "我的祖国 乔羽 刘炽 上甘岭",
+   "note": "电影《上甘岭》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a06",
+   "title": "英雄赞歌",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "公木",
+   "composer": "刘炽",
+   "genre": "合唱",
+   "theme": [
+    "抗美援朝",
+    "英雄"
+   ],
+   "firstLine": "烽烟滚滚唱英雄",
+   "q": "英雄赞歌 公木 刘炽 英雄儿女",
+   "note": "电影《英雄儿女》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a07",
+   "title": "咱们工人有力量",
+   "alias": [],
+   "tier": "A",
+   "era": "解放",
+   "year": "1948",
+   "lyricist": "马可",
+   "composer": "马可",
+   "genre": "进行曲",
+   "theme": [
+    "工人",
+    "生产"
+   ],
+   "firstLine": "咱们工人有力量",
+   "q": "咱们工人有力量 马可 1948",
+   "note": "1948 年佳木斯创作",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a08",
+   "title": "社会主义好",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1957",
+   "lyricist": "希扬",
+   "composer": "李焕之",
+   "genre": "进行曲",
+   "theme": [
+    "社会主义",
+    "建设"
+   ],
+   "firstLine": "社会主义好",
+   "q": "社会主义好 希扬 李焕之",
+   "note": "1957 年创作，群众歌咏运动代表作",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a09",
+   "title": "我们走在大路上",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1963",
+   "lyricist": "劫夫",
+   "composer": "劫夫",
+   "genre": "进行曲",
+   "theme": [
+    "建设",
+    "奋斗"
+   ],
+   "firstLine": "我们走在大路上",
+   "q": "我们走在大路上 劫夫 1963",
+   "note": "1963 年创作",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a10",
+   "title": "学习雷锋好榜样",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1963",
+   "lyricist": "洪源",
+   "composer": "生茂",
+   "genre": "队列歌曲",
+   "theme": [
+    "雷锋",
+    "榜样"
+   ],
+   "firstLine": "学习雷锋好榜样",
+   "q": "学习雷锋好榜样 洪源 生茂",
+   "note": "1963 年学雷锋运动代表作",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a11",
+   "title": "唱支山歌给党听",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1963",
+   "lyricist": "蕉萍",
+   "composer": "践耳",
+   "genre": "抒情",
+   "theme": [
+    "党",
+    "民歌"
+   ],
+   "firstLine": "唱支山歌给党听",
+   "q": "唱支山歌给党听 践耳 1963",
+   "note": "歌词取自《雷锋日记》摘抄的民歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a12",
+   "title": "游击队歌",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1937",
+   "lyricist": "贺绿汀",
+   "composer": "贺绿汀",
+   "genre": "进行曲",
+   "theme": [
+    "抗战",
+    "游击战"
+   ],
+   "firstLine": "我们都是神枪手",
+   "q": "游击队歌 贺绿汀 1937",
+   "note": "1937 年山西临汾创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a13",
+   "title": "在太行山上",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1938",
+   "lyricist": "桂涛声",
+   "composer": "冼星海",
+   "genre": "合唱",
+   "theme": [
+    "抗战",
+    "太行"
+   ],
+   "firstLine": "红日照遍了东方",
+   "q": "在太行山上 冼星海 1938",
+   "note": "1938 年武汉创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a14",
+   "title": "黄河大合唱",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "光未然",
+   "composer": "冼星海",
+   "genre": "交响合唱",
+   "theme": [
+    "抗战",
+    "黄河"
+   ],
+   "firstLine": "风在吼，马在叫（保卫黄河）",
+   "q": "黄河大合唱 冼星海 1939 全曲",
+   "note": "1939 年延安首演；八个乐章",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a15",
+   "title": "保卫黄河",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "光未然",
+   "composer": "冼星海",
+   "genre": "合唱",
+   "theme": [
+    "抗战",
+    "黄河"
+   ],
+   "firstLine": "风在吼，马在叫",
+   "q": "保卫黄河 冼星海 轮唱",
+   "note": "《黄河大合唱》第七乐章，常单演",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a16",
+   "title": "松花江上",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1936",
+   "lyricist": "张寒晖",
+   "composer": "张寒晖",
+   "genre": "抒情",
+   "theme": [
+    "九一八",
+    "流亡"
+   ],
+   "firstLine": "我的家在东北松花江上",
+   "q": "松花江上 张寒晖 1936",
+   "note": "1936 年西安创作，流亡三部曲之一",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a17",
+   "title": "团结就是力量",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1943",
+   "lyricist": "牧虹",
+   "composer": "卢肃",
+   "genre": "进行曲",
+   "theme": [
+    "团结",
+    "抗战"
+   ],
+   "firstLine": "团结就是力量",
+   "q": "团结就是力量 牧虹 卢肃",
+   "note": "1943 年晋察冀边区创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a18",
+   "title": "大刀进行曲",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1937",
+   "lyricist": "麦新",
+   "composer": "麦新",
+   "genre": "进行曲",
+   "theme": [
+    "抗战",
+    "二十九军"
+   ],
+   "firstLine": "大刀向鬼子们的头上砍去",
+   "q": "大刀进行曲 麦新 1937",
+   "note": "1937 年献给二十九军大刀队",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a19",
+   "title": "毕业歌",
+   "alias": [],
+   "tier": "A",
+   "era": "苏区",
+   "year": "1934",
+   "lyricist": "田汉",
+   "composer": "聂耳",
+   "genre": "进行曲",
+   "theme": [
+    "救亡",
+    "青年"
+   ],
+   "firstLine": "同学们，大家起来",
+   "q": "毕业歌 田汉 聂耳 桃李劫",
+   "note": "电影《桃李劫》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a20",
+   "title": "南泥湾",
+   "alias": [],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1943",
+   "lyricist": "贺敬之",
+   "composer": "马可",
+   "genre": "民歌改编",
+   "theme": [
+    "大生产",
+    "延安"
+   ],
+   "firstLine": "花篮的花儿香",
+   "q": "南泥湾 贺敬之 马可 1943",
+   "note": "1943 年延安大生产运动",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a21",
+   "title": "十送红军",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1961",
+   "lyricist": "张士燮（编词）",
+   "composer": "朱正本（编曲）",
+   "genre": "民歌改编",
+   "theme": [
+    "红军",
+    "苏区"
+   ],
+   "firstLine": "一送里格红军介支个下了山",
+   "q": "十送红军 江西民歌 1961",
+   "note": "据江西民歌整理，电视剧《长征》片尾曲沿用",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a22",
+   "title": "洪湖水浪打浪",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1959",
+   "lyricist": "梅少山、张敬安、杨会召、欧阳谦叔",
+   "composer": "张敬安、欧阳谦叔",
+   "genre": "歌剧选段",
+   "theme": [
+    "洪湖",
+    "革命"
+   ],
+   "firstLine": "洪湖水呀浪呀嘛浪打浪",
+   "q": "洪湖水浪打浪 歌剧 洪湖赤卫队",
+   "note": "歌剧《洪湖赤卫队》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a23",
+   "title": "红梅赞",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "阎肃",
+   "composer": "羊鸣、姜春阳、金砂",
+   "genre": "歌剧选段",
+   "theme": [
+    "江姐",
+    "红岩"
+   ],
+   "firstLine": "红岩上红梅开",
+   "q": "红梅赞 歌剧 江姐 1964",
+   "note": "歌剧《江姐》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a24",
+   "title": "绣红旗",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "阎肃",
+   "composer": "羊鸣、姜春阳、金砂",
+   "genre": "歌剧选段",
+   "theme": [
+    "江姐",
+    "狱中"
+   ],
+   "firstLine": "线儿长针儿密",
+   "q": "绣红旗 歌剧 江姐",
+   "note": "歌剧《江姐》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a25",
+   "title": "北风吹",
+   "alias": [],
+   "tier": "A",
+   "era": "解放",
+   "year": "1945",
+   "lyricist": "贺敬之、丁毅",
+   "composer": "马可、张鲁、瞿维等",
+   "genre": "歌剧选段",
+   "theme": [
+    "白毛女",
+    "旧社会"
+   ],
+   "firstLine": "北风那个吹",
+   "q": "北风吹 歌剧 白毛女 1945",
+   "note": "歌剧《白毛女》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a26",
+   "title": "中国人民解放军军歌",
+   "alias": [
+    "八路军进行曲"
+   ],
+   "tier": "A",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "公木",
+   "composer": "郑律成",
+   "genre": "进行曲",
+   "theme": [
+    "军队",
+    "抗战"
+   ],
+   "firstLine": "向前向前向前",
+   "q": "中国人民解放军军歌 郑律成 原版",
+   "note": "原《八路军进行曲》，1988 年定为军歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a27",
+   "title": "中国人民志愿军战歌",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1950",
+   "lyricist": "麻扶摇",
+   "composer": "周巍峙",
+   "genre": "进行曲",
+   "theme": [
+    "抗美援朝"
+   ],
+   "firstLine": "雄赳赳，气昂昂",
+   "q": "志愿军战歌 周巍峙 1950",
+   "note": "1950 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a28",
+   "title": "弹起我心爱的土琵琶",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1956",
+   "lyricist": "芦芒",
+   "composer": "吕其明",
+   "genre": "影视插曲",
+   "theme": [
+    "铁道游击队",
+    "抗战"
+   ],
+   "firstLine": "西边的太阳快要落山了",
+   "q": "弹起我心爱的土琵琶 吕其明",
+   "note": "电影《铁道游击队》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a29",
+   "title": "谁不说俺家乡好",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1963",
+   "lyricist": "吕其明、杨庶正、肖培珩",
+   "composer": "吕其明",
+   "genre": "影视插曲",
+   "theme": [
+    "家乡",
+    "军民"
+   ],
+   "firstLine": "一座座青山紧相连",
+   "q": "谁不说俺家乡好 红日 1963",
+   "note": "电影《红日》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a30",
+   "title": "九九艳阳天",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1957",
+   "lyricist": "胡石言、黄宗江",
+   "composer": "高如星",
+   "genre": "影视插曲",
+   "theme": [
+    "军民",
+    "爱情"
+   ],
+   "firstLine": "九九那个艳阳天来哟",
+   "q": "九九艳阳天 柳堡的故事",
+   "note": "电影《柳堡的故事》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a31",
+   "title": "人说山西好风光",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1959",
+   "lyricist": "乔羽",
+   "composer": "张棣昌",
+   "genre": "民歌改编",
+   "theme": [
+    "山西",
+    "家乡"
+   ],
+   "firstLine": "人说山西好风光",
+   "q": "人说山西好风光 乔羽 1959",
+   "note": "电影《我们村里的年轻人》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a32",
+   "title": "让我们荡起双桨",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1955",
+   "lyricist": "乔羽",
+   "composer": "刘炽",
+   "genre": "少儿",
+   "theme": [
+    "少年",
+    "新中国"
+   ],
+   "firstLine": "让我们荡起双桨",
+   "q": "让我们荡起双桨 乔羽 刘炽",
+   "note": "电影《祖国的花朵》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a33",
+   "title": "我们是共产主义接班人",
+   "alias": [
+    "中国少年先锋队队歌"
+   ],
+   "tier": "A",
+   "era": "建设",
+   "year": "1962",
+   "lyricist": "周郁辉",
+   "composer": "寄明",
+   "genre": "少儿",
+   "theme": [
+    "少先队"
+   ],
+   "firstLine": "我们是共产主义接班人",
+   "q": "我们是共产主义接班人 少先队队歌",
+   "note": "电影《英雄小八路》主题歌，1978 年定为队歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a34",
+   "title": "我爱北京天安门",
+   "alias": [],
+   "tier": "A",
+   "era": "文革",
+   "year": "1970",
+   "lyricist": "金果临",
+   "composer": "金月苓",
+   "genre": "少儿",
+   "theme": [
+    "北京",
+    "少年"
+   ],
+   "firstLine": "我爱北京天安门",
+   "q": "我爱北京天安门 1970 原版",
+   "note": "1970 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a35",
+   "title": "北京的金山上",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1961",
+   "lyricist": "马倬（编词）",
+   "composer": "马倬（编曲，据藏族民歌）",
+   "genre": "民歌改编",
+   "theme": [
+    "西藏",
+    "翻身"
+   ],
+   "firstLine": "北京的金山上光芒照四方",
+   "q": "北京的金山上 常留柱 原唱",
+   "note": "据藏族民歌改编，常留柱首唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a36",
+   "title": "翻身农奴把歌唱",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "李堃",
+   "composer": "阎飞",
+   "genre": "民歌改编",
+   "theme": [
+    "西藏",
+    "翻身"
+   ],
+   "firstLine": "太阳啊霞光万丈",
+   "q": "翻身农奴把歌唱 才旦卓玛",
+   "note": "纪录片《今日西藏》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a37",
+   "title": "洗衣歌",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "李俊琛",
+   "composer": "罗念一",
+   "genre": "歌舞",
+   "theme": [
+    "军民",
+    "西藏"
+   ],
+   "firstLine": "呃！是谁帮咱们翻了身",
+   "q": "洗衣歌 罗念一 1964",
+   "note": "1964 年西藏军区文工团创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a38",
+   "title": "阿佤人民唱新歌",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "杨正仁",
+   "composer": "杨正仁",
+   "genre": "民歌改编",
+   "theme": [
+    "边疆",
+    "佤族"
+   ],
+   "firstLine": "村村寨寨哎打起鼓敲起锣",
+   "q": "阿佤人民唱新歌 杨正仁",
+   "note": "1964 年云南创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a39",
+   "title": "毛主席的话儿记心上",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "傅庚辰",
+   "composer": "傅庚辰",
+   "genre": "影视插曲",
+   "theme": [
+    "地道战",
+    "抗战"
+   ],
+   "firstLine": "太阳出来照四方",
+   "q": "毛主席的话儿记心上 地道战",
+   "note": "电影《地道战》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-a40",
+   "title": "打靶归来",
+   "alias": [],
+   "tier": "A",
+   "era": "建设",
+   "year": "1960",
+   "lyricist": "牛宝源、王永泉",
+   "composer": "王永泉",
+   "genre": "队列歌曲",
+   "theme": [
+    "军队",
+    "训练"
+   ],
+   "firstLine": "日落西山红霞飞",
+   "q": "打靶归来 1960 原版",
+   "note": "1960 年创作",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b01",
+   "title": "地道战",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "傅庚辰",
+   "composer": "傅庚辰",
+   "genre": "影视插曲",
+   "theme": [
+    "抗战",
+    "地道战"
+   ],
+   "firstLine": "地道战嘿地道战",
+   "q": "地道战 电影插曲 1965",
+   "note": "电影《地道战》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b02",
+   "title": "人民军队忠于党",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1960",
+   "lyricist": "张永枚",
+   "composer": "肖民",
+   "genre": "队列歌曲",
+   "theme": [
+    "军队",
+    "建党"
+   ],
+   "firstLine": "雄伟的井冈山",
+   "q": "人民军队忠于党 1960",
+   "note": "1960 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b03",
+   "title": "三大纪律八项注意",
+   "alias": [
+    "红军纪律歌"
+   ],
+   "tier": "B",
+   "era": "苏区",
+   "year": "1935",
+   "lyricist": "程坦（编词）",
+   "composer": "鄂豫皖苏区民歌",
+   "genre": "队列歌曲",
+   "theme": [
+    "红军",
+    "纪律"
+   ],
+   "firstLine": "革命军人个个要牢记",
+   "q": "三大纪律八项注意 红军纪律歌",
+   "note": "1935 年红二十五军编唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b04",
+   "title": "映山红",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1974",
+   "lyricist": "陆柱国",
+   "composer": "傅庚辰",
+   "genre": "影视插曲",
+   "theme": [
+    "红军",
+    "盼望"
+   ],
+   "firstLine": "夜半三更哟盼天明",
+   "q": "映山红 邓玉华 闪闪的红星",
+   "note": "电影《闪闪的红星》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b05",
+   "title": "红星歌",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1973",
+   "lyricist": "邬大为、魏宝贵",
+   "composer": "傅庚辰",
+   "genre": "少儿",
+   "theme": [
+    "红军",
+    "少年"
+   ],
+   "firstLine": "红星闪闪放光彩",
+   "q": "红星歌 闪闪的红星 1973",
+   "note": "电影《闪闪的红星》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b06",
+   "title": "红星照我去战斗",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1973",
+   "lyricist": "王汝俊",
+   "composer": "傅庚辰",
+   "genre": "影视插曲",
+   "theme": [
+    "红军",
+    "少年"
+   ],
+   "firstLine": "小小竹排江中游",
+   "q": "红星照我去战斗 李双江",
+   "note": "电影《闪闪的红星》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b07",
+   "title": "太阳最红，毛主席最亲",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1976",
+   "lyricist": "付林",
+   "composer": "王锡仁",
+   "genre": "颂歌",
+   "theme": [
+    "领袖",
+    "怀念"
+   ],
+   "firstLine": "太阳最红毛主席最亲",
+   "q": "太阳最红毛主席最亲 1976",
+   "note": "1976 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b08",
+   "title": "浏阳河",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1950",
+   "lyricist": "徐叔华",
+   "composer": "唐璧光",
+   "genre": "民歌改编",
+   "theme": [
+    "湖南",
+    "领袖"
+   ],
+   "firstLine": "浏阳河弯过了几道弯",
+   "q": "浏阳河 1950 原版",
+   "note": "1950 年湖南创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b09",
+   "title": "草原上升起不落的太阳",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1952",
+   "lyricist": "美丽其格",
+   "composer": "美丽其格",
+   "genre": "民歌改编",
+   "theme": [
+    "内蒙古",
+    "颂歌"
+   ],
+   "firstLine": "蓝蓝的天上白云飘",
+   "q": "草原上升起不落的太阳 1952",
+   "note": "1952 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b10",
+   "title": "赞歌",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "胡松华",
+   "composer": "胡松华（据蒙古族民歌）",
+   "genre": "民歌改编",
+   "theme": [
+    "内蒙古",
+    "颂歌"
+   ],
+   "firstLine": "从草原来到天安门广场",
+   "q": "赞歌 胡松华 东方红史诗",
+   "note": "音乐舞蹈史诗《东方红》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b11",
+   "title": "延边人民热爱毛主席",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "韩允浩",
+   "composer": "金凤浩",
+   "genre": "民歌改编",
+   "theme": [
+    "延边",
+    "朝鲜族"
+   ],
+   "firstLine": "",
+   "q": "延边人民热爱毛主席 1964",
+   "note": "1964 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b12",
+   "title": "我爱这蓝色的海洋",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1973",
+   "lyricist": "胡宝善、王传流",
+   "composer": "胡宝善",
+   "genre": "抒情",
+   "theme": [
+    "海军"
+   ],
+   "firstLine": "我爱这蓝色的海洋",
+   "q": "我爱这蓝色的海洋 胡宝善",
+   "note": "1973 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b13",
+   "title": "我爱祖国的蓝天",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1962",
+   "lyricist": "阎肃",
+   "composer": "羊鸣",
+   "genre": "抒情",
+   "theme": [
+    "空军"
+   ],
+   "firstLine": "我爱祖国的蓝天",
+   "q": "我爱祖国的蓝天 1962",
+   "note": "1962 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b14",
+   "title": "我为祖国献石油",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "薛柱国",
+   "composer": "秦咏诚",
+   "genre": "进行曲",
+   "theme": [
+    "石油",
+    "工业"
+   ],
+   "firstLine": "锦绣河山美如画",
+   "q": "我为祖国献石油 1964",
+   "note": "1964 年创作，大庆题材",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b15",
+   "title": "克拉玛依之歌",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1958",
+   "lyricist": "吕远",
+   "composer": "吕远",
+   "genre": "抒情",
+   "theme": [
+    "石油",
+    "新疆"
+   ],
+   "firstLine": "当年我赶着马群寻找草地",
+   "q": "克拉玛依之歌 吕远 1958",
+   "note": "1958 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b16",
+   "title": "乌苏里船歌",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1962",
+   "lyricist": "郭颂、胡小石",
+   "composer": "汪云才、郭颂",
+   "genre": "民歌改编",
+   "theme": [
+    "赫哲族",
+    "东北"
+   ],
+   "firstLine": "乌苏里江来长又长",
+   "q": "乌苏里船歌 郭颂 1962",
+   "note": "据赫哲族民歌改编",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b17",
+   "title": "社员都是向阳花",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1962",
+   "lyricist": "张士燮",
+   "composer": "王玉西",
+   "genre": "民歌改编",
+   "theme": [
+    "公社",
+    "农村"
+   ],
+   "firstLine": "公社是棵常青藤",
+   "q": "社员都是向阳花 1962",
+   "note": "1962 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b18",
+   "title": "挑担茶叶上北京",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1960",
+   "lyricist": "叶蔚林",
+   "composer": "白诚仁",
+   "genre": "民歌改编",
+   "theme": [
+    "湖南",
+    "领袖"
+   ],
+   "firstLine": "桑木扁担轻又轻",
+   "q": "挑担茶叶上北京 白诚仁",
+   "note": "1960 年代湖南创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b19",
+   "title": "洞庭鱼米乡",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1960",
+   "lyricist": "叶蔚林",
+   "composer": "白诚仁",
+   "genre": "民歌改编",
+   "theme": [
+    "湖南",
+    "洞庭"
+   ],
+   "firstLine": "洞庭啊湖上哟好风哟光",
+   "q": "洞庭鱼米乡 白诚仁",
+   "note": "1960 年代湖南创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b20",
+   "title": "毛委员和我们在一起",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1972",
+   "lyricist": "集体（编词）",
+   "composer": "江西民歌",
+   "genre": "民歌改编",
+   "theme": [
+    "井冈山",
+    "红军"
+   ],
+   "firstLine": "红米饭那个南瓜汤",
+   "q": "毛委员和我们在一起 江西民歌",
+   "note": "1972 年整理",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b21",
+   "title": "过雪山草地",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征"
+   ],
+   "firstLine": "雪皑皑，野茫茫",
+   "q": "过雪山草地 长征组歌",
+   "note": "《长征组歌》第五曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b22",
+   "title": "四渡赤水出奇兵",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征"
+   ],
+   "firstLine": "横断山，路难行",
+   "q": "四渡赤水出奇兵 长征组歌",
+   "note": "《长征组歌》第四曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b23",
+   "title": "遵义会议放光辉",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征",
+    "遵义"
+   ],
+   "firstLine": "苗岭秀，旭日升",
+   "q": "遵义会议放光辉 长征组歌",
+   "note": "《长征组歌》第三曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b24",
+   "title": "祝酒歌",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1976",
+   "lyricist": "韩伟",
+   "composer": "施光南",
+   "genre": "抒情",
+   "theme": [
+    "粉碎四人帮",
+    "欢庆"
+   ],
+   "firstLine": "美酒飘香啊歌声飞",
+   "q": "祝酒歌 施光南 1976",
+   "note": "1976 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b25",
+   "title": "在希望的田野上",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1981",
+   "lyricist": "晓光",
+   "composer": "施光南",
+   "genre": "抒情",
+   "theme": [
+    "农村改革"
+   ],
+   "firstLine": "我们的家乡在希望的田野上",
+   "q": "在希望的田野上 施光南 1981",
+   "note": "1981 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b26",
+   "title": "我爱你，中国",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1979",
+   "lyricist": "瞿琮",
+   "composer": "郑秋枫",
+   "genre": "抒情",
+   "theme": [
+    "祖国",
+    "华侨"
+   ],
+   "firstLine": "百灵鸟从蓝天飞过",
+   "q": "我爱你中国 郑秋枫 1979",
+   "note": "电影《海外赤子》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b27",
+   "title": "长江之歌",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1983",
+   "lyricist": "胡宏伟",
+   "composer": "王世光",
+   "genre": "合唱",
+   "theme": [
+    "长江",
+    "祖国"
+   ],
+   "firstLine": "你从雪山走来",
+   "q": "长江之歌 1983 原版",
+   "note": "《话说长江》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b28",
+   "title": "我和我的祖国",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1985",
+   "lyricist": "张藜",
+   "composer": "秦咏诚",
+   "genre": "抒情",
+   "theme": [
+    "祖国"
+   ],
+   "firstLine": "我和我的祖国一刻也不能分割",
+   "q": "我和我的祖国 1985 原版",
+   "note": "1985 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b29",
+   "title": "我的中国心",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1982",
+   "lyricist": "黄霑",
+   "composer": "王福龄",
+   "genre": "流行",
+   "theme": [
+    "祖国",
+    "香港"
+   ],
+   "firstLine": "河山只在我梦萦",
+   "q": "我的中国心 张明敏 1984",
+   "note": "1984 年春晚张明敏演唱后广为流传",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b30",
+   "title": "东方之珠",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1991",
+   "lyricist": "罗大佑",
+   "composer": "罗大佑",
+   "genre": "流行",
+   "theme": [
+    "香港",
+    "回归"
+   ],
+   "firstLine": "小河弯弯向南流",
+   "q": "东方之珠 罗大佑 1991",
+   "note": "1991 年创作，香港回归语境",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b31",
+   "title": "春天的故事",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1994",
+   "lyricist": "蒋开儒、叶旭全",
+   "composer": "王佑贵",
+   "genre": "颂歌",
+   "theme": [
+    "改革开放",
+    "深圳"
+   ],
+   "firstLine": "一九七九年那是一个春天",
+   "q": "春天的故事 1994 原版",
+   "note": "1994 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b32",
+   "title": "走进新时代",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1997",
+   "lyricist": "蒋开儒",
+   "composer": "印青",
+   "genre": "颂歌",
+   "theme": [
+    "改革开放"
+   ],
+   "firstLine": "总想对你表白",
+   "q": "走进新时代 1997 原版",
+   "note": "1997 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b33",
+   "title": "为了谁",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1998",
+   "lyricist": "邹友开",
+   "composer": "孟庆云",
+   "genre": "抒情",
+   "theme": [
+    "抗洪",
+    "子弟兵"
+   ],
+   "firstLine": "泥巴裹满裤腿",
+   "q": "为了谁 1998 抗洪",
+   "note": "1998 年抗洪题材",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b34",
+   "title": "说句心里话",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1989",
+   "lyricist": "石顺义",
+   "composer": "士心",
+   "genre": "抒情",
+   "theme": [
+    "军人"
+   ],
+   "firstLine": "说句心里话",
+   "q": "说句心里话 阎维文",
+   "note": "1980 年代末创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b35",
+   "title": "小白杨",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1984",
+   "lyricist": "梁上泉",
+   "composer": "士心",
+   "genre": "抒情",
+   "theme": [
+    "边防",
+    "军人"
+   ],
+   "firstLine": "一棵小白杨长在哨所旁",
+   "q": "小白杨 阎维文 1984",
+   "note": "1984 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b36",
+   "title": "当兵的人",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1994",
+   "lyricist": "王晓岭",
+   "composer": "臧云飞、刘斌",
+   "genre": "队列歌曲",
+   "theme": [
+    "军人"
+   ],
+   "firstLine": "咱当兵的人",
+   "q": "当兵的人 1994 原版",
+   "note": "1994 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b37",
+   "title": "一二三四歌",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1993",
+   "lyricist": "石顺义",
+   "composer": "臧云飞",
+   "genre": "队列歌曲",
+   "theme": [
+    "军人"
+   ],
+   "firstLine": "一二三四一二三四像首歌",
+   "q": "一二三四歌 阎维文",
+   "note": "1993 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b38",
+   "title": "十五的月亮",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1984",
+   "lyricist": "石祥",
+   "composer": "铁源、徐锡宜",
+   "genre": "抒情",
+   "theme": [
+    "军人",
+    "军属"
+   ],
+   "firstLine": "十五的月亮照在家乡照在边关",
+   "q": "十五的月亮 1984 原版",
+   "note": "1984 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b39",
+   "title": "血染的风采",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1986",
+   "lyricist": "陈哲",
+   "composer": "苏越",
+   "genre": "抒情",
+   "theme": [
+    "老山",
+    "军人"
+   ],
+   "firstLine": "也许我告别将不再回来",
+   "q": "血染的风采 1986 原版",
+   "note": "1986 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b40",
+   "title": "军港之夜",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1980",
+   "lyricist": "马金星",
+   "composer": "刘诗召",
+   "genre": "抒情",
+   "theme": [
+    "海军"
+   ],
+   "firstLine": "军港的夜啊静悄悄",
+   "q": "军港之夜 苏小明 1980",
+   "note": "1980 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b41",
+   "title": "红旗飘飘",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1996",
+   "lyricist": "乔方",
+   "composer": "李杰",
+   "genre": "流行",
+   "theme": [
+    "国旗",
+    "祖国"
+   ],
+   "firstLine": "那是从旭日上采下的虹",
+   "q": "红旗飘飘 孙楠 1996",
+   "note": "1996 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b42",
+   "title": "国家",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "2009",
+   "lyricist": "王平久",
+   "composer": "金培达",
+   "genre": "流行",
+   "theme": [
+    "国家"
+   ],
+   "firstLine": "一玉口中国",
+   "q": "国家 成龙 刘媛媛 2009",
+   "note": "2009 年国庆献礼歌曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b43",
+   "title": "不忘初心",
+   "alias": [],
+   "tier": "B",
+   "era": "新时代",
+   "year": "2016",
+   "lyricist": "朱海",
+   "composer": "舒楠",
+   "genre": "颂歌",
+   "theme": [
+    "建党",
+    "初心"
+   ],
+   "firstLine": "万水千山不忘来时路",
+   "q": "不忘初心 2016 原版",
+   "note": "2016 年纪念建党 95 周年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b44",
+   "title": "领航",
+   "alias": [],
+   "tier": "B",
+   "era": "新时代",
+   "year": "2021",
+   "lyricist": "集体",
+   "composer": "亢竹青",
+   "genre": "颂歌",
+   "theme": [
+    "建党百年"
+   ],
+   "firstLine": "",
+   "q": "领航 建党百年 2021",
+   "note": "2021 年建党百年主题曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b45",
+   "title": "强军战歌",
+   "alias": [],
+   "tier": "B",
+   "era": "新时代",
+   "year": "2013",
+   "lyricist": "王晓岭",
+   "composer": "印青",
+   "genre": "队列歌曲",
+   "theme": [
+    "强军"
+   ],
+   "firstLine": "听吧新征程号角吹响",
+   "q": "强军战歌 2013 原版",
+   "note": "2013 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b46",
+   "title": "钢铁洪流进行曲",
+   "alias": [],
+   "tier": "B",
+   "era": "新时代",
+   "year": "2019",
+   "lyricist": "",
+   "composer": "李旭昊",
+   "genre": "进行曲",
+   "theme": [
+    "阅兵",
+    "强军"
+   ],
+   "firstLine": "",
+   "q": "钢铁洪流进行曲 2019 阅兵",
+   "note": "2019 年国庆阅兵式乐曲（器乐）",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b47",
+   "title": "天路",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "2001",
+   "lyricist": "屈塬",
+   "composer": "印青",
+   "genre": "抒情",
+   "theme": [
+    "青藏铁路"
+   ],
+   "firstLine": "清晨我站在青青的牧场",
+   "q": "天路 韩红 2001",
+   "note": "2001 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b48",
+   "title": "青藏高原",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1994",
+   "lyricist": "张千一",
+   "composer": "张千一",
+   "genre": "抒情",
+   "theme": [
+    "西藏"
+   ],
+   "firstLine": "是谁带来远古的呼唤",
+   "q": "青藏高原 李娜 1994",
+   "note": "1994 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b49",
+   "title": "好日子",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1997",
+   "lyricist": "车行",
+   "composer": "李昕",
+   "genre": "民歌改编",
+   "theme": [
+    "生活",
+    "喜庆"
+   ],
+   "firstLine": "唉开心的锣鼓敲出年年的喜庆",
+   "q": "好日子 宋祖英 1997",
+   "note": "1997 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b50",
+   "title": "走向复兴",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "2009",
+   "lyricist": "李维福",
+   "composer": "印青",
+   "genre": "合唱",
+   "theme": [
+    "复兴",
+    "国庆"
+   ],
+   "firstLine": "我们迎着初升的太阳",
+   "q": "走向复兴 2009 原版",
+   "note": "2009 年国庆献礼",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b51",
+   "title": "祖国不会忘记",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1993",
+   "lyricist": "月潭",
+   "composer": "曹进",
+   "genre": "合唱",
+   "theme": [
+    "航天",
+    "奉献"
+   ],
+   "firstLine": "在茫茫的人海里我是哪一个",
+   "q": "祖国不会忘记 1993 原版",
+   "note": "1993 年航天题材",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b52",
+   "title": "光荣啊，中国共青团",
+   "alias": [
+    "中国共青团团歌"
+   ],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1988",
+   "lyricist": "胡宏伟",
+   "composer": "雷雨声",
+   "genre": "少儿",
+   "theme": [
+    "共青团"
+   ],
+   "firstLine": "我们是五月的花海",
+   "q": "光荣啊中国共青团 团歌",
+   "note": "1988 年定为团歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b53",
+   "title": "北京颂歌",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1971",
+   "lyricist": "洪源",
+   "composer": "田光、傅晶",
+   "genre": "颂歌",
+   "theme": [
+    "北京",
+    "祖国"
+   ],
+   "firstLine": "灿烂的朝霞升起在金色的北京",
+   "q": "北京颂歌 1971 原版",
+   "note": "1971 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b54",
+   "title": "我爱五指山，我爱万泉河",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1971",
+   "lyricist": "郑南",
+   "composer": "刘长安",
+   "genre": "抒情",
+   "theme": [
+    "海南",
+    "军民"
+   ],
+   "firstLine": "我爱五指山我爱万泉河",
+   "q": "我爱五指山我爱万泉河 1971",
+   "note": "1971 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b55",
+   "title": "西沙，我可爱的家乡",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1974",
+   "lyricist": "苏圻雄",
+   "composer": "吕远",
+   "genre": "影视插曲",
+   "theme": [
+    "南海",
+    "西沙"
+   ],
+   "firstLine": "在那云飞浪卷的南海上",
+   "q": "西沙我可爱的家乡 1974",
+   "note": "电影《南海风云》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b56",
+   "title": "边疆的泉水清又纯",
+   "alias": [],
+   "tier": "B",
+   "era": "文革",
+   "year": "1976",
+   "lyricist": "凯传",
+   "composer": "王酩",
+   "genre": "影视插曲",
+   "theme": [
+    "边疆",
+    "军民"
+   ],
+   "firstLine": "边疆的泉水清又纯",
+   "q": "边疆的泉水清又纯 1976",
+   "note": "电影《黑三角》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b57",
+   "title": "泉水叮咚响",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1978",
+   "lyricist": "马金星",
+   "composer": "吕远",
+   "genre": "抒情",
+   "theme": [
+    "军民",
+    "爱情"
+   ],
+   "firstLine": "泉水叮咚泉水叮咚响",
+   "q": "泉水叮咚响 1978 原版",
+   "note": "1978 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b58",
+   "title": "再见吧，妈妈",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1979",
+   "lyricist": "陈克正",
+   "composer": "张乃诚",
+   "genre": "抒情",
+   "theme": [
+    "对越自卫反击战"
+   ],
+   "firstLine": "再见吧妈妈",
+   "q": "再见吧妈妈 1979 原版",
+   "note": "1979 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b59",
+   "title": "在那桃花盛开的地方",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1980",
+   "lyricist": "邬大为、魏宝贵",
+   "composer": "铁源",
+   "genre": "抒情",
+   "theme": [
+    "边防",
+    "家乡"
+   ],
+   "firstLine": "在那桃花盛开的地方",
+   "q": "在那桃花盛开的地方 1980",
+   "note": "1980 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b60",
+   "title": "望星空",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1985",
+   "lyricist": "石祥",
+   "composer": "铁源",
+   "genre": "抒情",
+   "theme": [
+    "军人",
+    "军属"
+   ],
+   "firstLine": "夜蒙蒙望星空",
+   "q": "望星空 董文华 1985",
+   "note": "《十五的月亮》姊妹篇",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b61",
+   "title": "长城长",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "1993",
+   "lyricist": "阎肃",
+   "composer": "孟庆云",
+   "genre": "抒情",
+   "theme": [
+    "长城",
+    "军队"
+   ],
+   "firstLine": "都说长城两边是故乡",
+   "q": "长城长 董文华 1993",
+   "note": "1993 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b62",
+   "title": "当那一天来临",
+   "alias": [],
+   "tier": "B",
+   "era": "新时期",
+   "year": "2005",
+   "lyricist": "王晓岭",
+   "composer": "王路明",
+   "genre": "队列歌曲",
+   "theme": [
+    "备战",
+    "军人"
+   ],
+   "firstLine": "这是一个晴朗的早晨",
+   "q": "当那一天来临 2005",
+   "note": "2005 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "cn-b63",
+   "title": "人民海军向前进",
+   "alias": [],
+   "tier": "B",
+   "era": "建设",
+   "year": "1951",
+   "lyricist": "海政文工团创作组",
+   "composer": "绿原",
+   "genre": "进行曲",
+   "theme": [
+    "海军"
+   ],
+   "firstLine": "红旗飘舞随风扬",
+   "q": "人民海军向前进 1951",
+   "note": "1951 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c01",
+   "title": "国际歌",
+   "alias": [
+    "L'Internationale"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1871/1888",
+   "lyricist": "欧仁·鲍狄埃（瞿秋白 中文译配）",
+   "composer": "皮埃尔·狄盖特",
+   "genre": "合唱",
+   "theme": [
+    "国际共运",
+    "无产阶级"
+   ],
+   "firstLine": "起来，饥寒交迫的奴隶",
+   "q": "国际歌 中文版 瞿秋白 合唱",
+   "note": "1871 年词、1888 年曲；中文版 1923 年瞿秋白译",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c02",
+   "title": "华沙曲",
+   "alias": [
+    "华沙工人歌",
+    "Варшавянка"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1883/1905",
+   "lyricist": "瓦茨瓦夫·希文齐茨基",
+   "composer": "—（波兰革命歌曲）",
+   "genre": "合唱",
+   "theme": [
+    "国际共运",
+    "革命"
+   ],
+   "firstLine": "",
+   "q": "华沙曲 中文版 合唱",
+   "note": "波兰工人革命歌曲，俄国革命中广为传唱",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c03",
+   "title": "同志们，勇敢地前进",
+   "alias": [
+    "Смело, товарищи, в ногу"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1897",
+   "lyricist": "列昂尼德·拉金",
+   "composer": "—",
+   "genre": "进行曲",
+   "theme": [
+    "国际共运",
+    "俄国革命"
+   ],
+   "firstLine": "",
+   "q": "同志们勇敢地前进 中文版",
+   "note": "俄国社会民主工党时期革命歌曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c04",
+   "title": "红旗歌",
+   "alias": [
+    "Красное знамя"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1900",
+   "lyricist": "",
+   "composer": "",
+   "genre": "合唱",
+   "theme": [
+    "国际共运"
+   ],
+   "firstLine": "",
+   "q": "红旗歌 俄语 中文 革命歌曲",
+   "note": "俄国革命歌曲；词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c05",
+   "title": "青年近卫军",
+   "alias": [
+    "Молодая гвардия"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1922",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "共青团",
+    "苏联"
+   ],
+   "firstLine": "",
+   "q": "青年近卫军 苏联歌曲 中文",
+   "note": "苏联共青团歌曲；词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c06",
+   "title": "喀秋莎",
+   "alias": [
+    "Катюша"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1938",
+   "lyricist": "米哈伊尔·伊萨科夫斯基",
+   "composer": "马特维·勃兰切尔",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "卫国战争"
+   ],
+   "firstLine": "正当梨花开遍了天涯",
+   "q": "喀秋莎 中文版 合唱",
+   "note": "1938 年创作",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c07",
+   "title": "草原",
+   "alias": [
+    "Полюшко-поле",
+    "草原啊草原",
+    "Полюшко-поле (草原啊草原)"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1934",
+   "lyricist": "维克托·古谢夫",
+   "composer": "列夫·克尼佩尔",
+   "genre": "合唱",
+   "theme": [
+    "苏联",
+    "红军"
+   ],
+   "firstLine": "",
+   "q": "草原 苏联歌曲 中文版",
+   "note": "《辽阔的草原》，红军题材",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c08",
+   "title": "神圣的战争",
+   "alias": [
+    "Священная война"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1941",
+   "lyricist": "瓦西里·列别杰夫-库马奇",
+   "composer": "亚历山大·亚历山德罗夫",
+   "genre": "合唱",
+   "theme": [
+    "卫国战争"
+   ],
+   "firstLine": "起来，巨大的国家",
+   "q": "神圣的战争 中文版 合唱",
+   "note": "1941 年 6 月创作，苏联卫国战争第一歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c09",
+   "title": "胜利日",
+   "alias": [
+    "День Победы"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1975",
+   "lyricist": "弗拉基米尔·哈里托诺夫",
+   "composer": "达维德·图赫马诺夫",
+   "genre": "颂歌",
+   "theme": [
+    "卫国战争",
+    "胜利"
+   ],
+   "firstLine": "",
+   "q": "胜利日 中文版 合唱",
+   "note": "1975 年卫国战争胜利 30 周年",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c10",
+   "title": "牢不可破的联盟",
+   "alias": [
+    "苏联国歌"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1944",
+   "lyricist": "谢尔盖·米哈尔科夫、埃尔-列吉斯坦",
+   "composer": "亚历山大·亚历山德罗夫",
+   "genre": "颂歌",
+   "theme": [
+    "苏联"
+   ],
+   "firstLine": "自由的共和国组成的联盟",
+   "q": "牢不可破的联盟 苏联国歌 中文",
+   "note": "1944–1991 苏联国歌",
+   "onPage": true,
+   "inIndex": true,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c11",
+   "title": "祖国进行曲",
+   "alias": [
+    "Песня о Родине"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1936",
+   "lyricist": "瓦西里·列别杰夫-库马奇",
+   "composer": "伊萨克·杜纳耶夫斯基",
+   "genre": "颂歌",
+   "theme": [
+    "苏联",
+    "祖国"
+   ],
+   "firstLine": "我们祖国多么辽阔广大",
+   "q": "祖国进行曲 中文版",
+   "note": "电影《大马戏团》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c12",
+   "title": "莫斯科郊外的晚上",
+   "alias": [
+    "Подмосковные вечера"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1956",
+   "lyricist": "米哈伊尔·马图索夫斯基",
+   "composer": "瓦西里·索洛维约夫-谢多伊",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "爱情"
+   ],
+   "firstLine": "深夜花园里四处静悄悄",
+   "q": "莫斯科郊外的晚上 中文版",
+   "note": "1956 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c13",
+   "title": "灯光",
+   "alias": [
+    "Огонёк"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1943",
+   "lyricist": "米哈伊尔·伊萨科夫斯基",
+   "composer": "—",
+   "genre": "抒情",
+   "theme": [
+    "卫国战争",
+    "爱情"
+   ],
+   "firstLine": "",
+   "q": "灯光 苏联歌曲 中文版",
+   "note": "1943 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c14",
+   "title": "红莓花儿开",
+   "alias": [
+    "Ой, цветёт калина"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1949",
+   "lyricist": "米哈伊尔·伊萨科夫斯基",
+   "composer": "伊萨克·杜纳耶夫斯基",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "爱情"
+   ],
+   "firstLine": "",
+   "q": "红莓花儿开 中文版",
+   "note": "电影《库班哥萨克》插曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c15",
+   "title": "山楂树",
+   "alias": [
+    "Уральская рябинушка"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1953",
+   "lyricist": "",
+   "composer": "",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "爱情"
+   ],
+   "firstLine": "歌声轻轻荡漾在黄昏水面上",
+   "q": "山楂树 苏联歌曲 中文版",
+   "note": "乌拉尔民歌风；词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c16",
+   "title": "伏尔加船夫曲",
+   "alias": [
+    "Эй, ухнем"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "俄罗斯民歌",
+   "composer": "俄罗斯民歌",
+   "genre": "民歌",
+   "theme": [
+    "俄罗斯",
+    "劳动"
+   ],
+   "firstLine": "嘿哟嗬，嘿哟嗬",
+   "q": "伏尔加船夫曲 合唱",
+   "note": "俄罗斯民歌，夏里亚宾演唱版著名",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c17",
+   "title": "共青团员之歌",
+   "alias": [
+    "Комсомольская песня"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1947",
+   "lyricist": "加里奇",
+   "composer": "瓦西里·索洛维约夫-谢多伊",
+   "genre": "进行曲",
+   "theme": [
+    "共青团",
+    "卫国战争"
+   ],
+   "firstLine": "听吧战斗的号角发出警报",
+   "q": "共青团员之歌 中文版",
+   "note": "1947 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c18",
+   "title": "列宁山",
+   "alias": [
+    "Ленинские горы"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1949",
+   "lyricist": "多尔马托夫斯基",
+   "composer": "米留金",
+   "genre": "抒情",
+   "theme": [
+    "莫斯科",
+    "青年"
+   ],
+   "firstLine": "亲爱的朋友我们都爱列宁山",
+   "q": "列宁山 中文版",
+   "note": "1949 年创作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c19",
+   "title": "嘿，翔隼！",
+   "alias": [
+    "Гей, соколы"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "",
+   "lyricist": "乌克兰民歌",
+   "composer": "乌克兰民歌",
+   "genre": "民歌",
+   "theme": [
+    "乌克兰",
+    "革命"
+   ],
+   "firstLine": "",
+   "q": "嘿翔隼 乌克兰 合唱",
+   "note": "乌克兰民歌，苏联时期广为传唱",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c20",
+   "title": "啊，朋友再见",
+   "alias": [
+    "Bella Ciao",
+    "姑娘再见"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1944",
+   "lyricist": "意大利民歌",
+   "composer": "意大利民歌",
+   "genre": "民歌",
+   "theme": [
+    "反法西斯",
+    "意大利"
+   ],
+   "firstLine": "那一天早晨从梦中醒来",
+   "q": "啊朋友再见 中文版 合唱",
+   "note": "意大利反法西斯游击队歌曲",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c21",
+   "title": "Bandiera Rossa",
+   "alias": [
+    "红旗歌（意大利）"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1900",
+   "lyricist": "",
+   "composer": "",
+   "genre": "合唱",
+   "theme": [
+    "国际共运",
+    "意大利"
+   ],
+   "firstLine": "",
+   "q": "Bandiera Rossa 红旗 意大利",
+   "note": "意大利工人运动歌曲；词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c22",
+   "title": "国际纵队之歌",
+   "alias": [
+    "西班牙国际纵队"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1936",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "西班牙内战",
+    "国际纵队"
+   ],
+   "firstLine": "",
+   "q": "国际纵队之歌 西班牙 中文",
+   "note": "西班牙内战时期；词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c23",
+   "title": "Hasta Siempre",
+   "alias": [
+    "直到永远，指挥官"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1965",
+   "lyricist": "卡洛斯·普埃布拉",
+   "composer": "卡洛斯·普埃布拉",
+   "genre": "民歌",
+   "theme": [
+    "古巴",
+    "格瓦拉"
+   ],
+   "firstLine": "",
+   "q": "Hasta Siempre 切格瓦拉 中文",
+   "note": "1965 年献给切·格瓦拉",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c24",
+   "title": "El Pueblo Unido",
+   "alias": [
+    "团结的人民永不被击溃",
+    "团结人民之歌",
+    "El Pueblo Unido Jamás Será Vencido"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1973",
+   "lyricist": "塞尔希奥·奥尔特加",
+   "composer": "塞尔希奥·奥尔特加",
+   "genre": "合唱",
+   "theme": [
+    "智利",
+    "人民团结"
+   ],
+   "firstLine": "",
+   "q": "El Pueblo Unido 团结的人民",
+   "note": "1973 年智利阿连德时期",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c25",
+   "title": "朝鲜人民军军歌",
+   "alias": [],
+   "tier": "C",
+   "era": "国际",
+   "year": "1946",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "朝鲜"
+   ],
+   "firstLine": "",
+   "q": "朝鲜人民军军歌 中文",
+   "note": "词曲信息待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c26",
+   "title": "进军歌",
+   "alias": [
+    "Tiến Quân Ca",
+    "越南国歌"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1944",
+   "lyricist": "文高",
+   "composer": "文高",
+   "genre": "进行曲",
+   "theme": [
+    "越南"
+   ],
+   "firstLine": "",
+   "q": "进军歌 越南 中文",
+   "note": "1944 年创作，越南国歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c27",
+   "title": "最美好的前途",
+   "alias": [
+    "Прекрасное далёко"
+   ],
+   "tier": "C",
+   "era": "苏联",
+   "year": "1985",
+   "lyricist": "尤里·恩京",
+   "composer": "叶夫根尼·克雷拉托夫",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "未来"
+   ],
+   "firstLine": "",
+   "q": "最美好的前途 苏联 电影",
+   "note": "电影《来自未来的客人》主题歌",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "int-c28",
+   "title": "俄罗斯士兵之歌",
+   "alias": [],
+   "tier": "C",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "士兵"
+   ],
+   "firstLine": "",
+   "q": "俄罗斯士兵之歌 中文",
+   "note": "站内已有；词曲信息待核",
+   "onPage": true,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "int-c29",
+   "title": "Which Side Are You On?",
+   "alias": [
+    "你站在哪一边"
+   ],
+   "tier": "C",
+   "era": "国际",
+   "year": "1931",
+   "lyricist": "弗洛伦斯·里斯",
+   "composer": "弗洛伦斯·里斯",
+   "genre": "民歌",
+   "theme": [
+    "美国",
+    "工人运动"
+   ],
+   "firstLine": "",
+   "q": "Which Side Are You On 中文",
+   "note": "1931 年美国煤矿工人罢工歌曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d01",
+   "title": "打虎上山",
+   "alias": [
+    "智取威虎山选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1967",
+   "lyricist": "上海京剧团《智取威虎山》剧组",
+   "composer": "上海京剧团《智取威虎山》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "杨子荣"
+   ],
+   "firstLine": "穿林海跨雪原气冲霄汉",
+   "q": "打虎上山 智取威虎山 童祥苓",
+   "note": "现代京剧《智取威虎山》第五场",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d02",
+   "title": "甘洒热血写春秋",
+   "alias": [
+    "智取威虎山选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1967",
+   "lyricist": "上海京剧团《智取威虎山》剧组",
+   "composer": "上海京剧团《智取威虎山》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "杨子荣"
+   ],
+   "firstLine": "今日痛饮庆功酒",
+   "q": "甘洒热血写春秋 智取威虎山",
+   "note": "《智取威虎山》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d03",
+   "title": "都有一颗红亮的心",
+   "alias": [
+    "红灯记选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1964",
+   "lyricist": "中国京剧院《红灯记》剧组",
+   "composer": "中国京剧院《红灯记》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "铁梅"
+   ],
+   "firstLine": "我家的表叔数不清",
+   "q": "都有一颗红亮的心 红灯记 刘长瑜",
+   "note": "现代京剧《红灯记》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d04",
+   "title": "浑身是胆雄赳赳",
+   "alias": [
+    "红灯记选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1964",
+   "lyricist": "中国京剧院《红灯记》剧组",
+   "composer": "中国京剧院《红灯记》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "李玉和"
+   ],
+   "firstLine": "临行喝妈一碗酒",
+   "q": "浑身是胆雄赳赳 红灯记 浩亮",
+   "note": "《红灯记》李玉和唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d05",
+   "title": "临行喝妈一碗酒",
+   "alias": [
+    "红灯记选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1964",
+   "lyricist": "中国京剧院《红灯记》剧组",
+   "composer": "中国京剧院《红灯记》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "李玉和"
+   ],
+   "firstLine": "临行喝妈一碗酒",
+   "q": "临行喝妈一碗酒 红灯记",
+   "note": "与《浑身是胆雄赳赳》同段，可合并采集",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d06",
+   "title": "智斗",
+   "alias": [
+    "沙家浜选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1964",
+   "lyricist": "北京京剧团《沙家浜》剧组",
+   "composer": "北京京剧团《沙家浜》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "阿庆嫂"
+   ],
+   "firstLine": "垒起七星灶，铜壶煮三江",
+   "q": "智斗 沙家浜 阿庆嫂 刁德一",
+   "note": "《沙家浜》阿庆嫂、刁德一、胡传魁对唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d07",
+   "title": "要学那泰山顶上一青松",
+   "alias": [
+    "沙家浜选段"
+   ],
+   "tier": "D",
+   "era": "戏曲",
+   "year": "1964",
+   "lyricist": "北京京剧团《沙家浜》剧组",
+   "composer": "北京京剧团《沙家浜》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "郭建光"
+   ],
+   "firstLine": "要学那泰山顶上一青松",
+   "q": "要学那泰山顶上一青松 沙家浜",
+   "note": "《沙家浜》郭建光唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d08",
+   "title": "娘子军连歌",
+   "alias": [
+    "红色娘子军"
+   ],
+   "tier": "D",
+   "era": "建设",
+   "year": "1961",
+   "lyricist": "梁信",
+   "composer": "黄准",
+   "genre": "影视插曲",
+   "theme": [
+    "红色娘子军",
+    "海南"
+   ],
+   "firstLine": "向前进，向前进",
+   "q": "娘子军连歌 红色娘子军 1961",
+   "note": "电影《红色娘子军》主题歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d09",
+   "title": "万泉河水清又清",
+   "alias": [
+    "红色娘子军选段"
+   ],
+   "tier": "D",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "集体",
+   "composer": "吴祖强、杜鸣心等",
+   "genre": "芭蕾选段",
+   "theme": [
+    "红色娘子军"
+   ],
+   "firstLine": "万泉河水清又清",
+   "q": "万泉河水清又清 芭蕾 红色娘子军",
+   "note": "芭蕾舞剧《红色娘子军》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d10",
+   "title": "恨似高山仇似海",
+   "alias": [
+    "白毛女选段"
+   ],
+   "tier": "D",
+   "era": "解放",
+   "year": "1945",
+   "lyricist": "贺敬之、丁毅",
+   "composer": "马可、张鲁、瞿维等",
+   "genre": "歌剧选段",
+   "theme": [
+    "白毛女",
+    "控诉"
+   ],
+   "firstLine": "恨似高山仇似海",
+   "q": "恨似高山仇似海 白毛女 郭兰英",
+   "note": "歌剧《白毛女》喜儿唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d11",
+   "title": "看天下劳苦人民都解放",
+   "alias": [
+    "洪湖赤卫队选段"
+   ],
+   "tier": "D",
+   "era": "建设",
+   "year": "1959",
+   "lyricist": "梅少山、张敬安、杨会召、欧阳谦叔",
+   "composer": "张敬安、欧阳谦叔",
+   "genre": "歌剧选段",
+   "theme": [
+    "洪湖赤卫队",
+    "韩英"
+   ],
+   "firstLine": "娘的眼泪似水淌",
+   "q": "看天下劳苦人民都解放 洪湖赤卫队",
+   "note": "歌剧《洪湖赤卫队》韩英唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d12",
+   "title": "家住安源",
+   "alias": [
+    "杜鹃山选段"
+   ],
+   "tier": "D",
+   "era": "文革",
+   "year": "1973",
+   "lyricist": "北京京剧团《杜鹃山》剧组",
+   "composer": "北京京剧团《杜鹃山》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "柯湘"
+   ],
+   "firstLine": "家住安源萍水头",
+   "q": "家住安源 杜鹃山 杨春霞",
+   "note": "现代京剧《杜鹃山》柯湘唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d13",
+   "title": "乱云飞",
+   "alias": [
+    "杜鹃山选段"
+   ],
+   "tier": "D",
+   "era": "文革",
+   "year": "1973",
+   "lyricist": "北京京剧团《杜鹃山》剧组",
+   "composer": "北京京剧团《杜鹃山》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "柯湘"
+   ],
+   "firstLine": "乱云飞松涛吼群山奔涌",
+   "q": "乱云飞 杜鹃山 杨春霞",
+   "note": "《杜鹃山》核心唱段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d14",
+   "title": "打败美帝野心狼",
+   "alias": [
+    "奇袭白虎团选段"
+   ],
+   "tier": "D",
+   "era": "文革",
+   "year": "1972",
+   "lyricist": "山东省京剧团《奇袭白虎团》剧组",
+   "composer": "山东省京剧团《奇袭白虎团》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "抗美援朝"
+   ],
+   "firstLine": "打败美帝野心狼",
+   "q": "打败美帝野心狼 奇袭白虎团",
+   "note": "现代京剧《奇袭白虎团》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d15",
+   "title": "忠于人民忠于党",
+   "alias": [
+    "海港选段"
+   ],
+   "tier": "D",
+   "era": "文革",
+   "year": "1972",
+   "lyricist": "上海京剧团《海港》剧组",
+   "composer": "上海京剧团《海港》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "海港"
+   ],
+   "firstLine": "忠于人民忠于党",
+   "q": "忠于人民忠于党 海港",
+   "note": "现代京剧《海港》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "op-d16",
+   "title": "手捧宝书满心暖",
+   "alias": [
+    "龙江颂选段"
+   ],
+   "tier": "D",
+   "era": "文革",
+   "year": "1972",
+   "lyricist": "上海京剧团《龙江颂》剧组",
+   "composer": "上海京剧团《龙江颂》剧组",
+   "genre": "京剧选段",
+   "theme": [
+    "样板戏",
+    "龙江颂"
+   ],
+   "firstLine": "手捧宝书满心暖",
+   "q": "手捧宝书满心暖 龙江颂",
+   "note": "现代京剧《龙江颂》选段",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su01",
+   "title": "搭枪卡",
+   "alias": [
+    "Тачанка",
+    "塔强卡"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1937",
+   "lyricist": "米哈伊尔·鲁杰尔曼",
+   "composer": "康斯坦丁·李斯托夫",
+   "genre": "进行曲",
+   "theme": [
+    "苏联",
+    "国内战争"
+   ],
+   "firstLine": "",
+   "q": "Тачанка 搭枪卡 Листов 红军合唱团",
+   "note": "1937 年据鲁杰尔曼同名诗谱曲，唱国内战争机枪马车",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su02",
+   "title": "斯大林炮兵进行曲",
+   "alias": [
+    "Марш артиллеристов",
+    "炮兵进行曲"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1943",
+   "lyricist": "维克托·古谢夫",
+   "composer": "吉洪·赫连尼科夫",
+   "genre": "进行曲",
+   "theme": [
+    "苏联",
+    "卫国战争"
+   ],
+   "firstLine": "",
+   "q": "Марш артиллеристов 斯大林炮兵进行曲 赫连尼科夫",
+   "note": "1943 年亚历山德罗夫歌舞团首演，卫国战争炮兵之歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su03",
+   "title": "歌唱动荡的青春",
+   "alias": [
+    "Песня о тревожной молодости"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1958",
+   "lyricist": "列夫·奥沙宁",
+   "composer": "亚历山德拉·巴赫慕托娃",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "青年"
+   ],
+   "firstLine": "",
+   "q": "Песня о тревожной молодости 歌唱动荡的青春 薛范",
+   "note": "电影《在那一边》主题歌，薛范中文译配",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su04",
+   "title": "战壕里",
+   "alias": [
+    "В землянке",
+    "窑洞里"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1941/1942",
+   "lyricist": "阿列克谢·苏尔科夫",
+   "composer": "康斯坦丁·李斯托夫",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "卫国战争"
+   ],
+   "firstLine": "",
+   "q": "В землянке 战壕里 苏联歌曲 中文字幕",
+   "note": "1941 年前线诗，1942 年谱曲；中文或译《窑洞里》待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su05",
+   "title": "夜莺",
+   "alias": [
+    "Соловьи"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1944",
+   "lyricist": "阿列克谢·法季扬诺夫",
+   "composer": "瓦西里·索洛维约夫-谢多伊",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "卫国战争"
+   ],
+   "firstLine": "",
+   "q": "Соловьи 夜莺 苏联歌曲 法季扬诺夫",
+   "note": "1944 年创作，初名《春天也来到我们前线》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su06",
+   "title": "我的莫斯科",
+   "alias": [
+    "Дорогая моя столица",
+    "Моя Москва"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1941/1942",
+   "lyricist": "马克·利相斯基、谢尔盖·阿格拉尼扬",
+   "composer": "伊萨克·杜纳耶夫斯基",
+   "genre": "颂歌",
+   "theme": [
+    "苏联",
+    "莫斯科"
+   ],
+   "firstLine": "",
+   "q": "Моя Москва 我的莫斯科 杜纳耶夫斯基",
+   "note": "卫国战争时期创作；1995 年起为莫斯科市歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su07",
+   "title": "坦克兵进行曲",
+   "alias": [
+    "Марш советских танкистов",
+    "三个坦克兵"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1938",
+   "lyricist": "鲍里斯·拉斯基",
+   "composer": "波克拉什兄弟",
+   "genre": "进行曲",
+   "theme": [
+    "苏联",
+    "军旅"
+   ],
+   "firstLine": "",
+   "q": "Марш советских танкистов 坦克兵进行曲",
+   "note": "1938 年作，1939 年电影《拖拉机手》中唱响",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su08",
+   "title": "航空进行曲",
+   "alias": [
+    "Авиамарш",
+    "空军进行曲"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1923",
+   "lyricist": "帕维尔·格尔曼",
+   "composer": "尤利·海特",
+   "genre": "进行曲",
+   "theme": [
+    "苏联",
+    "空军"
+   ],
+   "firstLine": "",
+   "q": "Авиамарш 航空进行曲 苏联 更高更高",
+   "note": "1923 年发表，1933 年起为苏联空军军歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su09",
+   "title": "卡林卡",
+   "alias": [
+    "Калинка",
+    "雪球花"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1860",
+   "lyricist": "伊万·拉里奥诺夫",
+   "composer": "伊万·拉里奥诺夫",
+   "genre": "民歌",
+   "theme": [
+    "俄罗斯",
+    "民间"
+   ],
+   "firstLine": "",
+   "q": "Калинка 卡林卡 红旗歌舞团",
+   "note": "1860 年仿民歌创作，常被误作俄罗斯民歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su10",
+   "title": "苏丽珂",
+   "alias": [
+    "Сулико"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "阿卡基·采列捷利",
+   "composer": "瓦林卡·采列捷利",
+   "genre": "抒情",
+   "theme": [
+    "格鲁吉亚",
+    "爱情"
+   ],
+   "firstLine": "",
+   "q": "Сулико 苏丽珂 格鲁吉亚 合唱",
+   "note": "格鲁吉亚抒情歌，19 世纪末；常误标为民歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su11",
+   "title": "三套车",
+   "alias": [
+    "Тройка",
+    "Вот мчится тройка удалая"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "待核（一说特列福列夫）",
+   "composer": "俄罗斯民歌",
+   "genre": "民歌",
+   "theme": [
+    "俄罗斯",
+    "民间"
+   ],
+   "firstLine": "",
+   "q": "三套车 俄罗斯民歌 中文 合唱",
+   "note": "俄名与词作者待核：一说《Вот мчится тройка удалая》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su12",
+   "title": "多瑙河之波",
+   "alias": [
+    "Дунайские волны",
+    "Valurile Dunării"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1880",
+   "lyricist": "",
+   "composer": "扬·伊万诺维奇",
+   "genre": "圆舞曲",
+   "theme": [
+    "罗马尼亚",
+    "圆舞曲"
+   ],
+   "firstLine": "",
+   "q": "Дунайские волны 多瑙河之波 苏联 填词版",
+   "note": "1880 年罗马尼亚圆舞曲，苏联时期填词传唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su13",
+   "title": "顿河好汉",
+   "alias": [
+    "Донцы-молодцы"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "民歌",
+   "theme": [
+    "顿河",
+    "哥萨克"
+   ],
+   "firstLine": "",
+   "q": "顿河好汉 苏联歌曲 哥萨克 合唱",
+   "note": "未检出确证：疑为顿河哥萨克民歌《Донцы-молодцы》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su14",
+   "title": "哥萨克摇篮曲",
+   "alias": [
+    "Казачья колыбельная"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "米哈伊尔·莱蒙托夫（诗）",
+   "composer": "待核",
+   "genre": "抒情",
+   "theme": [
+    "哥萨克",
+    "母爱"
+   ],
+   "firstLine": "",
+   "q": "Казачья колыбельная 哥萨克摇篮曲 苏联",
+   "note": "据莱蒙托夫 1840 年诗作谱曲，中译见苏联歌曲集",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su15",
+   "title": "沿着彼得大街",
+   "alias": [
+    "Вдоль по Питерской"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "俄罗斯民歌",
+   "composer": "俄罗斯民歌",
+   "genre": "民歌",
+   "theme": [
+    "俄罗斯",
+    "民间"
+   ],
+   "firstLine": "",
+   "q": "Вдоль по Питерской 沿着彼得大街 合唱",
+   "note": "俄罗斯城市民歌，苏联时期常作音乐会曲目",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su16",
+   "title": "阿廖沙",
+   "alias": [
+    "Алёша"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1966",
+   "lyricist": "康斯坦丁·万申金",
+   "composer": "爱德华·柯尔马诺夫斯基",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "纪念"
+   ],
+   "firstLine": "",
+   "q": "Алёша 阿廖沙 苏联歌曲 保加利亚纪念碑",
+   "note": "1966 年为保加利亚普罗夫迪夫苏军纪念碑而作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su17",
+   "title": "布良斯克森林",
+   "alias": [
+    "Брянский лес"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1944",
+   "lyricist": "阿纳托利·索弗罗诺夫",
+   "composer": "西吉兹蒙德·卡茨",
+   "genre": "民歌",
+   "theme": [
+    "苏联",
+    "游击队"
+   ],
+   "firstLine": "",
+   "q": "Брянский лес 布良斯克森林 游击队之歌",
+   "note": "1944 年创作的游击队员之歌，俄式合唱常用",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su18",
+   "title": "红军最强大",
+   "alias": [
+    "Красная Армия всех сильней",
+    "白军黑男爵"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "1920",
+   "lyricist": "帕维尔·格里戈里耶夫",
+   "composer": "德米特里·波克拉什",
+   "genre": "进行曲",
+   "theme": [
+    "苏联",
+    "国内战争"
+   ],
+   "firstLine": "",
+   "q": "Красная Армия всех сильней 红军最强大",
+   "note": "1920 年国内战争歌曲，副歌“红军最强大”",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-su19",
+   "title": "俄罗斯联邦国歌",
+   "alias": [
+    "Гимн России"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "2000",
+   "lyricist": "谢尔盖·米哈尔科夫",
+   "composer": "亚历山大·亚历山德罗夫",
+   "genre": "颂歌",
+   "theme": [
+    "俄罗斯",
+    "国歌"
+   ],
+   "firstLine": "",
+   "q": "Гимн России 俄罗斯国歌 2000 亚历山德罗夫",
+   "note": "2000 年启用，沿用 1944 年苏联国歌旋律",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-su20",
+   "title": "春天里的花园花儿美丽",
+   "alias": [
+    "Расцвели в саду цветы"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "抒情",
+   "theme": [
+    "苏联",
+    "春天"
+   ],
+   "firstLine": "",
+   "q": "春天里的花园花儿美丽 苏联歌曲 中文",
+   "note": "中译苏联歌曲，原文曲名与作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-ee01",
+   "title": "兄弟，向着太阳，向着自由",
+   "alias": [
+    "Brüder, zur Sonne, zur Freiheit"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "",
+   "lyricist": "赫尔曼·舍尔兴",
+   "composer": "俄国革命歌曲曲调",
+   "genre": "合唱",
+   "theme": [
+    "德国",
+    "工人运动"
+   ],
+   "firstLine": "",
+   "q": "Brüder zur Sonne zur Freiheit 兄弟向着太阳",
+   "note": "德国工人歌，曲调取自俄《同志们，勇敢地前进》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-ee02",
+   "title": "红罂粟",
+   "alias": [
+    "Czerwone maki na Monte Cassino"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1944",
+   "lyricist": "费利克斯·科纳尔斯基",
+   "composer": "阿尔弗雷德·舒茨",
+   "genre": "抒情",
+   "theme": [
+    "波兰",
+    "二战"
+   ],
+   "firstLine": "",
+   "q": "Czerwone maki na Monte Cassino 红罂粟 波兰",
+   "note": "1944 年卡西诺山战役后作，波兰二战代表曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-ee03",
+   "title": "第一旅",
+   "alias": [
+    "Pierwsza Brygada",
+    "My, Pierwsza Brygada"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1918",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "波兰",
+    "军团"
+   ],
+   "firstLine": "",
+   "q": "Pierwsza Brygada 第一旅 波兰军团歌",
+   "note": "毕苏斯基军团歌，1918 年前后成形；作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-ee04",
+   "title": "游击队员之歌",
+   "alias": [
+    "Po šumama i gorama",
+    "南斯拉夫游击队员之歌"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1942",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "南斯拉夫",
+    "游击队"
+   ],
+   "firstLine": "",
+   "q": "Po šumama i gorama 南斯拉夫 游击队之歌",
+   "note": "南人民解放军歌曲，二战游击队题材",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-ee05",
+   "title": "铁托元帅进行曲",
+   "alias": [
+    "Uz maršala Tita"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1943",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "南斯拉夫",
+    "铁托"
+   ],
+   "firstLine": "",
+   "q": "Uz maršala Tita 铁托元帅 南斯拉夫歌曲",
+   "note": "二战南斯拉夫游击队歌曲，作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-ee06",
+   "title": "秘密行军",
+   "alias": [
+    "Der heimliche Aufmarsch"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1931",
+   "lyricist": "埃里希·魏纳特",
+   "composer": "汉斯·艾斯勒",
+   "genre": "进行曲",
+   "theme": [
+    "德国",
+    "反法西斯"
+   ],
+   "firstLine": "",
+   "q": "Der heimliche Aufmarsch 秘密行军 艾斯勒",
+   "note": "1931 年反法西斯宣传歌，魏纳特词、艾斯勒曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-ee07",
+   "title": "团结之歌",
+   "alias": [
+    "Solidaritätslied"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1931",
+   "lyricist": "贝托尔特·布莱希特",
+   "composer": "汉斯·艾斯勒",
+   "genre": "进行曲",
+   "theme": [
+    "德国",
+    "团结"
+   ],
+   "firstLine": "",
+   "q": "Solidaritätslied 团结之歌 布莱希特 艾斯勒",
+   "note": "1931 年为电影《库勒·汪贝》作",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we01",
+   "title": "风在呼啸",
+   "alias": [
+    "Fischia il vento"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1943",
+   "lyricist": "费利切·卡肖内",
+   "composer": "借用《喀秋莎》曲调",
+   "genre": "民歌",
+   "theme": [
+    "意大利",
+    "游击队"
+   ],
+   "firstLine": "",
+   "q": "Fischia il vento 意大利游击队歌 喀秋莎曲调",
+   "note": "1943 年意大利加里波第旅军歌，曲调同《喀秋莎》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we02",
+   "title": "游击队之歌",
+   "alias": [
+    "Le Chant des partisans",
+    "法国游击队之歌"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1943",
+   "lyricist": "约瑟夫·凯塞尔、莫里斯·德吕翁",
+   "composer": "安娜·玛丽",
+   "genre": "抒情",
+   "theme": [
+    "法国",
+    "抵抗运动"
+   ],
+   "firstLine": "",
+   "q": "Le Chant des partisans 法国游击队之歌",
+   "note": "1943 年法国抵抗运动之歌，曲 1941 年成于伦敦",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we03",
+   "title": "街垒之上",
+   "alias": [
+    "A las Barricadas"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1936",
+   "lyricist": "瓦莱里亚诺·奥罗邦·费尔南德斯",
+   "composer": "借用《华沙曲》曲调",
+   "genre": "合唱",
+   "theme": [
+    "西班牙",
+    "内战"
+   ],
+   "firstLine": "",
+   "q": "A las Barricadas 街垒之上 西班牙内战",
+   "note": "1936 年西班牙无政府工团歌，曲调同《华沙曲》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we04",
+   "title": "如果你要写信给我",
+   "alias": [
+    "Si me quieres escribir"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1936",
+   "lyricist": "佚名",
+   "composer": "西班牙民歌",
+   "genre": "民歌",
+   "theme": [
+    "西班牙",
+    "内战"
+   ],
+   "firstLine": "",
+   "q": "Si me quieres escribir 西班牙内战歌曲",
+   "note": "西班牙内战共和国军歌，作者佚名",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-we05",
+   "title": "格兰多拉",
+   "alias": [
+    "Grândola, Vila Morena"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1974",
+   "lyricist": "若泽·阿丰索",
+   "composer": "若泽·阿丰索",
+   "genre": "民歌",
+   "theme": [
+    "葡萄牙",
+    "康乃馨革命"
+   ],
+   "firstLine": "",
+   "q": "Grândola Vila Morena 葡萄牙 康乃馨革命",
+   "note": "1974 年康乃馨革命信号曲，阿丰索词曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we06",
+   "title": "樱桃时节",
+   "alias": [
+    "Le Temps des cerises"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1866",
+   "lyricist": "让-巴蒂斯特·克莱芒",
+   "composer": "安托万·勒纳尔",
+   "genre": "抒情",
+   "theme": [
+    "法国",
+    "巴黎公社"
+   ],
+   "firstLine": "",
+   "q": "Le Temps des cerises 樱桃时节 巴黎公社",
+   "note": "1866 年作，巴黎公社后成为公社纪念曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-we07",
+   "title": "希腊游击队之歌",
+   "alias": [
+    "Της Αμύνης τα παιδιά"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "进行曲",
+   "theme": [
+    "希腊",
+    "游击队"
+   ],
+   "firstLine": "",
+   "q": "希腊游击队之歌 希腊 抵抗运动 歌曲",
+   "note": "希腊抵抗运动歌曲，具体曲目与作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-we08",
+   "title": "里埃戈颂",
+   "alias": [
+    "Himno de Riego"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1820",
+   "lyricist": "埃瓦里斯托·圣米格尔",
+   "composer": "何塞·梅尔乔·戈米斯",
+   "genre": "进行曲",
+   "theme": [
+    "西班牙",
+    "共和"
+   ],
+   "firstLine": "",
+   "q": "Himno de Riego 里埃戈颂 西班牙第二共和国",
+   "note": "1820 年作，1931–1939 年西班牙共和国国歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-la01",
+   "title": "关塔那摩姑娘",
+   "alias": [
+    "Guantanamera",
+    "Guajira guantanamera"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1928",
+   "lyricist": "何塞·马蒂（诗）、奥尔邦改编",
+   "composer": "何塞伊托·费尔南德斯",
+   "genre": "民歌",
+   "theme": [
+    "古巴",
+    "民间"
+   ],
+   "firstLine": "",
+   "q": "Guantanamera 关塔那摩姑娘 古巴",
+   "note": "曲 1928 年，流传词取自马蒂《Versos sencillos》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-la02",
+   "title": "我们必胜",
+   "alias": [
+    "Venceremos"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1970",
+   "lyricist": "克劳迪奥·伊图拉",
+   "composer": "塞尔希奥·奥尔特加",
+   "genre": "合唱",
+   "theme": [
+    "智利",
+    "人民团结"
+   ],
+   "firstLine": "",
+   "q": "Venceremos 我们必胜 智利 人民团结阵线",
+   "note": "1970 年智利人民团结阵线竞选歌，后成经典",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-la03",
+   "title": "和平生活的权利",
+   "alias": [
+    "El derecho de vivir en paz"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1971",
+   "lyricist": "维克多·哈拉",
+   "composer": "维克多·哈拉",
+   "genre": "抒情",
+   "theme": [
+    "智利",
+    "和平"
+   ],
+   "firstLine": "",
+   "q": "El derecho de vivir en paz 维克多哈拉",
+   "note": "1971 年同名专辑主打，献给胡志明",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-la04",
+   "title": "与众人同唱",
+   "alias": [
+    "Canción con todos"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1969",
+   "lyricist": "阿曼多·特哈达·戈麦斯",
+   "composer": "塞萨尔·伊塞利亚",
+   "genre": "民歌",
+   "theme": [
+    "拉美",
+    "团结"
+   ],
+   "firstLine": "",
+   "q": "Canción con todos 拉美 新歌谣运动",
+   "note": "1969 年拉美新歌谣运动代表作，泛拉美团结之歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-as01",
+   "title": "金日成将军之歌",
+   "alias": [
+    "김일성장군의 노래"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1946",
+   "lyricist": "",
+   "composer": "",
+   "genre": "颂歌",
+   "theme": [
+    "朝鲜",
+    "领袖"
+   ],
+   "firstLine": "",
+   "q": "金日成将军之歌 朝鲜 合唱",
+   "note": "朝鲜 1946 年前后创作，词曲作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-as02",
+   "title": "赤旗之歌",
+   "alias": [
+    "赤旗の歌"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1922",
+   "lyricist": "",
+   "composer": "借用《华沙曲》曲调",
+   "genre": "合唱",
+   "theme": [
+    "日本",
+    "工人运动"
+   ],
+   "firstLine": "",
+   "q": "赤旗の歌 日本 革命歌 华沙曲",
+   "note": "日本战前无产阶级歌曲，曲调同《华沙曲》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-an01",
+   "title": "永远团结",
+   "alias": [
+    "Solidarity Forever"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1915",
+   "lyricist": "拉尔夫·卓别林",
+   "composer": "借用《约翰·布朗的遗体》曲调",
+   "genre": "合唱",
+   "theme": [
+    "美国",
+    "工会"
+   ],
+   "firstLine": "",
+   "q": "Solidarity Forever 美国工会歌 IWW",
+   "note": "1915 年为世界产业工人联合会作，沿用老赞美诗曲调",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-an02",
+   "title": "乔·希尔",
+   "alias": [
+    "Joe Hill",
+    "I Dreamed I Saw Joe Hill Last Night"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1936",
+   "lyricist": "阿尔弗雷德·海斯",
+   "composer": "厄尔·罗宾逊",
+   "genre": "民歌",
+   "theme": [
+    "美国",
+    "工人运动"
+   ],
+   "firstLine": "",
+   "q": "Joe Hill 乔希尔 工人歌曲 Paul Robeson",
+   "note": "1936 年为工会歌者乔·希尔作，罗伯逊常唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-an03",
+   "title": "红旗",
+   "alias": [
+    "The Red Flag",
+    "英国红旗歌"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "1889",
+   "lyricist": "吉姆·康奈尔",
+   "composer": "借用德国民歌《枞树》（O Tannenbaum）曲调",
+   "genre": "合唱",
+   "theme": [
+    "英国",
+    "工党"
+   ],
+   "firstLine": "",
+   "q": "The Red Flag 英国红旗歌 工党",
+   "note": "1889 年英国工运歌，曲调借用德国民歌《枞树》",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-an04",
+   "title": "我们必将胜利",
+   "alias": [
+    "We Shall Overcome"
+   ],
+   "tier": "E",
+   "era": "国际",
+   "year": "",
+   "lyricist": "佚名（民权运动集体）",
+   "composer": "借用福音歌曲",
+   "genre": "合唱",
+   "theme": [
+    "美国",
+    "民权"
+   ],
+   "firstLine": "",
+   "q": "We Shall Overcome 美国民权运动歌曲",
+   "note": "由工会/教会歌曲演化，1960 年代民权运动圣歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn01",
+   "title": "天上的太阳红彤彤",
+   "alias": [
+    "天上太阳红彤彤"
+   ],
+   "tier": "E",
+   "era": "文革",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "颂歌",
+   "theme": [
+    "领袖",
+    "颂歌"
+   ],
+   "firstLine": "天上太阳红彤彤",
+   "q": "天上太阳红彤彤 文革歌曲 原唱",
+   "note": "颂毛泽东的红歌，词曲作者与年代待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn02",
+   "title": "大海航行靠舵手",
+   "alias": [],
+   "tier": "E",
+   "era": "建设",
+   "year": "1964",
+   "lyricist": "李郁文",
+   "composer": "王双印",
+   "genre": "颂歌",
+   "theme": [
+    "领袖",
+    "群众歌咏"
+   ],
+   "firstLine": "大海航行靠舵手",
+   "q": "大海航行靠舵手 1964 原唱",
+   "note": "1964 年创作，文革期间群众歌咏必唱曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn03",
+   "title": "抬头望见北斗星",
+   "alias": [],
+   "tier": "E",
+   "era": "文革",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "抒情",
+   "theme": [
+    "领袖",
+    "怀念"
+   ],
+   "firstLine": "抬头望见北斗星",
+   "q": "抬头望见北斗星 文革 歌曲",
+   "note": "文革时期群众歌曲，词曲作者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn04",
+   "title": "远飞的大雁",
+   "alias": [],
+   "tier": "E",
+   "era": "文革",
+   "year": "",
+   "lyricist": "",
+   "composer": "藏族民歌改编",
+   "genre": "民歌改编",
+   "theme": [
+    "西藏",
+    "思念"
+   ],
+   "firstLine": "远飞的大雁",
+   "q": "远飞的大雁 藏族民歌 1970年代",
+   "note": "藏族民歌改编，1970 年代传唱；编曲者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn05",
+   "title": "山丹丹开花红艳艳",
+   "alias": [],
+   "tier": "E",
+   "era": "文革",
+   "year": "1971",
+   "lyricist": "李若冰、关鹤岩等（集体）",
+   "composer": "陕北民歌（集体改编）",
+   "genre": "民歌改编",
+   "theme": [
+    "陕北",
+    "颂歌"
+   ],
+   "firstLine": "山丹丹开花红艳艳",
+   "q": "山丹丹开花红艳艳 1971 陕西",
+   "note": "1971 年据陕北民歌集体改编，歌唱中央红军到陕北",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn06",
+   "title": "绣金匾",
+   "alias": [],
+   "tier": "E",
+   "era": "文革",
+   "year": "1976",
+   "lyricist": "陕北民歌（集体填词）",
+   "composer": "陕北民歌",
+   "genre": "民歌改编",
+   "theme": [
+    "陕北",
+    "怀念"
+   ],
+   "firstLine": "正月里闹元宵",
+   "q": "绣金匾 郭兰英 1976",
+   "note": "陕北民歌，1976 年郭兰英改词演唱后广为流传",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn07",
+   "title": "咱们的领袖毛泽东",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "",
+   "lyricist": "陕北民歌（集体填词）",
+   "composer": "陕北民歌",
+   "genre": "民歌改编",
+   "theme": [
+    "陕北",
+    "领袖"
+   ],
+   "firstLine": "高楼万丈平地起",
+   "q": "咱们的领袖毛泽东 陕北民歌",
+   "note": "陕北民歌填词，1940 年代延安传唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn08",
+   "title": "军民大生产",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1943",
+   "lyricist": "张寒晖（据陇东民歌填词）",
+   "composer": "陇东民歌",
+   "genre": "民歌改编",
+   "theme": [
+    "大生产",
+    "军民"
+   ],
+   "firstLine": "解放区呀么嗬嗨",
+   "q": "军民大生产 张寒晖 1943",
+   "note": "1943 年延安大生产运动，据陇东民歌填词",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn09",
+   "title": "工农兵联合起来",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "",
+   "lyricist": "佚名",
+   "composer": "借用日本《学生宿舍的旧吊桶》曲调",
+   "genre": "进行曲",
+   "theme": [
+    "苏区",
+    "工农"
+   ],
+   "firstLine": "工农兵联合起来",
+   "q": "工农兵联合起来 红军 歌曲",
+   "note": "苏区广为传唱，曲调借自日本学生歌；作者佚名",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn10",
+   "title": "八月桂花遍地开",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1929",
+   "lyricist": "集体（填词）",
+   "composer": "鄂豫皖民歌《八段锦》",
+   "genre": "民歌改编",
+   "theme": [
+    "苏区",
+    "鄂豫皖"
+   ],
+   "firstLine": "八月桂花遍地开",
+   "q": "八月桂花遍地开 1929 鄂豫皖",
+   "note": "1929 年鄂豫皖苏区据《八段锦》填词",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn11",
+   "title": "送郎当红军",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "",
+   "lyricist": "苏区民歌（集体填词）",
+   "composer": "江西民歌",
+   "genre": "民歌改编",
+   "theme": [
+    "苏区",
+    "参军"
+   ],
+   "firstLine": "送郎当红军",
+   "q": "送郎当红军 江西民歌 苏区",
+   "note": "苏区扩红民歌，多版本流传；整理者待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn12",
+   "title": "抗大校歌",
+   "alias": [
+    "抗日军政大学校歌"
+   ],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1937",
+   "lyricist": "凯丰",
+   "composer": "吕骥",
+   "genre": "合唱",
+   "theme": [
+    "抗战",
+    "抗大"
+   ],
+   "firstLine": "黄河之滨集合着一群中华民族优秀的子孙",
+   "q": "抗大校歌 吕骥 1937",
+   "note": "1937 年抗日军政大学校歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn13",
+   "title": "延安颂",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1938",
+   "lyricist": "莫耶",
+   "composer": "郑律成",
+   "genre": "颂歌",
+   "theme": [
+    "延安",
+    "颂歌"
+   ],
+   "firstLine": "夕阳辉耀着山头的塔影",
+   "q": "延安颂 郑律成 1938 原版",
+   "note": "1938 年延安创作，郑律成谱曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn14",
+   "title": "二月里来",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "塞克",
+   "composer": "冼星海",
+   "genre": "民歌改编",
+   "theme": [
+    "大生产",
+    "抗战"
+   ],
+   "firstLine": "二月里来呀好春光",
+   "q": "二月里来 冼星海 生产大合唱",
+   "note": "《生产大合唱》选段，1939 年延安",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn15",
+   "title": "救国军歌",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1936",
+   "lyricist": "塞克",
+   "composer": "冼星海",
+   "genre": "进行曲",
+   "theme": [
+    "救亡",
+    "抗战"
+   ],
+   "firstLine": "枪口对外，齐步前进",
+   "q": "救国军歌 冼星海 1936",
+   "note": "1936 年救亡歌曲，塞克词、冼星海曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn16",
+   "title": "到敌人后方去",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1938",
+   "lyricist": "赵启海",
+   "composer": "冼星海",
+   "genre": "进行曲",
+   "theme": [
+    "抗战",
+    "敌后"
+   ],
+   "firstLine": "",
+   "q": "到敌人后方去 冼星海 1938",
+   "note": "1938 年作，敌后游击战题材的代表进行曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn17",
+   "title": "嘉陵江上",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "端木蕻良",
+   "composer": "贺绿汀",
+   "genre": "抒情",
+   "theme": [
+    "流亡",
+    "抗战"
+   ],
+   "firstLine": "那一天，敌人打到了我的村庄",
+   "q": "嘉陵江上 贺绿汀 1939",
+   "note": "1939 年作，流亡题材艺术歌曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn18",
+   "title": "铁蹄下的歌女",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1935",
+   "lyricist": "许幸之",
+   "composer": "聂耳",
+   "genre": "抒情",
+   "theme": [
+    "救亡",
+    "底层"
+   ],
+   "firstLine": "我们到处卖唱",
+   "q": "铁蹄下的歌女 聂耳 风云儿女",
+   "note": "电影《风云儿女》插曲，1935 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn19",
+   "title": "码头工人歌",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1934",
+   "lyricist": "蒲风",
+   "composer": "聂耳",
+   "genre": "进行曲",
+   "theme": [
+    "工人",
+    "底层"
+   ],
+   "firstLine": "从朝搬到夜，从夜搬到朝",
+   "q": "码头工人歌 聂耳 扬子江暴风雨",
+   "note": "歌剧《扬子江暴风雨》选段，1934 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn20",
+   "title": "大路歌",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1934",
+   "lyricist": "孙瑜",
+   "composer": "聂耳",
+   "genre": "进行曲",
+   "theme": [
+    "工人",
+    "筑路"
+   ],
+   "firstLine": "哼呀咳嗬咳",
+   "q": "大路歌 聂耳 电影大路",
+   "note": "电影《大路》主题歌，1934 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn21",
+   "title": "开路先锋",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1934",
+   "lyricist": "孙师毅",
+   "composer": "聂耳",
+   "genre": "进行曲",
+   "theme": [
+    "工人",
+    "先锋"
+   ],
+   "firstLine": "轰轰轰，哈哈哈哈",
+   "q": "开路先锋 聂耳 电影大路",
+   "note": "电影《大路》序曲，1934 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn22",
+   "title": "卖报歌",
+   "alias": [],
+   "tier": "E",
+   "era": "苏区",
+   "year": "1933",
+   "lyricist": "安娥",
+   "composer": "聂耳",
+   "genre": "少儿",
+   "theme": [
+    "上海",
+    "少年"
+   ],
+   "firstLine": "啦啦啦，啦啦啦，我是卖报的小行家",
+   "q": "卖报歌 聂耳 安娥 1933",
+   "note": "1933 年作，取材上海报童生活",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn23",
+   "title": "五月的鲜花",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1935",
+   "lyricist": "光未然",
+   "composer": "阎述诗",
+   "genre": "合唱",
+   "theme": [
+    "救亡",
+    "纪念"
+   ],
+   "firstLine": "五月的鲜花开遍了原野",
+   "q": "五月的鲜花 光未然 1935",
+   "note": "1935 年为纪念抗日烈士而作，一二·九运动传唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn24",
+   "title": "新四军军歌",
+   "alias": [],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1939",
+   "lyricist": "陈毅（原词）",
+   "composer": "何士德",
+   "genre": "进行曲",
+   "theme": [
+    "抗战",
+    "新四军"
+   ],
+   "firstLine": "光荣北伐武昌城下",
+   "q": "新四军军歌 何士德 1939",
+   "note": "1939 年新四军军歌，陈毅原词集体改定",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn25",
+   "title": "歌唱二小放牛郎",
+   "alias": [
+    "二小放牛郎"
+   ],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1942",
+   "lyricist": "方冰",
+   "composer": "劫夫",
+   "genre": "抒情",
+   "theme": [
+    "抗战",
+    "少年英雄"
+   ],
+   "firstLine": "牛儿还在山坡吃草",
+   "q": "歌唱二小放牛郎 劫夫 1942",
+   "note": "1942 年晋察冀创作，叙事歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn26",
+   "title": "露营之歌",
+   "alias": [
+    "东北抗联露营之歌"
+   ],
+   "tier": "E",
+   "era": "抗战",
+   "year": "1938",
+   "lyricist": "李兆麟等（集体）",
+   "composer": "借用古曲《落花》调",
+   "genre": "合唱",
+   "theme": [
+    "东北抗联",
+    "抗战"
+   ],
+   "firstLine": "铁岭绝岩，林木丛生",
+   "q": "露营之歌 东北抗联 李兆麟",
+   "note": "东北抗联歌曲，1938 年前后；曲调来源待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn27",
+   "title": "告别",
+   "alias": [
+    "长征组歌·告别"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征"
+   ],
+   "firstLine": "红旗飘，军号响",
+   "q": "长征组歌 告别 1965",
+   "note": "《长征组歌》第一曲，1965 年战友版",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn28",
+   "title": "突破封锁线",
+   "alias": [
+    "长征组歌·突破封锁线"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征"
+   ],
+   "firstLine": "路迢迢，秋风凉",
+   "q": "长征组歌 突破封锁线",
+   "note": "《长征组歌》第二曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn29",
+   "title": "飞越大渡河",
+   "alias": [
+    "长征组歌·飞越大渡河"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征",
+    "大渡河"
+   ],
+   "firstLine": "水湍急，山峭耸",
+   "q": "长征组歌 飞越大渡河",
+   "note": "《长征组歌》第五曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn30",
+   "title": "到吴起镇",
+   "alias": [
+    "长征组歌·到吴起镇"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征",
+    "陕北"
+   ],
+   "firstLine": "锣鼓响，秧歌起",
+   "q": "长征组歌 到吴起镇",
+   "note": "《长征组歌》第七曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn31",
+   "title": "祝捷",
+   "alias": [
+    "长征组歌·祝捷"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征",
+    "胜利"
+   ],
+   "firstLine": "大雪飞，洗征尘",
+   "q": "长征组歌 祝捷",
+   "note": "《长征组歌》第八曲",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn32",
+   "title": "大会师",
+   "alias": [
+    "长征组歌·大会师"
+   ],
+   "tier": "E",
+   "era": "建设",
+   "year": "1965",
+   "lyricist": "萧华",
+   "composer": "晨耕、生茂、唐诃、遇秋",
+   "genre": "合唱",
+   "theme": [
+    "长征",
+    "会师"
+   ],
+   "firstLine": "",
+   "q": "长征组歌 大会师 1965",
+   "note": "《长征组歌》第十曲（终曲）",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn33",
+   "title": "爱我中华",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1991",
+   "lyricist": "乔羽",
+   "composer": "徐沛东",
+   "genre": "颂歌",
+   "theme": [
+    "民族团结"
+   ],
+   "firstLine": "五十六个星座五十六枝花",
+   "q": "爱我中华 1991 乔羽 徐沛东",
+   "note": "1991 年第四届全国少数民族运动会会歌",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn34",
+   "title": "大中国",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1995",
+   "lyricist": "高枫",
+   "composer": "高枫",
+   "genre": "流行",
+   "theme": [
+    "祖国"
+   ],
+   "firstLine": "我们都有一个家，名字叫中国",
+   "q": "大中国 高枫 1995",
+   "note": "1995 年创作，1996 年春晚后风行",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn35",
+   "title": "中国人",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1997",
+   "lyricist": "李安修",
+   "composer": "陈耀川",
+   "genre": "流行",
+   "theme": [
+    "祖国",
+    "香港"
+   ],
+   "firstLine": "五千年的风和雨啊藏了多少梦",
+   "q": "中国人 刘德华 1997",
+   "note": "1997 年为香港回归创作，刘德华演唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn36",
+   "title": "共和国之恋",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1989",
+   "lyricist": "刘毅然",
+   "composer": "刘为光",
+   "genre": "抒情",
+   "theme": [
+    "祖国",
+    "科学"
+   ],
+   "firstLine": "在爱里，在情里",
+   "q": "共和国之恋 1989 原版",
+   "note": "电视片《共和国之恋》主题歌，1989 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn37",
+   "title": "祖国，慈祥的母亲",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1981",
+   "lyricist": "张鸿西",
+   "composer": "陆在易",
+   "genre": "抒情",
+   "theme": [
+    "祖国"
+   ],
+   "firstLine": "谁不爱自己的母亲",
+   "q": "祖国慈祥的母亲 陆在易 1981",
+   "note": "1981 年创作，音乐会男高音常演曲目",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn38",
+   "title": "江山",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "2002",
+   "lyricist": "晓光",
+   "composer": "印青",
+   "genre": "颂歌",
+   "theme": [
+    "人民",
+    "建党"
+   ],
+   "firstLine": "打天下，坐江山",
+   "q": "江山 印青 2002 电视剧",
+   "note": "电视剧《江山》主题歌，2002 年",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn39",
+   "title": "精忠报国",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "1995",
+   "lyricist": "陈涛",
+   "composer": "张宏光",
+   "genre": "流行",
+   "theme": [
+    "爱国",
+    "英雄"
+   ],
+   "firstLine": "狼烟起，江山北望",
+   "q": "精忠报国 屠洪纲 1995",
+   "note": "1995 年作品，以岳飞为题，军旅晚会常唱",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "已核"
+  },
+  {
+   "id": "e-cn40",
+   "title": "阳光路上",
+   "alias": [],
+   "tier": "E",
+   "era": "新时期",
+   "year": "",
+   "lyricist": "甲丁",
+   "composer": "张宏光",
+   "genre": "颂歌",
+   "theme": [
+    "复兴",
+    "时代"
+   ],
+   "firstLine": "",
+   "q": "阳光路上 2009 国庆 原版",
+   "note": "国庆 60 周年前后创作；具体年份待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-int86",
+   "title": "共产主义传遍全球",
+   "alias": [
+    "Коммунизм шагает по планете"
+   ],
+   "tier": "E",
+   "era": "苏联",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "合唱",
+   "theme": [
+    "国际共运"
+   ],
+   "firstLine": "",
+   "q": "共产主义传遍全球 合唱 歌词",
+   "note": "用户点名曲目；中文/俄文来源均未检出对应条目，待核（疑为公社时期群众歌词句或苏联「共产主义」题材作品）",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  },
+  {
+   "id": "e-cn41",
+   "title": "反动派之歌",
+   "alias": [
+    "凡是反动的东西你不打他就不倒"
+   ],
+   "tier": "E",
+   "era": "文革",
+   "year": "",
+   "lyricist": "",
+   "composer": "",
+   "genre": "语录歌",
+   "theme": [
+    "斗争"
+   ],
+   "firstLine": "",
+   "q": "反动派之歌 语录歌 歌词",
+   "note": "用户点名曲目；未检出同名可靠条目，最接近候选为语录歌《凡是反动的东西，你不打，他就不倒》，曲名不对应，待核",
+   "onPage": false,
+   "inIndex": false,
+   "verify": "待核"
+  }
+ ]
+}

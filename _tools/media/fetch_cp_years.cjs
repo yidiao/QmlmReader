@@ -10,6 +10,9 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
+// 网络抖动时 IPv6 常先失败；锁定 IPv4 提高稳定性
+require('dns').setDefaultResultOrder('ipv4first');
+
 const args = {};
 for (const a of process.argv.slice(2)) {
   const m = a.match(/^--([^=]+)(?:=(.*))?$/);
@@ -102,7 +105,7 @@ async function main() {
   console.log(`年份 ${y0}-${y1}: 命中 ${idx.items.filter(x => x.year && +x.year >= y0 && +x.year <= y1).length}，待采 ${queue.length}，本轮 ${Math.min(LIMIT, queue.length)}`);
   queue = queue.slice(0, LIMIT);
 
-  let ok = 0, fail = 0;
+  let ok = 0, fail = 0, consecFail = 0;
   for (let i = 0; i < queue.length; i++) {
     const it = queue[i];
     const tag = `[${i + 1}/${queue.length}] ${it.year} ${it.slug}`;
@@ -145,28 +148,24 @@ async function main() {
       const man = { version: 1, generatedAt: new Date().toISOString(), generator: '_tools/media/fetch_cp_years.cjs', source: 'chineseposters.net', libraryRoot: LIB, licenseCaveat: '站点 FAQ 明示不持版权、用户自负；仅本地存档，未获 L1 发布许可。', count: reg.items.length, items: reg.items };
       fs.writeFileSync(MAN, JSON.stringify(man, null, 2) + '\n');
       ok++;
+      consecFail = 0;
       console.log(`${tag} OK ${(buf.length / 1024).toFixed(0)}KB ${dim ? dim.width + 'x' + dim.height : ''} | ${row.title.slice(0, 46)}`);
     } catch (e) {
       fail++;
+      consecFail++;
       if (/HTTP 404/.test(e.message)) {
         skip.add(it.slug);
         fs.writeFileSync(SKIP, JSON.stringify([...skip], null, 1) + '\n');
-        console.log(`${tag} FAIL 404（已记入 skip，后续不再重试）`);
+        console.log(`${tag} FAIL 404（站点确无此页，记 skip）`);
       } else {
-        // 连续失败计数：同一 slug 累计 2 次仍失败 → 判永久坏页，记 skip
-        const FC = '_local/media/cp_failcount.json';
-        let fc = {};
-        if (fs.existsSync(FC)) { try { fc = JSON.parse(fs.readFileSync(FC, 'utf8')); } catch { /* ignore */ } }
-        fc[it.slug] = (fc[it.slug] || 0) + 1;
-        if (fc[it.slug] >= 2) {
-          skip.add(it.slug);
-          fs.writeFileSync(SKIP, JSON.stringify([...skip], null, 1) + '\n');
-          console.log(`${tag} FAIL ${e.message}（累计 ${fc[it.slug]} 次，已记入 skip）`);
-        } else {
-          console.log(`${tag} FAIL ${e.message}（第 ${fc[it.slug]} 次，下轮再试）`);
-        }
-        fs.writeFileSync(FC, JSON.stringify(fc, null, 1) + '\n');
+        // 只认 HTTP 404 为永久缺失；网络类失败一律重试，绝不记 skip
+        //（2026-11-24 教训：中断期间按失败次数记 skip，误伤 24 条正常条目）
+        console.log(`${tag} FAIL ${e.message}（网络类，下轮重试）`);
       }
+    }
+    if (consecFail >= 3) {
+      console.log('\n连续 3 次失败，判定网络中断，中止本批（不记 skip）');
+      process.exit(2);
     }
     await sleep(DELAY);
   }

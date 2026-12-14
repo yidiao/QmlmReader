@@ -40,6 +40,7 @@ html/toolkit/science.html
 2. 与 `html/experimental/` 的边界已核实：文体工具唯一入口是 `html/experimental/marxist-style.html`，工具集页仅做内容导航链接；两页无私有 JS，不引用 experimental 私有资源。
 3. 工具页若接外部 API，应记录密钥策略、调用边界、失败降级，不在总览复制完整 Prompt。
 4. 新工具入口应同步加入全站导航、工具集页、必要时加入 experimental 模块文档。
+5. **2026-11-27 内容扩充**：`toolkit.html` §三在"推荐阅读路径"后新增"进阶书单"（**6 组 48 种**：哲学/政治经济学/党史/文艺音乐/文学底本/国外马克思主义，样式为 `css/toolkit/toolkit.css` 末尾 `.booklist-intro/.booklist-grid/.booklist-card/.booklist-note`，作者链接 `li a` 指向 `science.html#figure-*` 锚点）；`science.html` 文化文艺战线新增徐禾词条（`figure-xu-he`，卡片 + modal 数据两处都要加，只加卡片会点开空白）。书单事实源见 `doc/materials/reading.md`（86 种中文）与 `doc/materials/foreign-marxism.md`（80 种国外研究著作），红歌清单与本地归档见 `doc/materials/music.md`。
 
 ---
 
