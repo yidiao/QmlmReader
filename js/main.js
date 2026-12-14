@@ -892,12 +892,25 @@ document.addEventListener('DOMContentLoaded', function() {
             applyActiveTab(savedTab);
             publishActiveTab(savedTab);
         }
+        // 语义优先读取 tab 标识：.tab-btn 有两种写法——
+        //   导师页：<button class="tab-btn" data-tab="biography">   （无 onclick）
+        //   文章页：<button class="tab-btn" onclick="switchTab('original', this)">
+        // 因此先用 dataset.tab，缺失时再回退到 onclick 解析；getAttribute 用 || '' 兜底，
+        // 避免 onclick 缺失时 null.match 抛 TypeError 中断标签记忆与 QMLMState 分发。
+        function readTabId(btn) {
+            if (!btn) return null;
+            if (btn.dataset && btn.dataset.tab) return btn.dataset.tab;
+            var onclick = btn.getAttribute('onclick') || '';
+            var match = onclick.match(/switchTab\(['"](\w+)['"]/);
+            return match ? match[1] : null;
+        }
+
         tabBtns.forEach(function(btn) {
             btn.addEventListener('click', function() {
-                var match = this.getAttribute('onclick').match(/switchTab\(['\"](\w+)['\"]/);
-                if (match) {
-                    sessionStorage.setItem('tab-' + pagePath, match[1]);
-                    publishActiveTab(match[1]);
+                var tabId = readTabId(this);
+                if (tabId) {
+                    sessionStorage.setItem('tab-' + pagePath, tabId);
+                    publishActiveTab(tabId);
                 }
             });
         });

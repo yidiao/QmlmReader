@@ -32,7 +32,7 @@ html/masters/mao/mao.html
 
 补充依赖（2026-11 审计核实）：
 
-- 五个导师主页（marx/engels/lenin/mao/stalin.html）均引入 `https://cdn.jsdelivr.net/npm/chart.js` 并实例化 Chart（每页 3 处图表）；升级或移除该 CDN 前需回归五个主页。
+- 五个导师主页（marx/engels/lenin/mao/stalin.html）均实例化 Chart（每页 3 处图表），图表库为**站内自托管** `js/vendor/chart-4.6.3.min.js`（Chart.js 4.6.3 UMD，MIT）。2026-12 前此处为 `<head>` 内同步加载的 `https://cdn.jsdelivr.net/npm/chart.js`：CDN 被墙/限速时会阻塞首屏并让三张图空白（`ReferenceError: Chart is not defined`），故改为本地文件；升级该文件前需回归五个导师主页与 29 个含图表文章页。
 - `js/preferences.js`：`stalin/biography.html` 显式引用（阅读进度与历史记录），复用约定见 5.6 节。
 - 全局样式/颜色/z-index 约束见 `doc/design-tokens.md`。
 
@@ -216,7 +216,7 @@ js/mentor/stalin/stellar-boot.js      # 关系展板启动胶水
 **共享/跨界资产**：
 - `css/master-colors.css`（`--master-theme-*` 变量族，服务五位导师主页主题色；改动前需过 `doc/README.md` 权责矩阵）
 - `data/articles.json`（文章列表对齐口径，见第 3 节；改动前需过 `doc/README.md` 权责矩阵）
-- chart.js CDN（外部依赖，升级前需回归五个导师主页）
+- `js/vendor/chart-4.6.3.min.js`（站内自托管图表库，此前为 chart.js CDN；升级前需回归五个导师主页与含图表文章页）
 
 **改动前置条件**：
 - 注记：原孤儿目录 `css/mentor/` 已于 2026-11-07 删除（PLAN D1 完成）；五导师页的行内样式已转类至 `css/masters/mentor-inline.css`（PLAN C6）

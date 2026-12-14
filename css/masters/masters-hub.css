@@ -215,9 +215,13 @@
             .master-card-body h3 { font-size: 1rem; }
         }
 
+        /* 注意：css/style.css 里遗留的「首页导师预览」规则
+           @media (max-width: 768px) .masters-grid { repeat(2, 1fr) !important }
+           会一直命中本页（同名类），把手机端压成两列 153px 卡片，
+           故此处必须以 !important 覆盖（本文件在 style.css 之后加载，同权重后者胜）。*/
         @media (max-width: 420px) {
             .masters-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: 1fr !important;
                 max-width: 320px;
                 margin-left: auto; margin-right: auto;
             }
