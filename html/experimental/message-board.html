@@ -117,13 +117,6 @@
     <script src="../../js/site-data.js"></script>
     <script src="../../js/main.js"></script>
     <script>
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode') ? 'true' : 'false');
-            var btn = document.querySelector('.dark-mode-toggle');
-            if (btn) btn.textContent = document.body.classList.contains('dark-mode') ? '' : '';
-        }
-        if (localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');
         
         function submitMessage() {
             var content = document.getElementById('msgContent').value.trim();

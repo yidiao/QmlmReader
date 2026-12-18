@@ -41,6 +41,7 @@
 | A10 | 学习层·资料目录落地：来源总账 / 可达性分档 / 三线来源地图 / 登记与许可 | ✅ 2026-11-20 | 知识进 [materials/](materials/README.md)（reachability/international/people/arts/registration）；缺口与批次留 [preparing/资料抓取-缺口与批次.md](preparing/资料抓取-缺口与批次.md)；B 档不阻塞主线 |
 | A11 | 陈旧硬编码页面翻新：先修 P0（占位裸露/死链/漂移计数），再按清单推进 | 🟡 进行中 | 清单与判据见 [preparing/页面翻新-清单与计划.md](preparing/页面翻新-清单与计划.md)；扫描脚本 `_tools/research/audit-pages.cjs` |
 | A12 | 红歌扩充到 235 首（+E 级泛红歌 87）+ 国外理论书单 80 种 + 本地音频归档管线 | 🔨 2026-11-27 | 清单 `data/red-songs.json`；[music.md](materials/music.md) §7 下载与归档；[foreign-marxism.md](materials/foreign-marxism.md) 80 种；被墙与人工清单 [blocked-sources.md](materials/blocked-sources.md)；批次见 [资料抓取-缺口与批次](preparing/资料抓取-缺口与批次.md) §7 |
+| A13 | 更新日志补记（2026-08-11→12-14）并工具化：`_tools/changelog.py` + 审计账本 | ✅ 2026-12-14 | 见 [audit/README.md](audit/README.md)；补记 17 条、历史 5 条补详情；之后按「audit → add → check」维护 |
 
 ### B 令牌与约束治理
 

@@ -73,7 +73,7 @@ print("平台页内联 <style> 块:", style_blocks, "（分布", style_files, "�
 print("平台页静态 style=\" 属性:", style_attrs)
 
 # ---- 令牌化现状（常规层三文件）----
-for name in ("css/style.css", "css/articles-detail.css", "css/articles-index.css"):
+for name in ("css/style.css", "css/articles-detail.css", "css/articles-archive.css"):
     text = (ROOT / name).read_text(encoding="utf-8", errors="ignore")
     hexes = len(re.findall(r"#[0-9a-fA-F]{3,8}\b", text))
     rgbas = len(re.findall(r"rgba?\(", text))
@@ -84,11 +84,10 @@ sentinels = [
     "data/masters/stalin/relations.json",
     "css/mentor",
     "js/main.js.bak",
+    "_tools/cleanup_unused_files.py",
     "css/style.css.bak",
     "js/mentor/stalin/relations.js.bak",
     "css/masters/stalin/relations.css.bak",
-    "downloads/manifest.json",
-    "_tools/sync_manifest.py",
 ]
 alive = [s for s in sentinels if (ROOT / s).exists()]
 alive += [p.name for p in ROOT.glob("data/rectify-*.txt")]

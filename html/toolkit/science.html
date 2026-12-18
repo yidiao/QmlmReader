@@ -1312,14 +1312,7 @@ window.addEventListener('load', handleAnchor);
         });
 
         // 标签页切换
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode') ? 'true' : 'false');
-            const btn = document.querySelector('.dark-mode-toggle');
-            if (btn) btn.textContent = document.body.classList.contains('dark-mode') ? '' : '';
-        }
 
-        if (localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');
 
         document.querySelectorAll('.science-tab').forEach(tab => {
             tab.addEventListener('click', function () {
@@ -1331,26 +1324,6 @@ window.addEventListener('load', handleAnchor);
             });
         });
 
-        // 汉堡菜单
-        (function () {
-            document.addEventListener('DOMContentLoaded', function () {
-                var h = document.querySelector('.hamburger-btn'), n = document.querySelector('.main-nav');
-                if (!h || !n) return;
-                h.addEventListener('click', function (e) {
-                    e.stopPropagation();
-                    var o = n.classList.toggle('open');
-                    h.classList.toggle('open', o);
-                    document.body.style.overflow = o ? 'hidden' : '';
-                });
-                document.addEventListener('click', function (e) {
-                    if (n.classList.contains('open') && !n.contains(e.target) && e.target !== h) {
-                        n.classList.remove('open');
-                        h.classList.remove('open');
-                        document.body.style.overflow = '';
-                    }
-                });
-            });
-        })();
     </script>
 
 <script src="../../js/darkmode.js"></script>

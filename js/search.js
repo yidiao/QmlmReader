@@ -1,51 +1,4 @@
-// ============================================================
-// 搜索索引 v2 — 覆盖：经典文章 / 文艺视频 / 正名文章 / 历史大事件
-// ============================================================
-
-// ------ 1. 经典文章索引 ------
-var articleIndex = (window.SITE_DATA && window.SITE_DATA.articleIndex) ? window.SITE_DATA.articleIndex : [];
-
-// ------ 2. 文艺视频索引 ------
-var galleryIndex = (window.SITE_DATA && window.SITE_DATA.galleryIndex) ? window.SITE_DATA.galleryIndex : [];
-
-// ------ 3. 正名文章索引 ------
-var rectifyIndex = (window.SITE_DATA && window.SITE_DATA.rectifyIndex) ? window.SITE_DATA.rectifyIndex : [];
-// 数据源统一为 js/site-data.js（架构规则：所有页面在 search.js 之前同步加载它）。
-// SITE_DATA 缺失时索引降级为空数组：performSearch 走“暂无结果”空态，不抛异常。
-if (!(window.SITE_DATA && window.SITE_DATA.articleIndex)) {
-    console.error('[search] js/site-data.js 未加载或缺少 SITE_DATA.articleIndex，搜索索引不可用（搜索返回空结果）。请确认页面在 js/search.js 之前同步加载 js/site-data.js。');
-}
-
-// ------ 4. 国际专栏索引 ------
-var columnIndex = (window.SITE_DATA && window.SITE_DATA.columnIndex) ? window.SITE_DATA.columnIndex : [
-    {
-        title: '铁流与先锋——中俄早期革命中的党与阶级',
-        file: 'international/international-column/tieliu-yu-xianfeng.html',
-        type: 'column',
-        category: '国际专栏',
-        summary: '从中俄早期革命经验考察政党、阶级与革命先锋之间的关系。',
-        keywords: ['中俄革命', '先锋队', '政党', '阶级', '国际共运']
-    },
-    {
-        title: '包围圈的破产——苏联反法西斯集体安全的失败（1921—1939）',
-        file: 'international/international-column/encirclement.html',
-        type: 'column',
-        category: '国际专栏',
-        summary: '回顾两次世界大战之间苏联集体安全政策及反法西斯包围圈的形成与破产。',
-        keywords: ['苏联', '反法西斯', '集体安全', '国际关系', '包围圈']
-    },
-    {
-        title: '地基——自然条件对社会制度的制约',
-        file: 'international/international-column/foundations.html',
-        type: 'column',
-        category: '国际专栏',
-        summary: '讨论自然条件、生产基础与社会制度形成之间的约束关系。',
-        keywords: ['自然条件', '社会制度', '生产力', '历史唯物主义', '地基']
-    }
-];
-
-// ------ 5. 历史大事件索引（动态从 historyData 构建，若已加载） ------
-// 这部分在 performSearch 中动态引用 historyData
+const pendingSearches = new WeakMap();
 
 // ============================================================
 // 全局筛选状态
@@ -56,37 +9,17 @@ let currentFilters = {
     priorities: []
 };
 
-function getHtmlPrefix() {
-    var path = window.location.pathname;
-    var dir = path.replace(/\/[^\/]*\.html$/, '');
-    var parts = dir.split('/').filter(function (p) { return p.length > 0; });
-    var htmlIdx = parts.indexOf('html');
-    var depth = htmlIdx === -1 ? 0 : parts.length - htmlIdx - 1;
-    var p = '';
-    for (var i = 0; i < depth; i++) p += '../';
-    return p;
-}
-
 function resolveSearchHref(file) {
-    if (!file) return '';
-    var href = String(file).replace(/^\.\//, '');
-    if (/^(?:[a-z]+:)?\/\//i.test(href) || href.charAt(0) === '#') return href;
-    return getHtmlPrefix() + href;
+    if (!file || file.startsWith('#')) return file || '';
+    return new URL(file, window.QMLMHtmlRoot).href;
 }
 
 function getSearchInputs() {
-    var inputs = Array.prototype.slice.call(document.querySelectorAll('[data-search-input]'));
-    var fallback = document.getElementById('searchInput');
-    if (fallback && inputs.indexOf(fallback) === -1) inputs.push(fallback);
-    return inputs;
+    return Array.from(document.querySelectorAll('[data-search-input][data-results-target]'));
 }
 
 function getSearchResultsContainer(inputEl) {
-    if (inputEl && inputEl.dataset && inputEl.dataset.resultsTarget) {
-        var target = document.getElementById(inputEl.dataset.resultsTarget);
-        if (target) return target;
-    }
-    return document.getElementById('searchResults');
+    return inputEl ? document.getElementById(inputEl.dataset.resultsTarget) : null;
 }
 
 function getSearchInputValue(inputEl) {
@@ -132,66 +65,47 @@ function applySearchStateToPage(searchState) {
         }
     });
 
-    document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
-        const value = btn.dataset.filter;
-        if (['mao', 'lenin', 'marx', 'stalin', 'engels'].includes(value)) {
-            btn.classList.toggle('active', filters.authors.includes(value));
-        }
-    });
-
-    document.querySelectorAll('.filter-btn[data-priority]').forEach(btn => {
-        const value = btn.dataset.priority;
-        if (['5', '4', '3'].includes(value)) {
-            btn.classList.toggle('active', filters.priorities.includes(value));
-        }
-    });
 }
 
-function updateFilters(author) {
-    if (author) {
-        const idx = currentFilters.authors.indexOf(author);
-        if (idx === -1) currentFilters.authors.push(author);
-        else currentFilters.authors.splice(idx, 1);
-    }
-    publishSearchState(getSearchInputValue(), null);
-}
-
-function resetFilters() {
-    currentFilters = { authors: [], categories: [], priorities: [] };
-    getSearchInputs().forEach(function (searchInput) { searchInput.value = ''; });
-    applySearchStateToPage({ query: '', filters: currentFilters, resultCounts: null });
-    publishSearchState('', null);
-}
-
-// ============================================================
-// 执行搜索
-// ============================================================
-function performSearch(inputEl) {
+async function performSearch(inputEl) {
     const searchInput = inputEl || getSearchInputs()[0];
     const query = getSearchInputValue(searchInput);
     const resultsContainer = getSearchResultsContainer(searchInput);
     if (!resultsContainer) return;
 
     if (!query) {
+        pendingSearches.delete(searchInput);
         resultsContainer.innerHTML = '';
         resultsContainer.classList.remove('active');
         publishSearchState('', null);
         return;
     }
 
+    const request = {};
+    pendingSearches.set(searchInput, request);
+    let indexes;
+    try {
+        indexes = await Promise.all(['articles', 'gallery', 'rectify', 'columns'].map(name => window.QMLMData.load(name)));
+    } catch (error) {
+        if (pendingSearches.get(searchInput) !== request || getSearchInputValue(searchInput) !== query) return;
+        console.error('[search] 无法加载站点目录', error);
+        resultsContainer.textContent = '检索目录加载失败，请重试。';
+        resultsContainer.classList.add('active');
+        return;
+    }
+    if (pendingSearches.get(searchInput) !== request || getSearchInputValue(searchInput) !== query) return;
+    const [articles, galleryIndex, rectifyIndex, columnIndex] = indexes;
     const allResults = [];
 
     // ---- 搜索经典文章 ----
-    let filteredArticles = articleIndex;
-    if (currentFilters.authors.length > 0)
-        filteredArticles = filteredArticles.filter(i => currentFilters.authors.includes(i.authorKey));
-    if (currentFilters.priorities.length > 0)
-        filteredArticles = filteredArticles.filter(i => currentFilters.priorities.includes(i.priority));
-
-    filteredArticles.forEach(item => {
+    const { authors, priorities } = currentFilters;
+    articles.forEach(item => {
+        if (!item.ready || (authors.length && !authors.includes(item.authorKey))) return;
+        const priority = String(item.priority);
+        if (priorities.length && !priorities.includes(priority)) return;
         const text = [item.title, item.author, item.category, item.year, item.keywords.join(' ')].join(' ').toLowerCase();
         if (text.includes(query)) {
-            allResults.push({ _type: 'article', _score: item.priority === '5' ? 3 : 2, ...item });
+            allResults.push({ _type: 'article', _score: priority === '5' ? 3 : 2, ...item, priority });
         }
     });
 
@@ -384,32 +298,6 @@ function renderEventResult(item) {
         </div>`;
 }
 
-// ============================================================
-// 兼容筛选同步（articles.html 页面）
-// ============================================================
-function syncFiltersFromPage() {
-    const authorBtns = document.querySelectorAll('.filter-btn[data-filter]');
-    const priorityBtns = document.querySelectorAll('.filter-btn[data-priority]');
-    currentFilters.authors = [];
-    currentFilters.priorities = [];
-    authorBtns.forEach(btn => {
-        if (btn.classList.contains('active')) {
-            const f = btn.dataset.filter;
-            if (['mao', 'lenin', 'marx', 'stalin', 'engels'].includes(f))
-                currentFilters.authors.push(f);
-        }
-    });
-    priorityBtns.forEach(btn => {
-        if (btn.classList.contains('active')) {
-            const p = btn.dataset.priority;
-            if (['5', '4', '3'].includes(p)) currentFilters.priorities.push(p);
-        }
-    });
-}
-
-// ============================================================
-// 事件绑定
-// ============================================================
 function initSearchBindings() {
     const searchInputs = getSearchInputs();
     if (!searchInputs.length) return false;
@@ -430,13 +318,11 @@ function initSearchBindings() {
         searchInput.addEventListener('keydown', function (e) {
             if (e.key === 'Enter') {
                 e.preventDefault();
-                if (typeof syncFiltersFromPage === 'function') syncFiltersFromPage();
                 performSearch(searchInput);
             }
         });
 
         searchInput.addEventListener('input', debounce(function () {
-            if (typeof syncFiltersFromPage === 'function') syncFiltersFromPage();
             performSearch(searchInput);
         }, 220));
 

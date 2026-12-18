@@ -93,8 +93,8 @@
 
 <nav class="back-nav"><div class="container"><a href="../international-column.html" class="back-link"> 返回国际共运专栏</a></div></nav>
 
-<nav class="side-float-nav" id="sideNav">
-    <div class="sfn-toggle" onclick="toggleSideNav()" title="展开导航"> 章节导航</div>
+<nav class="side-float-nav" id="sideNav" data-section-nav>
+    <button type="button" class="sfn-toggle" aria-expanded="false"> 章节导航</button>
     <div class="sfn-panel">
         <a href="#prologue" onclick="document.getElementById('sideNav').classList.remove('expanded')"><span class="sfn-dot"></span>序幕 · 殖民与分工</a>
         <a href="#act1" onclick="document.getElementById('sideNav').classList.remove('expanded')"><span class="sfn-dot"></span>一 · 地理约束论</a>
@@ -406,27 +406,6 @@
 <footer class="site-footer"><div class="container"><p>青年马列毛主义驿站 | Qmlm Reader</p><p class="footer-note">学习他 · 成为他 · 然后超越他</p></div></footer>
 <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-<script>
-    function toggleDarkMode(){
-        document.body.classList.toggle('dark-mode');
-        var isDark = document.body.classList.contains('dark-mode');
-        localStorage.setItem('darkMode', isDark ? 'true' : 'false');
-        var btn = document.querySelector('.dark-mode-toggle');
-        if(btn) btn.textContent = isDark ? '' : '';
-    }
-    if(localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');
-    (function(){
-        var btn = document.querySelector('.dark-mode-toggle');
-        if(btn && document.body.classList.contains('dark-mode')) btn.textContent = '';
-    })();
-    function toggleSideNav(){
-        document.getElementById('sideNav').classList.toggle('expanded');
-    }
-    document.addEventListener('click', function(e){
-        var nav = document.getElementById('sideNav');
-        if(nav && !nav.contains(e.target)) nav.classList.remove('expanded');
-    });
-</script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

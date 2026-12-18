@@ -21,7 +21,6 @@
     <link rel="stylesheet" href="../../../css/style.css">
     <link rel="stylesheet" href="../../../css/masters/masters-common.css">
     <link rel="stylesheet" href="../../../css/masters/mentor-inline.css">
-    <script src="../../../js/vendor/chart-4.6.3.min.js"></script>
     
     
     <style>
@@ -400,14 +399,8 @@
                     <div class="chart-container">
                         <h3>五大导师综合能力对比（无高低之分，仅能力侧重，彼此为继承发扬关系）</h3>
                         <p class="chart-desc">统一10项维度，横向比较斯大林与其他四位导师各自的能力侧重当前页突出显示：斯大林</p>
-                        <canvas id="stalinRadar" class="st-i45"></canvas>
-                        <div class="radar-legend">
-                            <div class="radar-legend-item"><div class="radar-legend-dot st-i46"></div><span>马克思（深红）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot st-i47"></div><span>恩格斯（青灰）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot st-i48"></div><span>列宁（金黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot st-i49"></div><span>斯大林（棕黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot st-i50"></div><span>毛泽东（鲜红）</span></div>
-                        </div>
+                        <canvas id="" class="st-i45" data-mentor-radar></canvas>
+                        <div class="radar-legend" aria-label="雷达图图例"></div>
                     </div>
 
                     <!-- 苏联工业化进程图 -->
@@ -460,187 +453,7 @@
 
     <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-    <script>
-        // Tab切换
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.dataset.tab;
-                
-                // 切换按钮状态
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-                
-                // 切换内容
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-                document.querySelector(`.tab-content[data-tab="${tabId}"]`).classList.add('active');
-                
-                // 初始化图表
-                if (tabId === 'visual') {
-                    requestAnimationFrame(function() { requestAnimationFrame(function() { initCharts(); }); });
-                }
-            });
-        });
-
-        // 图表初始化
-        let chartsInited = false;
-        function initCharts() {
-            if (chartsInited) return;
-            chartsInited = true;
-
-            // 雷达图：五导师综合能力对比
-            const radarCtx = document.getElementById('stalinRadar');
-            if (radarCtx) {
-                const labels = ['理论深度','组织纪律','学术广度','创新性','战略眼光','领导才能','文笔表达','执行力','群众动员','政治智慧'];
-                const radarChart = new Chart(radarCtx.getContext('2d'), {
-                    type: 'radar',
-                    data: {
-                        labels: labels,
-                        datasets: [
-                            {
-                                label: '马克思',
-                                data: [10, 7, 10, 10, 8, 7, 9, 6, 6, 9],
-                                borderColor: '#8b0000',
-                                backgroundColor: 'rgba(139,0,0,0.05)',
-                                pointBackgroundColor: '#8b0000',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '恩格斯',
-                                data: [9, 9, 10, 8, 7, 8, 9, 7, 6, 8],
-                                borderColor: '#4a5568',
-                                backgroundColor: 'rgba(74,85,104,0.05)',
-                                pointBackgroundColor: '#4a5568',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '列宁',
-                                data: [9, 9, 8, 10, 10, 10, 8, 9, 9, 10],
-                                borderColor: '#d4a017',
-                                backgroundColor: 'rgba(212,160,23,0.05)',
-                                pointBackgroundColor: '#d4a017',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '斯大林',
-                                data: [7, 10, 6, 6, 9, 10, 6, 10, 8, 9],
-                                borderColor: '#744210',
-                                backgroundColor: 'rgba(116,66,16,0.10)',
-                                pointBackgroundColor: '#744210',
-                                borderWidth: 2.5,
-                                pointRadius: 4,
-                                hidden: false,
-                            },
-                            {
-                                label: '毛泽东',
-                                data: [9, 8, 8, 10, 10, 10, 9, 9, 10, 10],
-                                borderColor: '#e8192c',
-                                backgroundColor: 'rgba(232,25,44,0.05)',
-                                pointBackgroundColor: '#e8192c',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            }
-                        ]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            r: {
-                                min: 0, max: 10,
-                                ticks: { stepSize: 2, font: { size: 10 } },
-                                pointLabels: { font: { size: 12 } }
-                            }
-                        },
-                        plugins: {
-                            legend: { display: false }
-                        }
-                    }
-                });
-
-                // 图例点击切换显示/隐藏
-                document.querySelectorAll('#stalinRadar ~ .radar-legend .radar-legend-item').forEach((item, i) => {
-                    // 根据初始 hidden 状态设置图例样式
-                    const ds = radarChart.data.datasets[i];
-                    if (ds.hidden) {
-                        item.classList.add('hidden-dataset');
-                    }
-                    item.addEventListener('click', () => {
-                        ds.hidden = !ds.hidden;
-                        item.classList.toggle('hidden-dataset', !!ds.hidden);
-                        radarChart.update();
-                    });
-                });
-            }
-
-            // 苏联工业化进程图
-            const industrialCtx = document.getElementById('industrialChart');
-            if (industrialCtx) {
-                new Chart(industrialCtx.getContext('2d'), {
-                    type: 'bar',
-                    data: {
-                        labels: ['1928年', '1932年（一五结束）', '1937年（二五结束）', '1940年'],
-                        datasets: [{
-                            label: '工业产值指数（1913年=100）',
-                            data: [100, 180, 420, 620],
-                            backgroundColor: ['#744210', '#975a16', '#b7791f', '#d69e2e']
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: {
-                                beginAtZero: true,
-                                title: { display: true, text: '工业产值指数' }
-                            }
-                        }
-                    }
-                });
-            }
-
-            // 人生历程折线图
-            const lifeCtx = document.getElementById('stalinLifeChart');
-            if (lifeCtx) {
-                new Chart(lifeCtx.getContext('2d'), {
-                    type: 'line',
-                    data: {
-                        labels: ['1900-1910', '1910-1917', '1917-1924', '1924-1929', '1929-1941', '1941-1945', '1945-1953'],
-                        datasets: [{
-                            label: '政治地位',
-                            data: [2, 4, 6, 7, 9, 10, 9],
-                            borderColor: '#744210',
-                            backgroundColor: 'rgba(116, 66, 16, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }, {
-                            label: '历史影响',
-                            data: [1, 3, 5, 6, 8, 10, 9],
-                            borderColor: '#975a16',
-                            backgroundColor: 'rgba(151, 90, 22, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: { min: 0, max: 10 }
-                        }
-                    }
-                });
-            }
-        }
-
-
-
-        // 页面加载时恢复黑夜模式设置
-        
-</script>
+    <script src="../../../js/mentor/profile-charts.js"></script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

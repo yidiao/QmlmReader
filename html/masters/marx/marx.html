@@ -21,7 +21,6 @@
     <link rel="stylesheet" href="../../../css/style.css">
     <link rel="stylesheet" href="../../../css/masters/masters-common.css">
     <link rel="stylesheet" href="../../../css/masters/mentor-inline.css">
-    <script src="../../../js/vendor/chart-4.6.3.min.js"></script>
     
 </head>
 <body data-master="marx">
@@ -390,14 +389,8 @@
                     <div class="chart-container">
                         <h3>五大导师综合能力对比（无高低之分，仅能力侧重，彼此为继承发扬关系）</h3>
                         <p class="chart-desc">统一10项维度，横向比较马克思与其他四位导师各自的能力侧重当前页突出显示：马克思</p>
-                        <canvas id="marxRadar" class="mx-i63"></canvas>
-                        <div class="radar-legend">
-                            <div class="radar-legend-item"><div class="radar-legend-dot mx-i64"></div><span>马克思（深红）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot mx-i65"></div><span>恩格斯（青灰）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot mx-i66"></div><span>列宁（金黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot mx-i67"></div><span>斯大林（棕黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot mx-i68"></div><span>毛泽东（鲜红）</span></div>
-                        </div>
+                        <canvas id="" class="mx-i63" data-mentor-radar></canvas>
+                        <div class="radar-legend" aria-label="雷达图图例"></div>
                     </div>
 
                     <!-- 思想转变历程 -->
@@ -447,185 +440,7 @@
 
     <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-    <script>
-        // Tab切换
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.dataset.tab;
-                
-                // 切换按钮状态
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-                
-                // 切换内容
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-                document.querySelector(`.tab-content[data-tab="${tabId}"]`).classList.add('active');
-                
-                // 初始化图表
-                if (tabId === 'visual') {
-                    requestAnimationFrame(function() { requestAnimationFrame(function() { initCharts(); }); });
-                }
-            });
-        });
-
-        // 图表初始化
-        let chartsInited = false;
-        function initCharts() {
-            if (chartsInited) return;
-            chartsInited = true;
-
-            // 雷达图：五导师综合能力对比
-            const radarCtx = document.getElementById('marxRadar');
-            if (radarCtx) {
-                // 统一10维度：理论深度组织纪律学术广度创新性战略眼光领导才能文笔表达执行力群众动员政治智慧
-                const labels = ['理论深度','组织纪律','学术广度','创新性','战略眼光','领导才能','文笔表达','执行力','群众动员','政治智慧'];
-                const radarChart = new Chart(radarCtx.getContext('2d'), {
-                    type: 'radar',
-                    data: {
-                        labels: labels,
-                        datasets: [
-                            {
-                                label: '马克思',
-                                data: [10, 7, 10, 10, 8, 7, 9, 6, 6, 9],
-                                borderColor: '#8b0000',
-                                backgroundColor: 'rgba(139,0,0,0.10)',
-                                pointBackgroundColor: '#8b0000',
-                                borderWidth: 2.5,
-                                pointRadius: 4,
-                                hidden: false,
-                            },
-                            {
-                                label: '恩格斯',
-                                data: [9, 9, 10, 8, 7, 8, 9, 7, 6, 8],
-                                borderColor: '#4a5568',
-                                backgroundColor: 'rgba(74,85,104,0.05)',
-                                pointBackgroundColor: '#4a5568',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '列宁',
-                                data: [9, 9, 8, 10, 10, 10, 8, 9, 9, 10],
-                                borderColor: '#d4a017',
-                                backgroundColor: 'rgba(212,160,23,0.05)',
-                                pointBackgroundColor: '#d4a017',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '斯大林',
-                                data: [7, 10, 6, 6, 9, 10, 6, 10, 8, 9],
-                                borderColor: '#744210',
-                                backgroundColor: 'rgba(116,66,16,0.05)',
-                                pointBackgroundColor: '#744210',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '毛泽东',
-                                data: [9, 8, 8, 10, 10, 10, 9, 9, 10, 10],
-                                borderColor: '#e8192c',
-                                backgroundColor: 'rgba(232,25,44,0.05)',
-                                pointBackgroundColor: '#e8192c',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            }
-                        ]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            r: {
-                                min: 0, max: 10,
-                                ticks: { stepSize: 2, font: { size: 10 } },
-                                pointLabels: { font: { size: 12 } }
-                            }
-                        },
-                        plugins: {
-                            legend: { display: false }
-                        }
-                    }
-                });
-
-                // 图例点击切换显示/隐藏
-                document.querySelectorAll('#marxRadar ~ .radar-legend .radar-legend-item').forEach((item, i) => {
-                    // 根据初始 hidden 状态设置图例样式
-                    const ds = radarChart.data.datasets[i];
-                    if (ds.hidden) {
-                        item.classList.add('hidden-dataset');
-                    }
-                    item.addEventListener('click', () => {
-                        ds.hidden = !ds.hidden;
-                        item.classList.toggle('hidden-dataset', !!ds.hidden);
-                        radarChart.update();
-                    });
-                });
-            }
-
-            // 思想转变历程
-            const transformCtx = document.getElementById('marxTransformChart');
-            if (transformCtx) {
-                new Chart(transformCtx.getContext('2d'), {
-                    type: 'line',
-                    data: {
-                        labels: ['1835', '1840', '1843', '1844', '1845', '1846', '1848', '1850', '1860', '1870'],
-                        datasets: [{
-                            label: '唯物主义程度',
-                            data: [2, 3, 5, 7, 9, 10, 10, 10, 10, 10],
-                            borderColor: '#e53e3e',
-                            backgroundColor: 'rgba(229, 62, 62, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }, {
-                            label: '共产主义立场',
-                            data: [1, 2, 4, 7, 9, 10, 10, 10, 10, 10],
-                            borderColor: '#3182ce',
-                            backgroundColor: 'rgba(49, 130, 206, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: { min: 0, max: 10, title: { display: true, text: '转变程度' } }
-                        }
-                    }
-                });
-            }
-
-            // 著作领域分布
-            const fieldCtx = document.getElementById('marxFieldChart');
-            if (fieldCtx) {
-                new Chart(fieldCtx.getContext('2d'), {
-                    type: 'doughnut',
-                    data: {
-                        labels: ['政治经济学', '哲学', '政治学', '历史学', '其他'],
-                        datasets: [{
-                            data: [35, 25, 20, 12, 8],
-                            backgroundColor: ['#c41e3a', '#e53e3e', '#fc8181', '#feb2b2', '#fed7d7'],
-                            borderWidth: 0
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        plugins: {
-                            legend: { position: 'right' }
-                        }
-                    }
-                });
-            }
-        }
-
-
-
-        // 页面加载时恢复黑夜模式设置
-        
-</script>
+    <script src="../../../js/mentor/profile-charts.js"></script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

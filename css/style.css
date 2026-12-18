@@ -11,6 +11,11 @@
     box-sizing: border-box;
 }
 
+button.sfn-toggle {
+    border: 0;
+    font-family: inherit;
+}
+
 /* ===== 自定义光标光辉 ===== */
 .cursor-glow {
     position: fixed;

@@ -43,7 +43,6 @@
 })();
 
 function toggleDarkMode() {
-    var next = !(document.body && document.body.classList.contains('dark-mode'));
     if (window.QMLMState && typeof window.QMLMState.dispatch === 'function') {
         window.QMLMState.dispatch('theme/toggle', null, 'darkmode-toggle');
     } else {

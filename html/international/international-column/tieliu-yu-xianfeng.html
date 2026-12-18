@@ -26,8 +26,8 @@
     <div id="nav-placeholder"></div>
 
     <!-- 右侧悬停导航 -->
-    <nav class="side-float-nav" id="sideNav">
-        <div class="sfn-toggle" onclick="toggleSideNav()" title="展开导航"> 章节导航</div>
+    <nav class="side-float-nav" id="sideNav" data-section-nav>
+        <button type="button" class="sfn-toggle" aria-expanded="false"> 章节导航</button>
         <div class="sfn-panel">
             <a href="#ch1" onclick="document.getElementById('sideNav').classList.remove('expanded')"><span class="sfn-dot"></span>第一章 · 序幕</a>
             <a href="#ch2" onclick="document.getElementById('sideNav').classList.remove('expanded')"><span class="sfn-dot"></span>第二章 · 觉醒</a>
@@ -4917,31 +4917,6 @@
     <footer class="site-footer"><div class="container"><p>青年马列毛主义驿站 | Qmlm Reader</p><p class="footer-note">学习他 · 成为他 · 然后超越他</p></div></footer>
     <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-    <script>
-
-        // 右侧悬停导航
-        function toggleSideNav(){
-            document.getElementById('sideNav').classList.toggle('expanded');
-        }
-        document.addEventListener('click', function(e){
-            var nav = document.getElementById('sideNav');
-            if(nav && !nav.contains(e.target)){
-                nav.classList.remove('expanded');
-            }
-        });
-        function toggleDarkMode(){
-            document.body.classList.toggle('dark-mode');
-            var isDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('darkMode', isDark ? 'true' : 'false');
-            var btn = document.querySelector('.dark-mode-toggle');
-            if(btn) btn.textContent = isDark ? '' : '';
-        }
-        if(localStorage.getItem('darkMode') === 'true') document.body.classList.add('dark-mode');
-        (function(){
-            var btn = document.querySelector('.dark-mode-toggle');
-            if(btn && document.body.classList.contains('dark-mode')) btn.textContent = '';
-        })();
-    </script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

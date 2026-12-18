@@ -67,16 +67,10 @@ const sandbox = {
   alert() {}, confirm() { return true; }, prompt() { return ''; },
   Math, JSON, Date, RegExp, parseInt, parseFloat, isNaN, encodeURIComponent, decodeURIComponent,
   Image: function () { this.src = ''; this.onload = null; this.onerror = null; },
-  Blob: function () {}, URL: { createObjectURL() { return 'blob:x'; }, revokeObjectURL() {} },
-  SITE_DATA: {
-    articleIndex: [
-      { title: '论持久战', file: 'articles/Mao/lun-chi-jiu-zhan.html', authorKey: 'mao' },
-      { title: '路德维希·费尔巴哈和德国古典哲学的终结', file: 'articles/Engels/feuerbach.html', authorKey: 'engels' }
-    ]
-  }
+  Blob: function () {}, URL,
+  QMLMHtmlRoot: 'http://x/html/'
 };
 sandbox.window = sandbox;
-sandbox.window.SITE_DATA = sandbox.SITE_DATA;
 vm.createContext(sandbox);
 
 const FILES = [
@@ -168,15 +162,19 @@ try {
 try {
   const ui = sandbox.window.UIController;
   const meta = fakeEl('ms-ai-meta');
+  const articles = [
+    { title: '论持久战', file: 'articles/Mao/lun-chi-jiu-zhan.html', authorKey: 'mao' },
+    { title: '路德维希·费尔巴哈和德国古典哲学的终结', file: 'articles/Engels/feuerbach.html', authorKey: 'engels' }
+  ];
   ui._renderResult({
     result: '测试输出',
     usage: { total_tokens: 12 },
     inputType: 'opinion',
     matchedArticles: [{ title: '论持久战', year: 1938 }],
     fragments: [{ work: '论持久战', text: 'x', point: 'y' }, { work: '综合', text: 'z' }]
-  }, null, meta, '测试文本', 'vercel');
+  }, null, meta, '测试文本', 'vercel', articles);
   assert(meta.innerHTML.indexOf('去读原文') !== -1, '结果区出现「去读原文」');
-  assert(meta.innerHTML.indexOf('../articles/Mao/lun-chi-jiu-zhan.html') !== -1, '原文链接路径正确', meta.innerHTML.slice(0, 160));
+  assert(meta.innerHTML.indexOf('http://x/html/articles/Mao/lun-chi-jiu-zhan.html') !== -1, '原文链接路径正确', meta.innerHTML.slice(0, 160));
   assert(meta.innerHTML.indexOf('溯源片段') !== -1, '结果区出现溯源片段');
 
   // 别名/OCR 标题匹配：费尔巴哈论 → 路德维希·费尔巴哈和德国古典哲学的终结
@@ -184,8 +182,8 @@ try {
   ui._renderResult({
     result: 'x', usage: { total_tokens: 1 }, inputType: 'opinion',
     matchedArticles: [], fragments: [{ work: '费尔巴哈论', text: 'x' }]
-  }, null, meta2, 't', 'vercel');
-  assert(meta2.innerHTML.indexOf('../articles/Engels/feuerbach.html') !== -1, '别名篇名可解析原文链接', meta2.innerHTML.slice(0, 160));
+  }, null, meta2, 't', 'vercel', articles);
+  assert(meta2.innerHTML.indexOf('http://x/html/articles/Engels/feuerbach.html') !== -1, '别名篇名可解析原文链接', meta2.innerHTML.slice(0, 160));
 } catch (e) {
   failures.push('溯源渲染 — ' + e.message);
 }

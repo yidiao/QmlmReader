@@ -92,7 +92,7 @@
 4. **登记**（三处一起改，缺一等于没加）：
    - `data/red-songs.json`：回填 `onPage/inIndex/verify`，补 `note`；
    - `html/gallery/music.html`：加卡片（封面 + 简介 + 版本列表）；
-   - `data/gallery.json`：加 `{title,file:"gallery/music.html",type:"music",category:"革命歌曲",year,keywords}`；**改完跑 `python _tools/build_data.py --write` 重建 `js/site-data.js`**（否则全站搜索不更新）。
+   - `data/gallery.json`：加 `{title,file:"gallery/music.html",type:"music",category:"革命歌曲",year,keywords}`。全站搜索直接读取此文件，改后运行 `python -I _tools/build_data.py --check`。
 5. **封面**：统一站内自绘（红底/唱片/歌词首句排版），尺寸对齐现有 `images/icons/music/*.jpg`；**不要下载平台专辑封面**（版权不明，且风格不统一）。
 6. **失效处理**：B 站视频下架时，保留卡片但把链接换成"搜索词"，并在 `note` 记"原 BV 号 xxx 已失效（日期）"。
 

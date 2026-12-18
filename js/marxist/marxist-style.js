@@ -827,19 +827,25 @@
       var pageContext = prevText ? prevText.slice(-400) : '';
       var pageIndex = this.currentPage;
       var pageCount = this.inputPages.length;
+      var articlesRequest = window.QMLMData.load('articles').then(function (articles) {
+        return articles.filter(function (article) { return article.ready; });
+      }).catch(function (error) {
+        console.warn('[马列体] 无法加载溯源目录:', error.message);
+        return [];
+      });
 
       // 优先走服务端代理（Vercel / 本地 local_server）；失败则回退到用户个人 Key
       try {
         var inputType = window.StalinAI_classifyInput ? window.StalinAI_classifyInput(text) : null;
         var vercelResult = await MarxistStyleEngine.deepPolish(text, author, period, self.currentTone, inputType, pageContext, pageIndex, pageCount);
-        self._renderResult(vercelResult, outText, meta, text, 'vercel');
+        self._renderResult(vercelResult, outText, meta, text, 'vercel', await articlesRequest);
       } catch (vercelErr) {
         console.warn('[马列体] Vercel 后端不可用:', vercelErr.message);
         // 回退：用户个人 API Key
         if (window.StalinAI_hasApiKey && window.StalinAI_hasApiKey()) {
           try {
             var directResult = await window.StalinAIController.deepPolish(text, author, period, null, null, self.currentTone);
-            self._renderResult(directResult, outText, meta, text, 'direct');
+            self._renderResult(directResult, outText, meta, text, 'direct', await articlesRequest);
           } catch (directErr) {
             console.error('[马列体] 直连也失败:', directErr);
             if (outText) {
@@ -862,7 +868,7 @@
       }
     },
 
-    _renderResult(result, outText, meta, text, source) {
+    _renderResult(result, outText, meta, text, source, articles) {
       this.lastResult = result;
       // 副标题以服务端实际使用的导师/时期为准，避免“选了别人却还显示斯大林”
       if (this.elements.outputSubtitle && result.diagnostics && result.diagnostics.author) {
@@ -886,7 +892,7 @@
         var articlesInfo = '';
         if (result.matchedArticles && result.matchedArticles.length > 0) {
           articlesInfo = '<span style="margin-left:12px;">📖 ' + result.matchedArticles.map(function(a){
-            var href = articleHref(a.title);
+            var href = articleHref(a.title, articles);
             return href
               ? '<a class="ms-trace-link" href="' + href + '" target="_blank" rel="noopener">《' + escHTML(a.title) + '》去读原文</a>'
               : '《' + escHTML(a.title) + '》';
@@ -899,7 +905,7 @@
           result.fragments.forEach(function(f){
             if (!f || !f.work || f.work === '综合' || seen[f.work]) return;
             seen[f.work] = 1;
-            var href = articleHref(f.work);
+            var href = articleHref(f.work, articles);
             links.push(href
               ? '<a class="ms-trace-link" href="' + href + '" target="_blank" rel="noopener">《' + escHTML(f.work) + '》</a>'
               : '《' + escHTML(f.work) + '》');
@@ -2019,8 +2025,7 @@
       .replace(/节选|序言|一书导言/g, '');
   }
 
-  function findArticleEntry(title) {
-    var idx = (window.SITE_DATA && window.SITE_DATA.articleIndex) ? window.SITE_DATA.articleIndex : [];
+  function findArticleEntry(title, idx) {
     if (!idx.length || !title) return null;
     var want = normTitle(title);
     var alias = ARTICLE_ALIAS[title] || ARTICLE_ALIAS[String(title).replace(/^《|》$/g, '')];
@@ -2042,21 +2047,10 @@
     return null;
   }
 
-  function getSiteHtmlPrefix() {
-    var path = (window.location && window.location.pathname) || '';
-    var dir = path.replace(/\/[^\/]*\.html$/, '');
-    var parts = dir.split('/').filter(function (p) { return p.length > 0; });
-    var htmlIdx = parts.indexOf('html');
-    var depth = htmlIdx === -1 ? 0 : parts.length - htmlIdx - 1;
-    var prefix = '';
-    for (var i = 0; i < depth; i++) prefix += '../';
-    return prefix;
-  }
-
-  function articleHref(title) {
-    var entry = findArticleEntry(title);
+  function articleHref(title, articles) {
+    var entry = findArticleEntry(title, articles);
     if (!entry || !entry.file) return '';
-    return getSiteHtmlPrefix() + String(entry.file).replace(/^\.\//, '');
+    return new URL(entry.file, window.QMLMHtmlRoot).href;
   }
 
   function truncate(text, maxLen) {

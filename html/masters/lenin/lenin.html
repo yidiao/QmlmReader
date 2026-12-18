@@ -21,7 +21,6 @@
     <link rel="stylesheet" href="../../../css/style.css">
     <link rel="stylesheet" href="../../../css/masters/masters-common.css">
     <link rel="stylesheet" href="../../../css/masters/mentor-inline.css">
-    <script src="../../../js/vendor/chart-4.6.3.min.js"></script>
     
 </head>
 <body data-master="lenin">
@@ -398,14 +397,8 @@
                     <div class="chart-container ln-i54">
                         <h3 class="ln-i55">五大导师综合能力对比（无高低之分，仅能力侧重，彼此为继承发扬关系）</h3>
                         <p class="ln-i56">统一10项维度，横向比较列宁与其他四位导师各自的能力侧重当前页突出显示：列宁</p>
-                        <canvas id="leninRadar" class="ln-i57"></canvas>
-                        <div class="radar-legend">
-                            <div class="radar-legend-item"><div class="radar-legend-dot ln-i58"></div><span>马克思（深红）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot ln-i59"></div><span>恩格斯（青灰）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot ln-i60"></div><span>列宁（金黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot ln-i61"></div><span>斯大林（棕黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot ln-i62"></div><span>毛泽东（鲜红）</span></div>
-                        </div>
+                        <canvas id="" class="ln-i57" data-mentor-radar></canvas>
+                        <div class="radar-legend" aria-label="雷达图图例"></div>
                     </div>
 
                     <!-- 论战与理论创新时间线 -->
@@ -458,194 +451,7 @@
 
     <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-    <script>
-        // Tab切换
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.dataset.tab;
-                
-                // 切换按钮状态
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-                
-                // 切换内容
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-                document.querySelector(`.tab-content[data-tab="${tabId}"]`).classList.add('active');
-                
-                // 初始化图表
-                if (tabId === 'visual') {
-                    requestAnimationFrame(function() { requestAnimationFrame(function() { initCharts(); }); });
-                }
-            });
-        });
-
-        // 图表初始化
-        let chartsInited = false;
-        function initCharts() {
-            if (chartsInited) return;
-            chartsInited = true;
-
-            // 雷达图：五导师综合能力对比
-            const radarCtx = document.getElementById('leninRadar');
-            if (radarCtx) {
-                const labels = ['理论深度','组织纪律','学术广度','创新性','战略眼光','领导才能','文笔表达','执行力','群众动员','政治智慧'];
-                const radarChart = new Chart(radarCtx.getContext('2d'), {
-                    type: 'radar',
-                    data: {
-                        labels: labels,
-                        datasets: [
-                            {
-                                label: '马克思',
-                                data: [10, 7, 10, 10, 8, 7, 9, 6, 6, 9],
-                                borderColor: '#8b0000',
-                                backgroundColor: 'rgba(139,0,0,0.05)',
-                                pointBackgroundColor: '#8b0000',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '恩格斯',
-                                data: [9, 9, 10, 8, 7, 8, 9, 7, 6, 8],
-                                borderColor: '#4a5568',
-                                backgroundColor: 'rgba(74,85,104,0.05)',
-                                pointBackgroundColor: '#4a5568',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '列宁',
-                                data: [9, 9, 8, 10, 10, 10, 8, 9, 9, 10],
-                                borderColor: '#d4a017',
-                                backgroundColor: 'rgba(212,160,23,0.10)',
-                                pointBackgroundColor: '#d4a017',
-                                borderWidth: 2.5,
-                                pointRadius: 4,
-                                hidden: false,
-                            },
-                            {
-                                label: '斯大林',
-                                data: [7, 10, 6, 6, 9, 10, 6, 10, 8, 9],
-                                borderColor: '#744210',
-                                backgroundColor: 'rgba(116,66,16,0.05)',
-                                pointBackgroundColor: '#744210',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '毛泽东',
-                                data: [9, 8, 8, 10, 10, 10, 9, 9, 10, 10],
-                                borderColor: '#e8192c',
-                                backgroundColor: 'rgba(232,25,44,0.05)',
-                                pointBackgroundColor: '#e8192c',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            }
-                        ]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            r: {
-                                min: 0, max: 10,
-                                ticks: { stepSize: 2, font: { size: 10 } },
-                                pointLabels: { font: { size: 12 } }
-                            }
-                        },
-                        plugins: {
-                            legend: { display: false }
-                        }
-                    }
-                });
-
-                // 图例点击切换显示/隐藏
-                document.querySelectorAll('#leninRadar ~ .radar-legend .radar-legend-item').forEach((item, i) => {
-                    // 根据初始 hidden 状态设置图例样式
-                    const ds = radarChart.data.datasets[i];
-                    if (ds.hidden) {
-                        item.classList.add('hidden-dataset');
-                    }
-                    item.addEventListener('click', () => {
-                        ds.hidden = !ds.hidden;
-                        item.classList.toggle('hidden-dataset', !!ds.hidden);
-                        radarChart.update();
-                    });
-                });
-            }
-
-            // 论战与理论创新历程
-            const debateCtx = document.getElementById('leninDebateChart');
-            if (debateCtx) {
-                new Chart(debateCtx.getContext('2d'), {
-                    type: 'line',
-                    data: {
-                        labels: ['1899', '1902', '1904', '1905', '1909', '1916', '1917', '1920', '1921'],
-                        datasets: [{
-                            label: '论战强度',
-                            data: [6, 9, 8, 7, 8, 9, 10, 7, 6],
-                            borderColor: '#e53e3e',
-                            backgroundColor: 'rgba(229, 62, 62, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }, {
-                            label: '理论创新',
-                            data: [5, 8, 7, 8, 9, 10, 10, 8, 9],
-                            borderColor: '#3182ce',
-                            backgroundColor: 'rgba(49, 130, 206, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: { min: 0, max: 10 }
-                        }
-                    }
-                });
-            }
-
-            // 人生历程折线图
-            const lifeCtx = document.getElementById('leninLifeChart');
-            if (lifeCtx) {
-                new Chart(lifeCtx.getContext('2d'), {
-                    type: 'line',
-                    data: {
-                        labels: ['1890s', '1900-1905', '1905-1910', '1910-1914', '1914-1917', '1917-1924'],
-                        datasets: [{
-                            label: '革命活动',
-                            data: [4, 6, 5, 6, 8, 10],
-                            borderColor: '#c41e3a',
-                            backgroundColor: 'rgba(196, 30, 58, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }, {
-                            label: '理论贡献',
-                            data: [5, 7, 6, 7, 9, 8],
-                            borderColor: '#e53e3e',
-                            backgroundColor: 'rgba(229, 62, 62, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: { min: 0, max: 10 }
-                        }
-                    }
-                });
-            }
-        }
-
-
-
-        // 页面加载时恢复黑夜模式设置
-        
-</script>
+    <script src="../../../js/mentor/profile-charts.js"></script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

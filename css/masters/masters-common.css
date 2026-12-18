@@ -17,6 +17,11 @@
             display: flex;
             align-items: center;
             gap: 6px;
+            padding: 0;
+            border: 0;
+            background: none;
+            color: inherit;
+            font: inherit;
             cursor: pointer;
             user-select: none;
             transition: opacity 0.2s;

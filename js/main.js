@@ -1,13 +1,12 @@
 // ==================== 导航栏自动注入 ====================
 // 替代所有页面的硬编码 site-header。每页只需 <div id="nav-placeholder"></div>
 (function(){
-    var path = window.location.pathname;
-    var dir = path.replace(/\/[^\/]*\.html$/, '');
-    var parts = dir.split('/').filter(function(p){return p.length>0;});
-    var htmlIdx = parts.indexOf('html');
-    var depth = htmlIdx === -1 ? 0 : parts.length - htmlIdx - 1;
-    var p = '';
-    for (var i = 0; i < depth; i++) p += '../';
+    var scriptRoot = new URL('./', document.currentScript.src);
+    var siteRoot = new URL('../', scriptRoot);
+    var sourcePages = new URL('html/', siteRoot);
+    var pageRoot = window.location.pathname.startsWith(sourcePages.pathname) ? sourcePages : siteRoot;
+    window.QMLMHtmlRoot = pageRoot.href;
+    var p = pageRoot.href;
 
     var nav = '<header class="site-header"><div class="site-header-inner">' +
         '<a class="logo" href="' + p + 'preferences/preferences.html" aria-label="进入个人偏好"><span class="logo-icon">☭</span><div class="logo-text"><h1>青年马列毛主义驿站</h1><span class="logo-sub">Qmlm Reader</span></div></a>' +
@@ -59,47 +58,29 @@
             } catch (err) { /* localStorage 不可用时忽略 */ }
         })();
 
-        function loadPreferencesScript() {
-            if (document.querySelector('script[src$="/js/preferences.js"]')) return;
-            var prefScript = document.createElement('script');
-            prefScript.src = p + '../js/preferences.js';
-            prefScript.async = false;
-            document.head.appendChild(prefScript);
-        }
-
-        function loadSearchScript() {
-            if (document.querySelector('script[src$="/js/search.js"]')) return;
-            var searchScript = document.createElement('script');
-            searchScript.src = p + '../js/search.js';
-            searchScript.async = false;
-            document.head.appendChild(searchScript);
-        }
-
-        loadSearchScript();
-
-        function loadPageStateAdapter(afterLoad) {
-            if (document.querySelector('script[src$="/js/page-state-adapter.js"]')) {
+        function loadScript(file, afterLoad) {
+            var url = new URL(file, scriptRoot);
+            var exists = Array.from(document.scripts).some(function(script) {
+                return script.src && new URL(script.src).pathname === url.pathname;
+            });
+            if (exists) {
                 if (afterLoad) afterLoad();
                 return;
             }
-            var adapterScript = document.createElement('script');
-            adapterScript.src = p + '../js/page-state-adapter.js';
-            adapterScript.async = false;
-            adapterScript.onload = function() { if (afterLoad) afterLoad(); };
-            document.head.appendChild(adapterScript);
+
+            var script = document.createElement('script');
+            script.src = url.href;
+            script.async = false;
+            if (afterLoad) script.onload = afterLoad;
+            document.head.appendChild(script);
         }
 
-        if (!document.querySelector('script[src$="/js/state-center.js"]')) {
-            var stateScript = document.createElement('script');
-            stateScript.src = p + '../js/state-center.js';
-            stateScript.async = false;
-            stateScript.onload = function() {
-                loadPageStateAdapter(loadPreferencesScript);
-            };
-            document.head.appendChild(stateScript);
-        } else {
-            loadPageStateAdapter(loadPreferencesScript);
-        }
+        loadScript('site-data.js', function() { loadScript('search.js'); });
+        loadScript('state-center.js', function() {
+            loadScript('page-state-adapter.js', function() {
+                loadScript('preferences.js');
+            });
+        });
 
         // ---- 面包屑自动生成 ----
         var PATH_LABELS = {
@@ -139,8 +120,7 @@
             return PATH_LABELS[key] || PATH_LABELS[seg] || seg;
         }
 
-        var fullPath = window.location.pathname;
-        var pathAfterHtml = fullPath.replace(/.*\/html\//, '').replace(/\.html$/, '');
+        var pathAfterHtml = window.location.pathname.slice(pageRoot.pathname.length).replace(/\.html$/, '');
         var rawSegments = pathAfterHtml.split('/').filter(function(s) { return s.length > 0 && s !== 'index'; });
 
         // Dedup consecutive equal segments (e.g. experimental/experimental → experimental)
@@ -229,55 +209,35 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// 分类筛选切换
-function toggleCategories() {
-    const filters = document.getElementById('categoryFilters');
-    filters.classList.toggle('active');
-}
-
-// 搜索功能
-function performSearch() {
-    const query = document.getElementById('searchInput').value.toLowerCase();
-    if (!query) return;
-
-    // 获取所有文章卡片
-    const cards = document.querySelectorAll('.article-card');
-    
-    cards.forEach(card => {
-        const title = card.querySelector('.article-title').textContent.toLowerCase();
-        const author = card.querySelector('.article-author').textContent.toLowerCase();
-        const desc = card.querySelector('.article-desc').textContent.toLowerCase();
-        
-        if (title.includes(query) || author.includes(query) || desc.includes(query)) {
-            card.style.display = 'block';
-        } else {
-            card.style.display = 'none';
-        }
-    });
-}
-
-// 回车搜索
-document.addEventListener('DOMContentLoaded', function() {
-    const searchInput = document.getElementById('searchInput');
-    if (searchInput) {
-        searchInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                performSearch();
-            }
-        });
-    }
+// Fragment links
+document.addEventListener('click', function(e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const href = e.target.closest?.('a[href^="#"]')?.getAttribute('href');
+    if (!href || href === '#') return;
+    const target = document.getElementById(href.slice(1));
+    if (!target) return;
+    e.preventDefault();
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
 });
 
-// 平滑滚动
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
+// 文章与专题页的侧边目录使用同一套展开交互。
+document.querySelectorAll('[data-section-nav]').forEach(function(nav) {
+    const button = nav.querySelector('.sfn-toggle');
+    if (!button) return;
+    function setExpanded(expanded) {
+        nav.classList.toggle('expanded', expanded);
+        button.setAttribute('aria-expanded', String(expanded));
+    }
+    button.addEventListener('click', () => setExpanded(!nav.classList.contains('expanded')));
+    nav.querySelector('[data-close-section-nav]')?.addEventListener('click', () => setExpanded(false));
+    document.addEventListener('click', e => {
+        if (!nav.contains(e.target)) setExpanded(false);
+    });
+    nav.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && nav.classList.contains('expanded')) {
+            setExpanded(false);
+            button.focus();
         }
     });
 });
@@ -304,61 +264,6 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
-
-// 文章筛选功能
-function filterArticles(filterType, filterValue) {
-    const cards = document.querySelectorAll('.article-card');
-    
-    cards.forEach(card => {
-        if (filterType === 'all') {
-            card.style.display = 'block';
-        } else if (filterType === 'priority') {
-            card.style.display = card.dataset.priority === filterValue ? 'block' : 'none';
-        } else if (filterType === 'author') {
-            card.style.display = card.dataset.author === filterValue ? 'block' : 'none';
-        }
-    });
-}
-
-// 复选框筛选
-document.addEventListener('DOMContentLoaded', function() {
-    const checkboxes = document.querySelectorAll('.category-filters input[type="checkbox"]');
-    
-    checkboxes.forEach(checkbox => {
-        checkbox.addEventListener('change', function() {
-            applyFilters();
-        });
-    });
-});
-
-function applyFilters() {
-    const cards = document.querySelectorAll('.article-card');
-    
-    // 获取选中的筛选条件
-    const selectedPriorities = Array.from(document.querySelectorAll('.filter-priority:checked')).map(cb => cb.value);
-    const selectedAuthors = Array.from(document.querySelectorAll('.filter-author:checked')).map(cb => cb.value);
-    const selectedTypes = Array.from(document.querySelectorAll('.filter-type:checked')).map(cb => cb.value);
-    
-    cards.forEach(card => {
-        const priority = card.dataset.priority;
-        const author = card.dataset.author;
-        const type = card.dataset.type;
-        
-        let show = true;
-        
-        if (selectedPriorities.length > 0 && !selectedPriorities.includes(priority)) {
-            show = false;
-        }
-        if (selectedAuthors.length > 0 && !selectedAuthors.includes(author)) {
-            show = false;
-        }
-        if (selectedTypes.length > 0 && !selectedTypes.includes(type)) {
-            show = false;
-        }
-        
-        card.style.display = show ? 'block' : 'none';
-    });
-}
 
 // ==================== 汉堡菜单 ====================
 document.addEventListener('DOMContentLoaded', function() {
@@ -921,222 +826,6 @@ document.addEventListener('DOMContentLoaded', function() {
     initDynamicChapterNav();
 });
 
-// ==================== 合集上下文导航（面包屑 + 上/下一章） ====================
-// 数据源统一为 js/site-data.js（架构规则：所有页面在 main.js 之前同步加载它）。
-// SITE_DATA 缺失时降级为空数组：findCollectionById 返回 null、文章页面包屑因 matches 为空
-// 提前返回，界面优雅降级，不抛异常。
-var COLLECTIONS = (window.SITE_DATA && window.SITE_DATA.collections) ? window.SITE_DATA.collections : [];
-if (!COLLECTIONS.length) {
-    console.error('[main] js/site-data.js 未加载或缺少 SITE_DATA.collections，合集导航/面包屑降级为空。请确认页面在 js/main.js 之前同步加载 js/site-data.js。');
-}
-
-
-// 合集弹窗 — 与 articles.html 同款
-function injectCollModal() {
-    if (document.getElementById('collModal')) return;
-    var modal = document.createElement('div');
-    modal.className = 'modal-overlay';
-    modal.id = 'collModal';
-    modal.innerHTML =
-        '<div class="modal-dialog">' +
-        '<div class="modal-header"><div><h2 id="collModalTitle"></h2></div>' +
-        '<button class="modal-close" onclick="closeCollModal()">✕</button></div>' +
-        '<div class="modal-body" id="collModalBody"></div></div>';
-    document.body.appendChild(modal);
-    modal.addEventListener('click', function(e) { if (e.target === modal) closeCollModal(); });
-    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeCollModal(); });
-}
-function closeCollModal() {
-    var m = document.getElementById('collModal');
-    if (m) { m.classList.remove('open'); document.body.style.overflow = ''; }
-    publishCollModalState(false, currentCollModalColl);
-}
-var currentCollModalColl = null, currentCollModalAll = null, collModalStateBound = false;
-
-function findCollectionById(id) {
-    if (!id) return null;
-    for (var i = 0; i < COLLECTIONS.length; i++) {
-        if (COLLECTIONS[i] && COLLECTIONS[i].id === id) return COLLECTIONS[i];
-    }
-    return null;
-}
-
-function publishCollModalState(open, coll) {
-    if (!window.QMLMState || typeof window.QMLMState.dispatch !== 'function') return;
-    window.QMLMState.dispatch('ui/patch', {
-        collectionModal: {
-            open: !!open,
-            collectionId: coll && coll.id || '',
-            title: coll && coll.title || ''
-        }
-    }, 'collection-modal');
-}
-
-function bindCollModalState() {
-    if (collModalStateBound || !window.QMLMState || typeof window.QMLMState.subscribe !== 'function') return;
-    collModalStateBound = true;
-    window.QMLMState.subscribe('ui.collectionModal', function(modalState, rootState, meta) {
-        if (meta && meta.source === 'collection-modal') return;
-        if (!modalState || !modalState.open) {
-            var m = document.getElementById('collModal');
-            if (m) { m.classList.remove('open'); document.body.style.overflow = ''; }
-            return;
-        }
-        var coll = findCollectionById(modalState.collectionId);
-        if (coll) openCollModal(coll, [{ coll: coll, idx: 0 }]);
-    });
-}
-
-function openCollModal(coll, allMatches) {
-    injectCollModal();
-    bindCollModalState();
-    currentCollModalColl = coll;
-    currentCollModalAll = allMatches || [coll];
-    renderCollModalBody(coll);
-}
-
-function renderCollModalBody(coll) {
-    currentCollModalColl = coll;
-    var titleEl = document.getElementById('collModalTitle');
-    var body = document.getElementById('collModalBody');
-
-    // Title with collection selector if multiple
-    var titleHTML = coll.cover + ' ' + coll.title;
-    if (currentCollModalAll && currentCollModalAll.length > 1) {
-        titleHTML += ' <span style="font-size:0.7rem;opacity:0.7;">(' + (currentCollModalAll.indexOf(coll) + 1) + '/' + currentCollModalAll.length + ')</span>';
-    }
-    titleEl.innerHTML = titleHTML;
-
-    // Collection tabs if multiple
-    var tabsHTML = '';
-    if (currentCollModalAll && currentCollModalAll.length > 1) {
-        tabsHTML = '<div style="display:flex;gap:4px;margin-bottom:1rem;flex-wrap:wrap;">';
-        currentCollModalAll.forEach(function(m) {
-            var active = m.coll.id === coll.id ? ' style="background:#c41e3a;color:white;font-weight:600;"' : ' style="background:#f0f0f0;color:#555;cursor:pointer;"';
-            tabsHTML += '<button onclick="renderCollModalBody(currentCollModalAll[' + currentCollModalAll.indexOf(m) + '].coll)"' + active + ' class="tab-btn" style="padding:4px 12px;font-size:0.8rem;border-radius:15px;border:none;">' + m.coll.cover + ' ' + m.coll.title + '</button>';
-        });
-        tabsHTML += '</div>';
-    }
-
-    body.innerHTML = tabsHTML + coll.articles.map(function(a, i) {
-        var href = a.slug ? '../articles/' + a.slug + '.html' : '#';
-        var cls = a.slug ? 'modal-article' : 'modal-article wip';
-        var badge = a.slug ? '<span class="ma-status ready">已收录</span>'
-                        : '<span class="ma-status wip">筹备中</span>';
-        return '<a href="' + href + '" class="' + cls + '">' +
-            '<span class="ma-num">' + (i+1) + '</span>' +
-            '<span class="ma-info"><span class="ma-title">' + a.title + '</span></span>' +
-            badge + '</a>';
-    }).join('');
-    document.getElementById('collModal').classList.add('open');
-    document.body.style.overflow = 'hidden';
-    publishCollModalState(true, coll);
-}
-
-document.addEventListener('DOMContentLoaded', function() {
-    bindCollModalState();
-    window.addEventListener('qmlm:state-ready', bindCollModalState);
-
-    var backNav = document.querySelector('.back-nav .back-link');
-    if (!backNav) return;
-
-    var path = window.location.pathname;
-    // Extract slug from path: /articles/xxx.html -> xxx
-    var slugMatch = path.match(/\/([^\/]+)\.html$/);
-    if (!slugMatch) return;
-    var currentSlug = slugMatch[1];
-
-    // Find ALL collections this article belongs to
-    var matches = [];
-    for (var ci = 0; ci < COLLECTIONS.length; ci++) {
-        var articles = COLLECTIONS[ci].articles;
-        for (var ai = 0; ai < articles.length; ai++) {
-            if (articles[ai].slug === currentSlug) {
-                matches.push({ coll: COLLECTIONS[ci], idx: ai });
-                break;
-            }
-        }
-    }
-    if (matches.length === 0) return;
-
-    // Use first match for breadcrumb, but track all for modal
-    var foundColl = matches[0].coll;
-    var foundIdx = matches[0].idx;
-    var allMatches = matches; // for quick-jump
-
-    var article = foundColl.articles[foundIdx];
-    var total = foundColl.articles.length;
-    var pos = foundIdx + 1;
-
-    var container = backNav.parentElement;
-    var bc = document.createElement('div');
-    bc.style.cssText = 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;width:100%;';
-
-    // Left: back + breadcrumb + quick-jump
-    var left = document.createElement('span');
-    left.style.cssText = 'display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;';
-    left.innerHTML = '<a href="../articles.html" class="back-link" style="margin:0;"><span>←</span> 返回文章列表</a>';
-
-    var sep = document.createElement('span');
-    sep.style.cssText = 'color:#ccc;font-size:1.2rem;';
-    sep.textContent = '|';
-    left.appendChild(sep);
-
-    var crumb = document.createElement('span');
-    crumb.style.cssText = 'font-size:0.88rem;color:#555;';
-    crumb.innerHTML = foundColl.cover + ' <strong>' + foundColl.title + '</strong> <span style="color:#aaa;">›</span> <em>' + article.title + '</em> <span style="font-size:0.78rem;color:#999;">(' + pos + '/' + total + ')</span>';
-    if (allMatches.length > 1) {
-        crumb.innerHTML += ' <span style="font-size:0.7rem;color:#999;">(+' + (allMatches.length - 1) + '个合集)</span>';
-    }
-    left.appendChild(crumb);
-    bc.appendChild(left);
-
-    // Right: prev/next + quick-jump
-    var right = document.createElement('span');
-    right.style.cssText = 'display:flex;align-items:center;gap:0.8rem;flex-shrink:0;';
-
-    if (foundIdx > 0) {
-        var prevA = foundColl.articles[foundIdx - 1];
-        var prevHref = prevA.slug ? '../articles/' + prevA.slug + '.html' : '#';
-        var prevDisabled = prevA.slug ? '' : ' style="opacity:0.35;pointer-events:none;"';
-        right.innerHTML += '<a href="' + prevHref + '" class="back-link" style="margin:0;font-size:0.88rem;"' + prevDisabled + '>← 上一章</a>';
-    } else {
-        right.innerHTML += '<span style="color:#ccc;font-size:0.88rem;">← 上一章</span>';
-    }
-
-    if (foundIdx < total - 1) {
-        var nextA = foundColl.articles[foundIdx + 1];
-        var nextHref = nextA.slug ? '../articles/' + nextA.slug + '.html' : '#';
-        var nextDisabled = nextA.slug ? '' : ' style="opacity:0.35;pointer-events:none;"';
-        right.innerHTML += '<a href="' + nextHref + '" class="back-link" style="margin:0;font-size:0.88rem;"' + nextDisabled + '>下一章 →</a>';
-    } else {
-        right.innerHTML += '<span style="color:#ccc;font-size:0.88rem;">下一章 →</span>';
-    }
-
-    // Quick-jump button — shows all collections if article belongs to multiple
-    var qjBtn = document.createElement('button');
-    qjBtn.textContent = '📚';
-    qjBtn.title = '浏览合集目录';
-    qjBtn.style.cssText = 'background:none;border:1px solid #ddd;border-radius:6px;padding:2px 8px;cursor:pointer;font-size:1rem;';
-    qjBtn.onclick = function(){ openCollModal(foundColl, allMatches); };
-    right.appendChild(qjBtn);
-
-    bc.appendChild(right);
-    container.innerHTML = '';
-    container.appendChild(bc);
-
-    // Show the back-nav container (hidden by default in new templates)
-    var backNavEl = container.parentElement;
-    if (backNavEl && backNavEl.classList.contains('back-nav')) {
-        backNavEl.style.display = 'block';
-    }
-
-    // Dark mode fix for new elements
-    if (document.body.classList.contains('dark-mode')) {
-        crumb.style.color = '#bbb';
-    }
-});
-
 // ==================== 全局卡片滚动入场动画 ====================
 // 自动检测页面上所有卡片类型，应用错峰淡入效果
 (function() {
@@ -1160,40 +849,21 @@ document.addEventListener('DOMContentLoaded', function() {
         '.puzzle-entry-card'
     ];
 
-    var allCards = [];
-    CARD_SELECTORS.forEach(function(sel) {
-        var nodes = document.querySelectorAll(sel);
-        for (var i = 0; i < nodes.length; i++) {
-            // Skip cards that are already being animated by page-specific scripts
-            if (nodes[i].style.opacity === '0') continue;
-            allCards.push(nodes[i]);
-        }
-    });
-
-    if (allCards.length === 0) return;
-
-    // Sort by DOM order so stagger follows visual reading order
-    var allPageCards = [];
-    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
-    while (walker.nextNode()) {
-        var el = walker.currentNode;
-        if (allCards.indexOf(el) !== -1) {
-            allPageCards.push(el);
-        }
-    }
-
-    // Apply initial hidden state
-    allPageCards.forEach(function(card) {
+    var order = new Map();
+    document.querySelectorAll(CARD_SELECTORS.join(',')).forEach(function(card) {
+        if (card.style.opacity === '0') return;
+        order.set(card, order.size);
         card.style.opacity = '0';
         card.style.transform = 'translateY(20px)';
         card.style.willChange = 'opacity, transform';
     });
+    if (!order.size) return;
 
     var observer = new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
             if (entry.isIntersecting) {
                 var card = entry.target;
-                var index = allPageCards.indexOf(card);
+                var index = order.get(card);
                 var delay = Math.min(index * 35, 500); // stagger 35ms each, max 500ms
 
                 card.style.transition = 'opacity 0.35s ease ' + delay + 'ms, transform 0.35s ease ' + delay + 'ms';
@@ -1210,9 +880,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, { threshold: 0, rootMargin: '0px 0px 60px 0px' });
 
-    allPageCards.forEach(function(card) {
-        observer.observe(card);
-    });
+    order.forEach(function(index, card) { observer.observe(card); });
 
     // ---- 图片渐进加载 ----
     document.querySelectorAll('img[loading="lazy"]').forEach(function(img) {

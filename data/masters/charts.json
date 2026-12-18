@@ -1,0 +1,348 @@
+{
+  "radar": {
+    "labels": ["理论深度", "组织纪律", "学术广度", "创新性", "战略眼光", "领导才能", "文笔表达", "执行力", "群众动员", "政治智慧"],
+    "series": {
+      "marx": {
+        "label": "马克思",
+        "colorName": "深红",
+        "data": [10, 7, 10, 10, 8, 7, 9, 6, 6, 9],
+        "color": "#8b0000",
+        "fill": "rgba(139,0,0,0.05)",
+        "activeFill": "rgba(139,0,0,0.10)"
+      },
+      "engels": {
+        "label": "恩格斯",
+        "colorName": "青灰",
+        "data": [9, 9, 10, 8, 7, 8, 9, 7, 6, 8],
+        "color": "#4a5568",
+        "fill": "rgba(74,85,104,0.05)",
+        "activeFill": "rgba(74,85,104,0.10)"
+      },
+      "lenin": {
+        "label": "列宁",
+        "colorName": "金黄",
+        "data": [9, 9, 8, 10, 10, 10, 8, 9, 9, 10],
+        "color": "#d4a017",
+        "fill": "rgba(212,160,23,0.05)",
+        "activeFill": "rgba(212,160,23,0.10)"
+      },
+      "stalin": {
+        "label": "斯大林",
+        "colorName": "棕黄",
+        "data": [7, 10, 6, 6, 9, 10, 6, 10, 8, 9],
+        "color": "#744210",
+        "fill": "rgba(116,66,16,0.05)",
+        "activeFill": "rgba(116,66,16,0.10)"
+      },
+      "mao": {
+        "label": "毛泽东",
+        "colorName": "鲜红",
+        "data": [9, 8, 8, 10, 10, 10, 9, 9, 10, 10],
+        "color": "#e8192c",
+        "fill": "rgba(232,25,44,0.05)",
+        "activeFill": "rgba(232,25,44,0.10)"
+      }
+    }
+  },
+  "pages": {
+    "marx": {
+      "marxTransformChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1835", "1840", "1843", "1844", "1845", "1846", "1848", "1850", "1860", "1870"],
+          "datasets": [
+            {
+              "label": "唯物主义程度",
+              "data": [2, 3, 5, 7, 9, 10, 10, 10, 10, 10],
+              "borderColor": "#e53e3e",
+              "backgroundColor": "rgba(229, 62, 62, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "共产主义立场",
+              "data": [1, 2, 4, 7, 9, 10, 10, 10, 10, 10],
+              "borderColor": "#3182ce",
+              "backgroundColor": "rgba(49, 130, 206, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10,
+              "title": {
+                "display": true,
+                "text": "转变程度"
+              }
+            }
+          }
+        }
+      },
+      "marxFieldChart": {
+        "type": "doughnut",
+        "data": {
+          "labels": ["政治经济学", "哲学", "政治学", "历史学", "其他"],
+          "datasets": [
+            {
+              "data": [35, 25, 20, 12, 8],
+              "backgroundColor": ["#c41e3a", "#e53e3e", "#fc8181", "#feb2b2", "#fed7d7"],
+              "borderWidth": 0
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "plugins": {
+            "legend": {
+              "position": "right"
+            }
+          }
+        }
+      }
+    },
+    "engels": {
+      "engelsLifeChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1820-1840", "1840-1850", "1850-1860", "1860-1870", "1870-1880", "1880-1895"],
+          "datasets": [
+            {
+              "label": "理论贡献强度",
+              "data": [3, 9, 5, 6, 8, 9],
+              "borderColor": "#4a5568",
+              "backgroundColor": "rgba(74, 85, 104, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "革命活动强度",
+              "data": [2, 8, 4, 5, 7, 8],
+              "borderColor": "#718096",
+              "backgroundColor": "rgba(113, 128, 150, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      },
+      "engelsWorksChart": {
+        "type": "doughnut",
+        "data": {
+          "labels": ["哲学", "政治经济学", "科学社会主义", "军事理论", "自然科学"],
+          "datasets": [
+            {
+              "data": [35, 25, 20, 12, 8],
+              "backgroundColor": ["#4a5568", "#718096", "#a0aec0", "#cbd5e0", "#e2e8f0"]
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "plugins": {
+            "legend": {
+              "position": "bottom"
+            }
+          }
+        }
+      }
+    },
+    "lenin": {
+      "leninDebateChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1899", "1902", "1904", "1905", "1909", "1916", "1917", "1920", "1921"],
+          "datasets": [
+            {
+              "label": "论战强度",
+              "data": [6, 9, 8, 7, 8, 9, 10, 7, 6],
+              "borderColor": "#e53e3e",
+              "backgroundColor": "rgba(229, 62, 62, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "理论创新",
+              "data": [5, 8, 7, 8, 9, 10, 10, 8, 9],
+              "borderColor": "#3182ce",
+              "backgroundColor": "rgba(49, 130, 206, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      },
+      "leninLifeChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1890s", "1900-1905", "1905-1910", "1910-1914", "1914-1917", "1917-1924"],
+          "datasets": [
+            {
+              "label": "革命活动",
+              "data": [4, 6, 5, 6, 8, 10],
+              "borderColor": "#c41e3a",
+              "backgroundColor": "rgba(196, 30, 58, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "理论贡献",
+              "data": [5, 7, 6, 7, 9, 8],
+              "borderColor": "#e53e3e",
+              "backgroundColor": "rgba(229, 62, 62, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      }
+    },
+    "stalin": {
+      "industrialChart": {
+        "type": "bar",
+        "data": {
+          "labels": ["1928年", "1932年（一五结束）", "1937年（二五结束）", "1940年"],
+          "datasets": [
+            {
+              "label": "工业产值指数（1913年=100）",
+              "data": [100, 180, 420, 620],
+              "backgroundColor": ["#744210", "#975a16", "#b7791f", "#d69e2e"]
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "beginAtZero": true,
+              "title": {
+                "display": true,
+                "text": "工业产值指数"
+              }
+            }
+          }
+        }
+      },
+      "stalinLifeChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1900-1910", "1910-1917", "1917-1924", "1924-1929", "1929-1941", "1941-1945", "1945-1953"],
+          "datasets": [
+            {
+              "label": "政治地位",
+              "data": [2, 4, 6, 7, 9, 10, 9],
+              "borderColor": "#744210",
+              "backgroundColor": "rgba(116, 66, 16, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "历史影响",
+              "data": [1, 3, 5, 6, 8, 10, 9],
+              "borderColor": "#975a16",
+              "backgroundColor": "rgba(151, 90, 22, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      }
+    },
+    "mao": {
+      "maoRevolutionChart": {
+        "type": "line",
+        "data": {
+          "labels": ["1921-1927", "1927-1935", "1935-1945", "1945-1949", "1949-1956", "1956-1976"],
+          "datasets": [
+            {
+              "label": "革命实践强度",
+              "data": [6, 8, 9, 10, 7, 5],
+              "borderColor": "#e53e3e",
+              "backgroundColor": "rgba(229, 62, 62, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            },
+            {
+              "label": "理论创作产出",
+              "data": [5, 7, 9, 8, 7, 4],
+              "borderColor": "#3182ce",
+              "backgroundColor": "rgba(49, 130, 206, 0.1)",
+              "tension": 0.4,
+              "fill": true
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "scales": {
+            "y": {
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      },
+      "maoTheoryChart": {
+        "type": "doughnut",
+        "data": {
+          "labels": ["军事理论", "哲学思想", "政治理论", "经济思想", "文化理论", "党建理论"],
+          "datasets": [
+            {
+              "data": [25, 20, 20, 15, 10, 10],
+              "backgroundColor": ["#c41e3a", "#e53e3e", "#fc8181", "#feb2b2", "#fed7d7", "#fff5f5"],
+              "borderWidth": 0
+            }
+          ]
+        },
+        "options": {
+          "responsive": true,
+          "plugins": {
+            "legend": {
+              "position": "right"
+            }
+          }
+        }
+      }
+    }
+  }
+}

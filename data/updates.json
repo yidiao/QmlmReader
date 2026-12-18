@@ -1,38 +1,262 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "首页一屏改版：桌面端零滚动",
+    "tag": "重要",
+    "desc": "首页改成桌面端一屏放完：16:9 主视觉 + 今日语录/五星必读标签面板 + 5 张入口卡 + 34px 更新日志条，分区速览与史事/日志移入两侧抽屉；1440×900 从 5.97 屏压到 1 屏。",
+    "detailId": "home-one-screen",
+    "detail": "<h3>布局</h3><ul><li>1440×900 下页面高度 <strong>5369px（5.97 屏）→ 900px（1 屏）</strong>；1280 / 1366 / 1440 / 1920 四档实测均为 1.00 屏，手机保持纵向流式</li><li>主视觉高度由宽度反推，严格 16:9，不裁切标题与红条</li><li>今日语录与五星必读收进同一块标签面板；5 张内容入口卡；更新日志压成 34px 折叠条</li><li>左抽屉 = 12 项分区速览；右抽屉 = 今日史事 / 更新日志；默认收起、同时只开一个、关闭归还焦点</li></ul><h3>交互</h3><ul><li>整卡点击（stretched link），卡片与子项命中都可达</li><li>开屏动画时长与脚本同源，修掉「空白 3.4 秒」；实测 209ms 出图</li></ul><h3>入口</h3><p><a href=\"../index.html\">回到首页</a></p>",
+    "commits": [
+      "db52897"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "工具集资料包：书单 166 种与红歌 235 首",
+    "tag": "新增",
+    "desc": "工具集补上完整阅读与音乐资料：中文书单 86 种 + 国外马克思主义研究 80 种共 166 种，红歌采集清单 235 首（含本地归档方案与来源地图），并新增「被墙来源」与媒体素材登记。",
+    "detailId": "reading-music-materials",
+    "detail": "<h3>书单</h3><ul><li>中文可直接上手 <strong>86 种</strong> + 国外马克思主义研究 <strong>80 种</strong>，合计 166 种</li><li>国外部分覆盖阿尔都塞学派、西马、英美、苏联东欧、日本、第三世界、文艺与音乐社会学，含中译可得性与三条阅读路线</li><li>版本没把握的一律标「待核」，不编造译本</li></ul><h3>音乐</h3><ul><li>红歌采集清单 <strong>235 首</strong>：A 核心 40 / B 拓展 63 / C 国际 29 / D 样板戏与歌剧 16 / E 泛红歌 87</li><li>含本地归档方案、来源地图与封面规范；音频本地归档不进发布</li><li>媒体素材来源登记与「被墙 / 不可达」清单同时成文</li></ul><h3>入口</h3><p><a href=\"../toolkit/toolkit.html\">工具集 · 书单</a> ｜ <a href=\"../gallery/music.html\">红歌页面</a></p>",
+    "commits": [
+      "db52897"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "死链清零、图表自托管、海报页复活",
+    "tag": "修复",
+    "desc": "全站链接与脚本体检：83 页深度爬取 18 处死链清到 0；导师页图表改站内自托管，标签切换不再报错；苏联海报页因脚本语法错误整页空白，修复后 201 张海报全部可加载。",
+    "detailId": "dead-links-chart-poster",
+    "detail": "<h3>链接</h3><ul><li>83 页深度爬取，<strong>死链 18 → 0</strong></li><li>工具集 3 条少一层路径、文艺两页返回链接跳出站点根、三篇文章 13 条联结卡改指真实正文</li><li>列宁页 8 条「阅读全文」死链改指站内正文</li></ul><h3>脚本与图表</h3><ul><li>Chart.js 4.6.3 改为站内自托管（34 页受影响），CDN 不通时导师页三张图不再空白</li><li>导师页标签切换的 TypeError 修复；窄屏双列被压成 153px 的 <code>!important</code> 冲突修复</li></ul><h3>苏联海报页</h3><ul><li>脚本把 <code>//</code> 当行注释导致 SyntaxError，<strong>201 张海报 / 11 个分类全部渲染不出来</strong></li><li>按磁盘文件名规范化后图片 100% 可加载，页面恢复</li><li>复核 2671 个内联脚本，0 语法错误</li></ul>",
+    "commits": [
+      "a244b27",
+      "b7e3ed1"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "日历整库过审：805 条净得 624",
+    "tag": "修复",
+    "desc": "历史日历做了一次整库审校：805 条逐条核源，删掉 249 条查不到的、修正 56 条、补写 68 条，再给仍空白的日子补 45 条；条目变少，但每条都能追到原文。",
+    "detailId": "calendar-audit-624",
+    "detail": "<h3>结果</h3><ul><li>原 805 条整库逐条核源：<strong>删 249 条、修正 56 条、补写 68 条，净得 624 条</strong></li><li>再为整合后仍空白的日子按日补 45 条（各国共产党成立、共产国际会议、中国革命史节点）</li></ul><h3>清掉什么</h3><ul><li>「××战役继续」式填充条目、同一模板套出来的《关于××的指示》</li><li>查不到原文出处的转抄条目</li></ul><p>条目变少，但每条都能追到原文；清理留痕保留在 <code>_work/calendar-integration/</code>。</p><h3>入口</h3><p><a href=\"../international/international-calendar.html\">国际共运日历</a></p>",
+    "commits": [
+      "db52897"
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "title": "页面翻新：清掉占位与死链",
+    "tag": "修复",
+    "desc": "正名目录去掉 16 处「占位符」标题、16 处死链改为「筹备中」；文艺与国际共运的写死计数改为真实值；宣传画页 95 张一直打不开的图修好，老照片页图片路径补一级；日历补上 2000 年后的第 9 个时代段。",
+    "detailId": "page-refresh-p0",
+    "detail": "<h3>正名</h3><ul><li>16 处标题去掉「占位符」前缀；16 处 <code>href=&quot;#&quot;</code> 死链改为不可点的「筹备中」徽标；错字订正</li></ul><h3>计数与图片</h3><ul><li>文艺语录入口「33 条」→「444 条 / 33 章」</li><li>国际共运门户计数 641 / 44 / 12 / 24 → <strong>822 / 76 / 24 / 48</strong></li><li>宣传画页 660 张里 <strong>95 张文件名与磁盘不一致、一直打不开</strong>：改由扫盘清单生成，总数与年代跨度（实际 1951—1988）运行时计算，页面 38.9KB → 18.6KB</li><li>老照片页图片基路径少一级（图必 404）已修</li></ul><h3>日历</h3><ul><li>补第 9 个时代段「新世纪与当代 2000—2026」，2000 年后 121 条不再被筛掉</li></ul><h3>资料层</h3><ul><li>资料知识层 6 份文档（来源总账 / 可达性 / 国际 / 人物 / 文艺 / 登记）成文，253 个证据文件入库</li></ul>",
+    "commits": [
+      "0697773"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": "国际共运图房重制",
+    "tag": "重要",
+    "desc": "国际共运门户改成一间「图房」：真实世界地图铺满视口、六个时代的时间轴、四张站牌各自抽屉、图志资料库与 7 站导览，图志数据扩到 48 个截面、76 个事件、24 份组织资料。",
+    "detailId": "international-atlas-room",
+    "detail": "<h3>地图</h3><ul><li>真实世界地图铺满视口（212 国几何数据，d3-geo 自托管），不再是长页面</li><li>主从时间轴：6 个时代 + 截面行，可以钉住或收起</li><li>四张站牌——日历 / 专栏 / 时事 / 纪念，各自抽屉；图志资料库宽抽屉；7 站导览巡航</li></ul><h3>数据</h3><ul><li>图志扩到 <strong>48 个地图截面、76 个事件、24 份组织资料、33 个国家、107 条顶层来源</strong></li><li>纪念与时事改为数据驱动（<code>memorials.json</code>、<code>news.json</code>），不再写死在 HTML</li><li>同轮修掉 12 类交互问题：左面板空壳、点国土被自关、暗色浅底浅字、封面闪现、站牌重叠等</li></ul><h3>入口</h3><p><a href=\"../international/international.html\">国际共运</a></p>",
+    "commits": [
+      "4567a83"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "title": "马列体生成器大版本：五导师与溯源",
+    "tag": "重要",
+    "desc": "五位导师共用一套 Prompt 事实源，新增 8 档语气、146 段片段学习要点、「去读原文」溯源、179 条议题抽屉与长文切页；修掉「服务端主路径从未跑通、标题永远显示斯大林」的旧问题。",
+    "detailId": "marxist-five-mentors",
+    "detail": "<h3>生成</h3><ul><li>五位导师共用一套 Prompt 事实源；146/146 条原文片段带学习要点，78 篇论敌库</li><li><strong>8 档语气</strong>：自动 / 冷静 / 驳斥 / 讽刺 / 激昂 / 悲悯 / 思辨 / 书信</li><li>长文：≥800 字触发护栏、动态 <code>max_tokens</code>、第二遍精修，每页 ≤700 字切页并可合并全文</li></ul><h3>资料与溯源</h3><ul><li>议题抽屉 <strong>179 条</strong>（共产主义一百问 100 + 青马题库 79），可搜索、筛选、随机</li><li>匹配到的文章与片段可以「去读原文」直达站内正文</li><li>输入上限从 2000 字放宽到 6000 字</li></ul><h3>服务端</h3><ul><li>服务端与客户端共用同一份 Prompt 生成文件，不再两套漂移</li><li>本地调试服务 <code>_tools/local_server.cjs</code> 同时托管静态站与 <code>/api/translate</code></li><li>补记：2026-08-10 记录的 Vercel 线上代理实际未启用，当前以本地或自建代理为准</li></ul><h3>入口</h3><p><a href=\"../experimental/marxist-style.html\">马列体生成器</a></p>",
+    "commits": [
+      "fd7995f"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "暗色跳页不再白闪",
+    "tag": "修复",
+    "desc": "暗色用户跳页不再先闪一帧白日样式；七门户大标题启用模块色，661 处行内样式收成类，导师与正名页补上缺失的暗色样式；全站 1347 页注入 CSP 与 referrer 安全头。",
+    "detailId": "dark-first-frame",
+    "detail": "<h3>主题</h3><ul><li>暗色用户跳页不再先闪一帧白日样式：首帧前预挂主题类，1345 页以上全量注入</li><li>主题选择器从 <code>body.dark-mode</code> 迁移到 <code>.dark-mode body</code>（765 处）</li><li>七门户大标题启用模块强调色</li></ul><h3>样式</h3><ul><li>行内样式转类 661 处；导师五页抽公共样式（约 −2652 行），正名十页抽公共样式（约 −1412 行）</li><li>补上 <code>gorky-lenin</code> 缺失的暗色引用块样式</li></ul><h3>安全</h3><ul><li>全站 1347/1347 页注入 <code>referrer</code> 与 CSP 元信息</li></ul>",
+    "commits": [
+      "a3c2c96",
+      "7653af8",
+      "f78722c"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "全站图标上线，正名正文数据化",
+    "tag": "优化",
+    "desc": "全站 1345 页补上 favicon 站点图标；正名十篇正文从 HTML 内联改为数据文件渲染，版式更统一；日历扩到 641 条。",
+    "detailId": "site-icon-rectify",
+    "detail": "<h3>图标</h3><ul><li>全站 1345 页补上站点图标（<code>favicon.ico</code> / <code>favicon.svg</code>），浏览器标签页与收藏夹不再显示默认空白页图标</li></ul><h3>正名</h3><ul><li>正名十篇正文从 HTML 内联改为数据文件渲染：真源 <code>data/rectify-txt/</code> 经生成器产出 <code>data/rectify-json/</code>，页面由 <code>js/rectify-json.js</code> 读取</li><li>访客侧变化：正名文章版式更统一，后续改正文不必再动十个页面</li></ul><h3>日历</h3><ul><li>日历扩到 641 条（12-03 整库过审后净得 624 条，见 2026-12-03 那条）</li></ul><h3>入口</h3><p><a href=\"../rectify/rectify.html\">正名</a> ｜ <a href=\"../international/international-calendar.html\">国际共运日历</a></p>",
+    "commits": [
+      "2eaaa32"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "title": "斯大林星图：关系探索",
+    "tag": "优化",
+    "desc": "斯大林星图关系页升级：46 个实体、6 个场域门户，新增可搜索的实体抽屉选择器与关系探索，可对照两位实体、查看关系路径与共同关系。",
+    "detailId": "stalin-starmap-relations",
+    "detail": "<h3>关系页</h3><ul><li>46 个实体、6 个场域门户（新增「组织治理」「理论继承」两个入口）</li><li><strong>实体抽屉选择器</strong>：可搜索、按类型分组，抽屉叠抽屉，选中后展开关系</li><li><strong>关系探索</strong>：对照两位实体、查看关系路径、共同关系</li><li>关系边区分确认 / 存疑，争议关系单独标色</li></ul><h3>入口</h3><p><a href=\"../masters/stalin/relations.html\">斯大林星图</a></p>",
+    "commits": [
+      "bad7950"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "title": "苏联笑话档案馆与趣闻独立页",
+    "tag": "新增",
+    "desc": "苏联笑话工程整体迁入站内，成为独立档案馆：672 则笑话、60 条精注、20 条术语、12 类诊断可按主题与年代筛选；原「趣闻」5 张卡片拆成独立页。",
+    "detailId": "soviet-jokes-archive",
+    "detail": "<h3>档案馆</h3><ul><li><strong>672 则笑话、60 条精注、20 条术语、12 类诊断</strong></li><li>可按主题 / 年代 / 可信度筛选，独立视觉页，不加载全站外壳</li><li>原「趣闻」5 张卡片拆成独立页，文艺首页改为「笑话与趣闻」双入口</li></ul><h3>入口</h3><p><a href=\"../gallery/soviet-jokes/index.html\">苏联笑话档案馆</a> ｜ <a href=\"../gallery/anecdotes.html\">趣闻</a></p>",
+    "commits": [
+      "f26dc40"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "title": "理论拼图改门户，展览接入",
+    "tag": "新增",
+    "desc": "理论拼图拆成「门户 + 理论图谱」两层：图谱页独立承载 63 条文献、六大泳道与缩放弹卡，修掉整页 100vh 溢出；同日接入「资本主义与社会主义展览」沉浸页。",
+    "detailId": "puzzle-hub-exhibit",
+    "detail": "<h3>拼图</h3><ul><li>入口拆成「门户 + 理论图谱」两层，图谱迁到独立页：<strong>63 条文献、六大泳道</strong>，支持弹卡、筛选、平移缩放</li><li>修掉整页 100vh 溢出：收起导航时图谱不再被顶出视口</li></ul><h3>展览</h3><ul><li>「资本主义与社会主义展览」独立沉浸页：总图 <strong>68 个主干节点、1043 个档案节点、2789 条关系、1031 条来源</strong></li><li>五个页签（概览 / 深读 / 关系 / 来源 / 策展说明），封面只在首次访问出现</li></ul><h3>入口</h3><p><a href=\"../puzzle/puzzle.html\">理论拼图</a> ｜ <a href=\"../puzzle/theory-map.html\">理论图谱</a> ｜ <a href=\"../puzzle/capital-socialism/index.html\">展览</a></p>",
+    "commits": [
+      "56614a2",
+      "4bd52a9"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "title": "经典文库扩至 1288 篇",
+    "tag": "重要",
+    "desc": "经典文库扩容到 1288 篇正文（其中 1258 篇原典正文）、1287 条目录；同批完成页面模块化与样式/数据分层，站点从手写页升级为数据驱动。",
+    "detailId": "articles-corpus-restructure",
+    "detail": "<h3>文库</h3><ul><li><strong>1288 篇正文页、1287 条目录</strong>，其中 30 篇带精读</li><li>1258 篇原典正文导入 <code>html/articles/imported/</code>，按导师分目录</li><li>合集、收藏与阅读历史同批接入文章库</li></ul><h3>结构</h3><ul><li>页面收进 <code>html/&lt;模块&gt;/</code>，样式按模块拆到 <code>css/&lt;模块&gt;/</code>，数据分三层（目录 / 正文 / 精读）</li><li>根目录的一次性脚本归档到 <code>_tools/</code>，公共样式抽出颜色、主题、模块、分类四层令牌</li><li>访客侧变化：书签式直达链接更规整，暗色与分类配色统一，后续加页面不必再复制粘贴整套样式</li></ul><h3>入口</h3><p><a href=\"../articles/articles.html\">经典文章库</a></p>",
+    "commits": [
+      "f13f9ab",
+      "3969102",
+      "ce7a323",
+      "6dc6f76",
+      "17ca877",
+      "891075a",
+      "f9e288c",
+      "39188da",
+      "f3f424a"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "title": "导航可收起为悬浮球",
+    "tag": "新增",
+    "desc": "导航栏可收起成一枚可拖拽的悬浮球：记住位置、跨页与跨标签同步，收起/展开有动画；星图页在收起态自动铺满画布，拖拽时光标冻结的 bug 一并修掉。",
+    "detailId": "nav-collapse-ball",
+    "detail": "<h3>怎么用</h3><ul><li>导航栏可收起成一枚<strong>悬浮球</strong>，位置会被记住，跨页面、跨标签页同步</li><li>收起/展开有弹出与离场动画；拖拽悬浮球时自定义光标不再冻结</li><li>星图页在收起态自动铺满画布</li></ul><h3>同时修掉</h3><ul><li>模板断链、文章页死脚本与死 canvas</li><li>导师五页、正名十页、12 个大页面的内联样式下沉为模块样式，视觉零改动；顺带补上 <code>gorky-lenin</code> 缺失的暗色引用块样式</li></ul>",
+    "commits": [
+      "4442952",
+      "dc2ec29",
+      "bb6ce20",
+      "369ebf2",
+      "6ae9e49",
+      "f9a3a02"
+    ]
+  },
+  {
+    "date": "2026-09-02",
+    "title": "毛主席语录 33 章 444 条",
+    "tag": "新增",
+    "desc": "语录库补齐分章全量：33 章 444 条按章编排、可检索；文艺首页的条目计数改由数据计算，不再手写「33 条」。",
+    "detailId": "quotes-444",
+    "detail": "<h3>规模</h3><ul><li><strong>33 章 444 条</strong>，按章编排、可检索</li><li>文艺首页的条目计数改由数据计算，不再手写「33 条」</li></ul><h3>入口</h3><p><a href=\"../gallery/quotes.html\">毛泽东语录</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
+  },
+  {
+    "date": "2026-08-27",
+    "title": "诗词全编 105 条上线",
+    "tag": "新增",
+    "desc": "诗词页补齐全量文本：100 首诗词 + 5 篇概论共 105 条入库，按体裁标签切换、支持站内检索，与语录、文章共用同一套数据管线。",
+    "detailId": "poetry-full",
+    "detail": "<h3>规模</h3><ul><li>100 首诗词 + 5 篇概论，共 <strong>105 条</strong></li><li>按体裁标签切换，支持站内关键词检索</li><li>与语录、文章共用同一套数据管线，不再手写页面文本</li></ul><h3>入口</h3><p><a href=\"../gallery/poetry.html\">毛泽东诗词</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
+  },
+  {
+    "date": "2026-08-20",
+    "title": "武器库五工具成形",
+    "tag": "新增",
+    "desc": "实验性工具从单一的马列体生成器扩成五个独立工具页：马列体生成器、青马的奇妙冒险、小册子、赛博样板戏、万物皆可红；武器库总览页成为统一入口，其中后三件仍在开发中。",
+    "detailId": "tools-arsenal",
+    "detail": "<h3>五个工具</h3><ul><li><strong>马列体生成器</strong>：日常文本转换成五位导师的行文风格，多时期切换、AI 润色、微信风问答聊天</li><li><strong>青马的奇妙冒险</strong>：文字选项游戏，15 类敌人、50 道论战、三属性养成</li><li><strong>小册子</strong>：网页编辑 PDF 工具，内容与皮肤分离，同一份内容换肤即换脸（开发中）</li><li><strong>赛博样板戏</strong>：剧本 + Prompt，&quot;当年十年磨一戏，今天一人一戏&quot;（开发中）</li><li><strong>万物皆可红</strong>：一键相机式的&quot;劳动者显形&quot;（开发中）</li></ul><h3>入口</h3><p><a href=\"../experimental/experimental.html\">进入武器库</a></p><p>其中后三件仍在开发中，页面上的「开发中」是真实状态，不是占位。</p>",
+    "commits": [
+      "f13f9ab"
+    ]
+  },
+  {
     "date": "2026-08-10",
     "title": "视觉交互全面升级",
     "tag": "重要",
     "desc": "全站导航栏统一规范（移除 emoji，文字颜色统一）；新增「武器库」板块，马列体生成器迁入并设为首页入口；全局面包屑自动生成；全局卡片滚动入场错峰动画；暗色模式平滑过渡；导航链接下划线滑入；输入框聚焦发光环；按钮按压反馈；多处按钮/标签对比度修复；汉堡菜单 z-index 修复；导师页导航路径修复",
-    "detailId": "visual-upgrade"
+    "detailId": "visual-upgrade",
+    "detail": "<h3>这一轮改了什么</h3><ul><li>全站导航栏统一规范：移除 emoji、文字颜色统一</li><li>新增「武器库」板块，马列体生成器迁入并设为首页入口</li><li>全局面包屑自动生成</li><li>卡片滚动入场错峰动画、暗色模式平滑过渡、导航链接下划线滑入、输入框聚焦发光环、按钮按压反馈</li><li>修掉多处按钮 / 标签对比度、汉堡菜单 z-index、导师页导航路径</li></ul><h3>入口</h3><p><a href=\"../index.html\">回到首页</a> ｜ <a href=\"../experimental/experimental.html\">武器库</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
   },
   {
     "date": "2026-08-10",
     "title": "马列体生成器 Vercel 后端部署",
     "tag": "重要",
     "desc": "Vercel Serverless Function 上线，DeepSeek API 代理层完成部署。前端默认走 Vercel 后端调用，无需用户自行配置 API Key。分享卡片接力渲染、二维码支持、微信风问答聊天区升级（年代代入 + 口语质感）",
-    "detailId": "vercel-deploy"
+    "detailId": "vercel-deploy",
+    "detail": "<h3>当时记下的内容</h3><ul><li>Vercel Serverless Function 上线，DeepSeek API 代理层完成部署；前端默认走 Vercel 后端调用，无需用户自行配置 API Key</li><li>分享卡片接力渲染、二维码支持</li><li>微信风问答聊天区升级：年代代入 + 口语质感</li></ul><h3>补记（2026-11-14）</h3><p>上面这条是当时的开发记录。该线上代理后来没有实际启用，<code>/api/translate</code> 目前没有线上入口；现在以本地 <code>_tools/local_server.cjs</code> 或自建部署为准，页面在没有 Key 时会回退到「个人 API Key 直连」。</p><h3>入口</h3><p><a href=\"../experimental/marxist-style.html\">马列体生成器</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
   },
   {
     "date": "2026-08-08",
     "title": "列宁 / 毛泽东 Mentor 模块上线",
     "tag": "新增",
     "desc": "基于原文精读重写 Prompt：毛泽东 13 篇（三时期 + 30 段原文注入池）、列宁 16 篇（六组认知操作注入）。新增 Casual 分类器、输入类型→风格强度分级、片段匹配替代随机。文章数据库扩至 31+22 篇",
-    "detailId": "mao-lenin"
+    "detailId": "mao-lenin",
+    "detail": "<h3>两个导师模块</h3><ul><li><strong>毛泽东</strong>：13 篇原文精读（三时期），30 段原文注入池</li><li><strong>列宁</strong>：16 篇原文精读（六组认知操作注入）</li><li>新增 Casual 分类器、输入类型 → 风格强度分级、片段匹配替代随机抽取</li><li>文章数据库扩至 31 + 22 篇</li></ul><h3>入口</h3><p><a href=\"../experimental/marxist-style.html\">马列体生成器</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
   },
   {
     "date": "2026-08-01",
     "title": "斯大林 Mentor 模块 + 架构重构",
     "tag": "新增",
     "desc": "规则引擎移除，AI 直连为唯一生成路径。斯大林四时期 Prompt——基于 7 篇核心文章 562 条书签的结构化句式分析（92 处逻辑收网、169 处自问自答链）。30 段原文注入池 + 文章数据库（13 篇入库）",
-    "detailId": "stalin"
+    "detailId": "stalin",
+    "detail": "<h3>斯大林模块</h3><ul><li>规则引擎移除，AI 直连成为唯一生成路径</li><li>斯大林四时期 Prompt：基于 7 篇核心文章 562 条书签的结构化句式分析（92 处逻辑收网、169 处自问自答链）</li><li>30 段原文注入池 + 13 篇文章入库</li></ul><h3>入口</h3><p><a href=\"../experimental/marxist-style.html\">马列体生成器</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
   },
   {
     "date": "2026-07-25",
     "title": "全站 29 篇经典文章规范化",
     "tag": "优化",
     "desc": "统一文章 HTML 结构、CSS 迁移至 articles-detail.css、合集面包屑 + 上/下一章导航、类别三维度复选框筛选、长文侧边章节导航跳转",
-    "detailId": "articles-normalize"
+    "detailId": "articles-normalize",
+    "detail": "<h3>29 篇经典文章规范化</h3><ul><li>统一文章 HTML 结构</li><li>CSS 迁移至 <code>articles-detail.css</code></li><li>合集面包屑 + 上 / 下一章导航</li><li>类别三维度复选框筛选</li><li>长文侧边章节导航跳转</li></ul><p>当时的「29 篇」是那一轮的口径；文章库后来扩到 1288 篇正文（见 2026-10-31 那条）。</p><h3>入口</h3><p><a href=\"../articles/articles.html\">经典文章库</a></p>",
+    "commits": [
+      "f13f9ab"
+    ]
   },
   {
     "date": "2026-05-25",

@@ -21,7 +21,6 @@
     <link rel="stylesheet" href="../../../css/style.css">
     <link rel="stylesheet" href="../../../css/masters/masters-common.css">
     <link rel="stylesheet" href="../../../css/masters/mentor-inline.css">
-    <script src="../../../js/vendor/chart-4.6.3.min.js"></script>
     
 </head>
 <body data-master="engels">
@@ -323,14 +322,8 @@
                     <div class="chart-container">
                         <h3>五大导师综合能力对比（无高低之分，仅能力侧重，彼此为继承发扬关系）</h3>
                         <p class="chart-desc">统一10项维度，横向比较恩格斯与其他四位导师各自的能力侧重当前页突出显示：恩格斯</p>
-                        <canvas id="engelsRadar" class="en-i37"></canvas>
-                        <div class="radar-legend">
-                            <div class="radar-legend-item"><div class="radar-legend-dot en-i38"></div><span>马克思（深红）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot en-i39"></div><span>恩格斯（青灰）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot en-i40"></div><span>列宁（金黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot en-i41"></div><span>斯大林（棕黄）</span></div>
-                            <div class="radar-legend-item"><div class="radar-legend-dot en-i42"></div><span>毛泽东（鲜红）</span></div>
-                        </div>
+                        <canvas id="" class="en-i37" data-mentor-radar></canvas>
+                        <div class="radar-legend" aria-label="雷达图图例"></div>
                     </div>
 
                     <!-- 人生历程折线图 -->
@@ -383,183 +376,7 @@
 
     <script src="../../../js/site-data.js"></script>
     <script src="../../../js/main.js"></script>
-    <script>
-        // Tab切换
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.dataset.tab;
-                
-                // 切换按钮状态
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-                
-                // 切换内容
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-                document.querySelector(`.tab-content[data-tab="${tabId}"]`).classList.add('active');
-                
-                // 初始化图表
-                if (tabId === 'visual') {
-                    requestAnimationFrame(function() { requestAnimationFrame(function() { initCharts(); }); });
-                }
-            });
-        });
-
-        // 图表初始化
-        let chartsInited = false;
-        function initCharts() {
-            if (chartsInited) return;
-            chartsInited = true;
-
-            // 雷达图：五导师综合能力对比
-            const radarCtx = document.getElementById('engelsRadar');
-            if (radarCtx) {
-                const labels = ['理论深度','组织纪律','学术广度','创新性','战略眼光','领导才能','文笔表达','执行力','群众动员','政治智慧'];
-                const radarChart = new Chart(radarCtx.getContext('2d'), {
-                    type: 'radar',
-                    data: {
-                        labels: labels,
-                        datasets: [
-                            {
-                                label: '马克思',
-                                data: [10, 7, 10, 10, 8, 7, 9, 6, 6, 9],
-                                borderColor: '#8b0000',
-                                backgroundColor: 'rgba(139,0,0,0.05)',
-                                pointBackgroundColor: '#8b0000',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '恩格斯',
-                                data: [9, 9, 10, 8, 7, 8, 9, 7, 6, 8],
-                                borderColor: '#4a5568',
-                                backgroundColor: 'rgba(74,85,104,0.10)',
-                                pointBackgroundColor: '#4a5568',
-                                borderWidth: 2.5,
-                                pointRadius: 4,
-                                hidden: false,
-                            },
-                            {
-                                label: '列宁',
-                                data: [9, 9, 8, 10, 10, 10, 8, 9, 9, 10],
-                                borderColor: '#d4a017',
-                                backgroundColor: 'rgba(212,160,23,0.05)',
-                                pointBackgroundColor: '#d4a017',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '斯大林',
-                                data: [7, 10, 6, 6, 9, 10, 6, 10, 8, 9],
-                                borderColor: '#744210',
-                                backgroundColor: 'rgba(116,66,16,0.05)',
-                                pointBackgroundColor: '#744210',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            },
-                            {
-                                label: '毛泽东',
-                                data: [9, 8, 8, 10, 10, 10, 9, 9, 10, 10],
-                                borderColor: '#e8192c',
-                                backgroundColor: 'rgba(232,25,44,0.05)',
-                                pointBackgroundColor: '#e8192c',
-                                borderWidth: 1.5,
-                                pointRadius: 3,
-                                hidden: true,
-                            }
-                        ]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            r: {
-                                min: 0, max: 10,
-                                ticks: { stepSize: 2, font: { size: 10 } },
-                                pointLabels: { font: { size: 12 } }
-                            }
-                        },
-                        plugins: {
-                            legend: { display: false }
-                        }
-                    }
-                });
-
-                // 图例点击切换显示/隐藏
-                document.querySelectorAll('#engelsRadar ~ .radar-legend .radar-legend-item').forEach((item, i) => {
-                    // 根据初始 hidden 状态设置图例样式
-                    const ds = radarChart.data.datasets[i];
-                    if (ds.hidden) {
-                        item.classList.add('hidden-dataset');
-                    }
-                    item.addEventListener('click', () => {
-                        ds.hidden = !ds.hidden;
-                        item.classList.toggle('hidden-dataset', !!ds.hidden);
-                        radarChart.update();
-                    });
-                });
-            }
-
-            // 人生历程折线图
-            const lifeCtx = document.getElementById('engelsLifeChart');
-            if (lifeCtx) {
-                new Chart(lifeCtx.getContext('2d'), {
-                    type: 'line',
-                    data: {
-                        labels: ['1820-1840', '1840-1850', '1850-1860', '1860-1870', '1870-1880', '1880-1895'],
-                        datasets: [{
-                            label: '理论贡献强度',
-                            data: [3, 9, 5, 6, 8, 9],
-                            borderColor: '#4a5568',
-                            backgroundColor: 'rgba(74, 85, 104, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }, {
-                            label: '革命活动强度',
-                            data: [2, 8, 4, 5, 7, 8],
-                            borderColor: '#718096',
-                            backgroundColor: 'rgba(113, 128, 150, 0.1)',
-                            tension: 0.4,
-                            fill: true
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        scales: {
-                            y: { min: 0, max: 10 }
-                        }
-                    }
-                });
-            }
-
-            // 著作领域饼图
-            const worksCtx = document.getElementById('engelsWorksChart');
-            if (worksCtx) {
-                new Chart(worksCtx.getContext('2d'), {
-                    type: 'doughnut',
-                    data: {
-                        labels: ['哲学', '政治经济学', '科学社会主义', '军事理论', '自然科学'],
-                        datasets: [{
-                            data: [35, 25, 20, 12, 8],
-                            backgroundColor: ['#4a5568', '#718096', '#a0aec0', '#cbd5e0', '#e2e8f0']
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        plugins: {
-                            legend: { position: 'bottom' }
-                        }
-                    }
-                });
-            }
-        }
-
-
-
-        // 页面加载时恢复黑夜模式设置
-        
-</script>
+    <script src="../../../js/mentor/profile-charts.js"></script>
 
 <script src="../../../js/darkmode.js"></script>
 <script src="../../../js/cursor.js"></script>

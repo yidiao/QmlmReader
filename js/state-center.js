@@ -5,7 +5,7 @@
     var LEGACY_PREFERENCES_KEY = 'qmlm:preferences:v1';
     var LEGACY_DARK_MODE_KEY = 'darkMode';
 
-    // ui 域中需要跨会话持久化的键白名单；其余 ui 键（navOpen、collectionModal 等）仍为运行态
+    // ui 域中需要跨会话持久化的键白名单；其余 ui 键（navOpen 等）仍为运行态
     var UI_PERSIST_KEYS = ['navCollapsed', 'navBallPos'];
 
     function clone(value) {

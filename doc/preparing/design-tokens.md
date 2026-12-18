@@ -163,7 +163,7 @@ css/category-theme.css   作用域层：[data-category] 六大文章分类（★
 
 ## 11. 禁令清单（速查）
 
-1. **禁手改生成物**：`js/site-data.js`、`data/rectify-json/`（改源后跑 `python _tools/build_data.py --write`）。
+1. 正名正文从 `data/rectify-txt/` 生成 `data/rectify-json/`。目录文件和校验命令见 [数据源](../data/README.md)。
 2. **禁新增页面内联 `<style>` 和 `style=""` 属性**；存量只减不增（PLAN C1/C2）。
 3. **禁新 CSS 写裸 hex/rgba**（§1.3）；**禁新散值 z-index / 断点 / 字体栈**（§3/§5/§6）。
 4. **禁在页面硬编码导航**：`site-header`、菜单项、暗色按钮——只放 `#nav-placeholder`。

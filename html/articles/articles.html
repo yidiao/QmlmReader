@@ -12,6 +12,7 @@
         })();
     </script>
     <title>经典著作 | 青年马列毛主义驿站</title>
+    <meta name="description" content="经典著作档案馆：30 篇正式译稿，五位导师，六类议题，写作年代自 1843 至 1957。按编年编目，可按评级、导师与议题逐层检索。">
 <!-- security-meta v1 (_tools/add_security_meta.py) -->
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
@@ -19,83 +20,187 @@
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="shortcut icon" href="../../favicon.ico">
     <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/articles-index.css">
     <link rel="stylesheet" href="../../css/category-theme.css">
-
+    <link rel="stylesheet" href="../../css/articles-archive.css">
 </head>
 <body data-module="articles" data-page-type="articles" data-source="../../data/articles.json" data-view-mode="grid">
+    <!-- skip-link 放在全站导航之前：否则 main.js 注入的 16 个导航项会排在它前面 -->
+    <a class="skip-link" href="#archive">跳到档案索引</a>
     <div id="nav-placeholder"></div>
 
     <main class="articles-page">
-        <div class="articles-shell">
-            <section class="page-hero">
-                <h1 class="module-title">经典著作</h1>
-                <p>革命导师的思想结晶 · 马克思主义的理论宝库</p>
-                <div class="hero-stats" id="heroStats">
-                    <span class="hero-stat">加载中…</span>
+        <!-- ============================ 首屏 ============================ -->
+        <section class="arc-hero" aria-labelledby="arc-hero-title">
+            <div class="arc-hero-grid" aria-hidden="true"></div>
+            <div class="arc-hero-inner">
+                <div class="arc-hero-copy">
+                    <p class="kicker"><span class="kicker-rule"></span>档案 02 / 经典著作</p>
+                    <h1 id="arc-hero-title">革命导师的<br><em>思想结晶</em></h1>
+                    <p class="lede">
+                        收录 <b data-stat="articles">30</b> 篇正式译稿，<b data-stat="authors">5</b> 位导师，<b data-stat="categories">6</b> 类议题，写作年代自 <b data-stat="era">1843—1957</b>。
+                        依编年编目，可按评级、导师、议题与年代逐层收窄；每一条都通向全文。
+                    </p>
+                    <div class="arc-hero-actions">
+                        <a class="btn btn-primary" href="#archive">
+                            开始检索
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="#collections">主题合集</a>
+                        <button type="button" class="btn btn-ghost" data-random-article>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7M21 16v5h-5M14 14l7 7M3 8V3h5M10 10L3 3"/></svg>
+                            随机一篇
+                        </button>
+                    </div>
                 </div>
-            </section>
 
-            <section class="section-box" id="collectionsSection">
-                <div class="section-head">
-                    <h2>主题合集</h2>
-                    <div class="section-count" id="collectionCount">加载中…</div>
-                </div>
-                <div class="collections-grid" id="collectionsGrid"></div>
-            </section>
+                <aside class="arc-hero-side" aria-label="馆藏概览">
+                    <div class="stamp" aria-hidden="true"><span>公开</span><span>阅览</span></div>
+                    <dl class="stats" id="heroStats">
+                        <div><dt>篇目</dt><dd data-stat="articles">30</dd></div>
+                        <div><dt>导师</dt><dd data-stat="authors">5</dd></div>
+                        <div><dt>议题</dt><dd data-stat="categories">6</dd></div>
+                        <div><dt>年代跨度</dt><dd><span data-stat="span">114</span><i class="stat-unit">年</i></dd></div>
+                    </dl>
+                    <p class="arc-hero-note">条目依《马克思恩格斯选集》《列宁选集》《毛泽东选集》等版本编排；关键词与题解为编者所加，引用请回到原文。</p>
+                </aside>
+            </div>
+        </section>
 
-            <section class="section-box">
-                <div class="section-head">
-                    <h2>筛选</h2>
-                    <div class="section-count" id="articleCount">加载中…</div>
+        <!-- ============================ 主题合集 ============================ -->
+        <section class="arc-section arc-collections" id="collections" aria-labelledby="arc-coll-title">
+            <div class="arc-section-head">
+                <div class="arc-head-copy">
+                    <p class="kicker"><span class="kicker-rule"></span>Collections</p>
+                    <h2 id="arc-coll-title">主题合集</h2>
+                    <p class="arc-sub">九组选集与专题，每组给出录入进度。翻开一捆，就地查看该组篇目与缺失部分。</p>
                 </div>
-                <div class="filter-bar" id="filterBar">
-                    <input class="filter-input" id="searchInput" type="search" placeholder="搜索标题、作者、分类、关键词…">
-                    <button class="filter-btn active" data-filter="priority" data-value="all">全部</button>
-                    <button class="filter-btn" data-filter="priority" data-value="5">五星</button>
-                    <button class="filter-btn" data-filter="priority" data-value="4">四星</button>
-                    <button class="filter-btn" data-filter="priority" data-value="wip">施工中</button>
+                <div class="arc-head-side">
+                    <span class="arc-count" id="collectionCount">加载中…</span>
                 </div>
-                <div class="filter-bar" id="authorBar" style="margin-top:0.7rem;"></div>
-                <div class="filter-bar" id="categoryBar" style="margin-top:0.7rem;"></div>
-                <div class="filter-bar mode-switch" style="margin-top:0.7rem;">
-                    <button class="filter-btn active" data-view-mode-btn="grid">卡片</button>
-                    <button class="filter-btn" data-view-mode-btn="list">列表</button>
-                </div>
-            </section>
+            </div>
+            <div class="deck-grid" id="collectionsGrid">
+                <div class="arc-loading">正在调取合集清单…</div>
+            </div>
 
-            <section class="section-box">
-                <div class="section-head">
-                    <h2>文章索引</h2>
-                    <div class="section-count" id="resultCount">加载中…</div>
+            <div class="deck-viewer" id="deckViewer" hidden aria-live="polite">
+                <div class="deck-viewer-head">
+                    <div class="deck-viewer-title">
+                        <p class="deck-viewer-kicker" id="deckKicker">合集</p>
+                        <h3 id="deckTitle">—</h3>
+                        <p class="deck-viewer-sub" id="deckSub"></p>
+                    </div>
+                    <div class="deck-viewer-actions">
+                        <button type="button" class="btn btn-ghost btn-sm" id="deckFilter">只看这一组</button>
+                        <button type="button" class="icon-btn" id="deckClose" aria-label="收起合集详情" title="收起">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                        </button>
+                    </div>
                 </div>
-                <div class="article-grid" id="articleGrid">
-                    <div class="empty-state">正在加载文章索引…</div>
+                <p class="deck-viewer-desc" id="deckDesc"></p>
+                <ol class="deck-list" id="deckList"></ol>
+                <p class="deck-viewer-foot" id="deckFoot"></p>
+            </div>
+        </section>
+
+        <!-- ============================ 检索台 + 索引 ============================ -->
+        <div class="arc-archive-zone">
+            <div class="control-deck">
+                <div class="control-bar" id="archive">
+                    <div class="control-inner">
+                        <label class="search-shell" for="searchInput">
+                            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+                            <input id="searchInput" type="search" placeholder="检索标题、导师、议题或关键词……" autocomplete="off" data-search-input>
+                            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+                            <button type="button" class="search-clear" id="searchClear" aria-label="清空关键词" hidden>×</button>
+                        </label>
+                        <div class="control-actions">
+                            <button type="button" class="chip-btn" id="fiveStarBtn" aria-pressed="false" title="只看五★核心篇目">
+                                五★ <span class="chip-btn-count" id="fiveStarCount">25</span>
+                            </button>
+                            <button type="button" class="chip-btn" id="filterToggle" aria-pressed="true" aria-controls="filterShell" title="展开或收起筛选">
+                                筛选
+                                <span class="filter-badge" id="filterBadge" hidden>0</span>
+                            </button>
+                            <button type="button" class="chip-btn" id="sortBtn" title="切换排序方式">
+                                <svg class="sort-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>
+                                <span id="sortLabel">编年 ↑</span>
+                            </button>
+                            <div class="view-toggle" role="group" aria-label="切换展示方式">
+                                <button type="button" class="view-btn is-active" data-view-mode-btn="grid" aria-pressed="true" title="卡片视图">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>
+                                    <span class="sr-only">卡片</span>
+                                </button>
+                                <button type="button" class="view-btn" data-view-mode-btn="list" aria-pressed="false" title="列表视图">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                                    <span class="sr-only">列表</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-shell" id="filterShell">
+                        <div class="filter-inner">
+                            <div class="filter-row" id="priorityRow" role="group" aria-labelledby="priorityLabel">
+                                <span class="filter-label" id="priorityLabel"><i class="filter-dot" data-tone="red" aria-hidden="true"></i>评级</span>
+                                <div class="filter-chips" id="priorityBar"></div>
+                            </div>
+                            <div class="filter-row" id="authorRow" role="group" aria-labelledby="authorLabel">
+                                <span class="filter-label" id="authorLabel"><i class="filter-dot" data-tone="blue" aria-hidden="true"></i>导师</span>
+                                <div class="filter-chips" id="authorBar"></div>
+                            </div>
+                            <div class="filter-row" id="categoryRow" role="group" aria-labelledby="categoryLabel">
+                                <span class="filter-label" id="categoryLabel"><i class="filter-dot" data-tone="gold" aria-hidden="true"></i>议题</span>
+                                <div class="filter-chips" id="categoryBar"></div>
+                            </div>
+                            <div class="filter-row" id="decadeRow" role="group" aria-labelledby="decadeLabel">
+                                <span class="filter-label" id="decadeLabel"><i class="filter-dot" data-tone="green" aria-hidden="true"></i>年代</span>
+                                <div class="filter-chips" id="decadeBar"></div>
+                            </div>
+                            <div class="filter-row" id="collectionRow" role="group" aria-labelledby="collectionLabel" hidden>
+                                <span class="filter-label" id="collectionLabel"><i class="filter-dot" data-tone="plum" aria-hidden="true"></i>合集</span>
+                                <div class="filter-chips" id="collectionBar"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+            </div>
+
+            <section class="arc-archive" aria-labelledby="arc-index-title">
+                <div class="arc-section-head arc-index-head">
+                    <div class="arc-head-copy">
+                        <p class="kicker"><span class="kicker-rule"></span>Archive Index</p>
+                        <h2 id="arc-index-title">文章索引</h2>
+                        <p class="arc-sub">五★为必读核心，四★为延伸阅读。按编年排列并按十年分段，可切换评级序；评级、导师、议题、年代四层筛选与关键词实时生效。</p>
+                    </div>
+                    <div class="arc-head-side">
+                        <span class="arc-count" id="resultCount" aria-live="polite">加载中…</span>
+                        <button type="button" class="link-btn" id="resetBtn" hidden>清除全部筛选</button>
+                    </div>
+                </div>
+
+                <div class="active-filters" id="activeFilters" hidden></div>
+
+                <div class="archive-grid" id="articleGrid">
+                    <div class="arc-loading">正在加载文章索引…</div>
+                </div>
+
+                <div class="arc-empty" id="emptyState" hidden>
+                    <span class="arc-empty-mark" aria-hidden="true">∅</span>
+                    <p class="arc-empty-title">没有匹配的篇目</p>
+                    <p class="arc-empty-hint">换个关键词，或清除当前筛选条件再试。</p>
+                    <button type="button" class="btn btn-ghost btn-sm" id="emptyReset">清除全部筛选</button>
+                </div>
+
+                <p class="arc-end" id="endNote" hidden>— 档案到此为止 —</p>
             </section>
         </div>
     </main>
 
-    <div class="modal-overlay" id="collectionModal" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-header">
-                <div>
-                    <h3 id="modalTitle">合集</h3>
-                    <p id="modalSub"></p>
-                </div>
-                <button class="modal-close" id="modalClose" type="button">×</button>
-            </div>
-            <div class="modal-body">
-                <p id="modalDesc" style="margin-top:0; color:#666;"></p>
-                <div id="modalArticles"></div>
-            </div>
-        </div>
-    </div>
-
     <footer class="site-footer">
         <div class="container">
             <p>青年马列毛主义驿站 | Qmlm Reader</p>
-            <p class="footer-note">学习他 · 成为他 · 然后超越他</p>
+            <p class="footer-note">学习他 · 成为他 · 超越他</p>
+            <p class="footer-meta" data-stat="footer">经典著作档案 · 30 篇 · 1843—1957</p>
         </div>
     </footer>
 
@@ -108,4 +213,3 @@
     <script src="../../js/preferences.js"></script>
 </body>
 </html>
-

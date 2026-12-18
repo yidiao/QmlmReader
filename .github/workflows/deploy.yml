@@ -25,6 +25,8 @@ jobs:
           cp -r images _site/
           cp -r assets _site/
           cp -r data _site/
+          cp downloads/manifest.unified.json _site/downloads/
+          cp -r downloads/posters _site/downloads/
 
       - name: Fix resource paths
         run: |

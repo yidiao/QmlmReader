@@ -287,18 +287,6 @@
     </footer>
 
     <script>
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('darkMode', isDark ? 'true' : 'false');
-            const btn = document.querySelector('.dark-mode-toggle');
-            if (btn) btn.textContent = isDark ? '' : '';
-        }
-        if (localStorage.getItem('darkMode') === 'true') {
-            document.body.classList.add('dark-mode');
-            const btn = document.querySelector('.dark-mode-toggle');
-            if (btn) btn.textContent = '';
-        }
 
         // 体裁标签切换
         const genreTabs = document.querySelectorAll('#genreTabBar .tab-btn');

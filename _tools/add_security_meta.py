@@ -21,11 +21,12 @@ frame-ancestors；Report-Only 无收集端点，违规仅进浏览器控制台�
 downloads/ 为导出产物，不在范围内。
 """
 import os
+from pathlib import Path
 import re
 import sys
 from urllib.parse import urlparse
 
-ROOT = r"D:\AI Pj\myProject\Qmlmreader"
+ROOT = str(Path(__file__).resolve().parents[1])
 SKIP_DIRS = {"data", ".git", "node_modules", "_tools", "doc", "downloads"}
 
 # ---- 策略定稿（2026-11-08 全站扫描）----

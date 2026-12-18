@@ -33,8 +33,8 @@
             </div>
 
             <!-- 右侧悬停导航（五大板块快速跳转） -->
-            <nav class="side-float-nav" id="sideNav">
-                <div class="sfn-toggle" onclick="toggleSideNav()" title="展开导航"> 快速导航</div>
+            <nav class="side-float-nav" id="sideNav" data-section-nav>
+                <button type="button" class="sfn-toggle" aria-expanded="false"> 快速导航</button>
                 <div class="sfn-panel">
                     <a href="#part1"><span class="sfn-num">1</span> 哲学原理</a>
                     <a href="#part2"><span class="sfn-num">2</span> 斗争策略</a>
@@ -42,7 +42,7 @@
                     <a href="#part4"><span class="sfn-num">4</span> 见微知著</a>
                     <a href="#part5"><span class="sfn-num">5</span> 独立思考</a>
                     <div class="sfn-divider"></div>
-                    <a href="#" class="sfn-back-top" onclick="event.preventDefault();window.scrollTo({top:0,behavior:'smooth'});toggleSideNav();"> 返回顶部</a>
+                    <a href="#" class="sfn-back-top" data-close-section-nav onclick="event.preventDefault();window.scrollTo({top:0,behavior:'smooth'});"> 返回顶部</a>
                 </div>
             </nav>
 
@@ -853,28 +853,7 @@
     <script src="../../js/main.js"></script>
     <script>
 
-        // 科普板块标签页切换
-document.querySelectorAll('.science-tab').forEach(tab => {
-    tab.addEventListener('click', function() {
-        document.querySelectorAll('.science-tab').forEach(t => t.classList.remove('active'));
-        this.classList.add('active');
-        document.querySelectorAll('.science-content').forEach(c => c.classList.remove('active'));
-        const tabId = this.dataset.tab;
-        document.getElementById(`tab-${tabId}`).classList.add('active');
-    });
-});
 
-        // ===== 右侧悬停导航 =====
-        function toggleSideNav() {
-            document.getElementById('sideNav').classList.toggle('expanded');
-        }
-        // 点击页面其他区域时自动收起
-        document.addEventListener('click', function(e) {
-            var nav = document.getElementById('sideNav');
-            if (nav && !nav.contains(e.target)) {
-                nav.classList.remove('expanded');
-            }
-        });
 
 
 

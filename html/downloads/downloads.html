@@ -28,6 +28,7 @@
         </section>
 
         <div class="dl-container">
+            <p id="downloadStatus" role="status">正在加载资源目录…</p>
             <div class="dl-stats">
                 <div class="dl-stat"><div class="num" id="countArticles">0</div><div class="lbl">经典著作</div></div>
                 <div class="dl-stat"><div class="num" id="countRectify">0</div><div class="lbl">专题文章</div></div>
@@ -96,10 +97,8 @@
     <script src="../../js/page-state-adapter.js"></script>
     <script src="../../js/main.js"></script>
     <script>
-    var downloadData = (window.SITE_DATA && window.SITE_DATA.downloadData) || { articles: [], rectify: [], posters: [] };
-    var articleDocs = downloadData.articles || [];
-    var rectifyDocs = downloadData.rectify || [];
-    var posterZIPs = downloadData.posters || [];
+    var articleDocs = [];
+    var rectifyDocs = [];
     var currentDownloadItem = null;
     var authorIcons = { mao: '', marx: '', lenin: '', stalin: '', engels: '', rectify: '', posters: '' };
 
@@ -172,7 +171,7 @@
     }
 
     function articleHtmlPath(item) {
-        return '../../html/' + item.file;
+        return new URL(item.file, window.QMLMHtmlRoot).href;
     }
 
     function openDownloadChoice(item, metaText) {
@@ -228,7 +227,7 @@
                     '<span class="dl-badge badge-size">' + esc(item.size) + '</span>' +
                 '</div>' +
             '</div>' +
-            '<a class="dl-btn" href="' + esc(item.link || ('../../downloads/posters/' + item.file)) + '" target="_blank" rel="noopener">打开</a>' +
+            '<a class="dl-btn" href="' + esc(item.link || window.QMLMData.url('downloads/posters/' + encodeURIComponent(item.file))) + '" target="_blank" rel="noopener">打开</a>' +
         '</div>';
     }
 
@@ -248,18 +247,30 @@
         });
     }
 
-    document.getElementById('articlesGrid').innerHTML = articleDocs.map(renderArticleCard).join('');
-    document.getElementById('rectifyGrid').innerHTML = rectifyDocs.map(renderRectifyCard).join('');
-    document.getElementById('postersGrid').innerHTML = posterZIPs.map(renderPosterCard).join('');
-    bindDownloadButtons();
+    window.QMLMData.load('downloads').then(function(data) {
+        articleDocs = data.articles;
+        rectifyDocs = data.rectify;
+        var posters = data.posters;
+        document.getElementById('articlesGrid').innerHTML = articleDocs.map(renderArticleCard).join('');
+        document.getElementById('rectifyGrid').innerHTML = rectifyDocs.map(renderRectifyCard).join('');
+        document.getElementById('postersGrid').innerHTML = posters.map(renderPosterCard).join('');
+        bindDownloadButtons();
 
-    document.getElementById('countArticles').textContent = articleDocs.length;
-    document.getElementById('countRectify').textContent = rectifyDocs.length;
-    document.getElementById('countZip').textContent = posterZIPs.length;
-    document.getElementById('countTotal').textContent = articleDocs.length + rectifyDocs.length + posterZIPs.length;
-    document.getElementById('articlesSectionCount').textContent = articleDocs.length + ' 篇';
-    document.getElementById('rectifySectionCount').textContent = rectifyDocs.length + ' 篇';
-    document.getElementById('postersSectionCount').textContent = posterZIPs.length + ' 项';
+        document.getElementById('countArticles').textContent = articleDocs.length;
+        document.getElementById('countRectify').textContent = rectifyDocs.length;
+        document.getElementById('countZip').textContent = posters.length;
+        document.getElementById('countTotal').textContent = articleDocs.length + rectifyDocs.length + posters.length;
+        document.getElementById('articlesSectionCount').textContent = articleDocs.length + ' 篇';
+        document.getElementById('rectifySectionCount').textContent = rectifyDocs.length + ' 篇';
+        document.getElementById('postersSectionCount').textContent = posters.length + ' 项';
+        applyDownloadFilter(getActiveDownloadFilter());
+        var state = window.QMLMPageState?.get('pageDownloads');
+        if (state?.choiceModal) applyDownloadChoiceState(state.choiceModal);
+        document.getElementById('downloadStatus').hidden = true;
+    }).catch(function(error) {
+        console.error('[downloads] 无法加载资源目录', error);
+        document.getElementById('downloadStatus').textContent = '资源目录加载失败，请刷新重试。';
+    });
 
     document.getElementById('downloadChoiceClose').addEventListener('click', closeDownloadChoice);
     document.getElementById('downloadChoiceModal').addEventListener('click', function(e) {

@@ -16,9 +16,10 @@ localStorage 并给 <html> 挂类的逻辑提前为 <head> 内同步内联脚本
 用法：python -I _tools/add_dark_mode_head_script.py
 """
 import os
+from pathlib import Path
 import re
 
-ROOT = r"D:\AI Pj\myProject\Qmlmreader"
+ROOT = str(Path(__file__).resolve().parents[1])
 SKIP = {
     "index.html",  # 根跳转桩，无样式
     os.path.join("html", "gallery", "soviet-jokes", "index.html"),

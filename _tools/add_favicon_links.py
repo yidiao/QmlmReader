@@ -8,9 +8,10 @@
 - 范围：根目录 index.html + html/ 全部 .html；跳过任何 data/ 子目录（数据目录不动）。
 """
 import os
+from pathlib import Path
 import re
 
-ROOT = r"D:\AI Pj\myProject\Qmlmreader"
+ROOT = str(Path(__file__).resolve().parents[1])
 SKIP_DIRS = {"data", ".git", "node_modules"}
 
 RE_TITLE = re.compile(r"([ \t]*)(</title>[^\n]*?\n)")
